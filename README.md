@@ -64,11 +64,13 @@ Then enable Pages under **Settings → Pages** as in step 4 above.
 
 ---
 
-## Adding a contact section later
+## Editing your contact details
 
-There's a ready-made, commented-out contact block at the bottom of `index.html`.
-To turn it on: remove the surrounding `<!-- -->`, fill in your email / LinkedIn / Instagram,
-and add a `Contact` link inside the `<nav>`. No rebuild needed.
+There's a live **Contact** section near the bottom of `index.html` (id `contact`), with a
+matching `Contact` link in the `<nav>`. It holds three channels — email, phone (`tel:`), and
+WhatsApp (`wa.me`) — plus a repeat of the email in the footer. To change any of them, edit the
+`href` and visible text on those links. To add a channel (e.g. LinkedIn or Instagram), copy one
+of the `<a class="ch">…</a>` blocks and swap in the new label, value, and link. No rebuild needed.
 
 ---
 
