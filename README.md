@@ -13,7 +13,7 @@ portfolio/
 ├── index.html                  ← the portfolio home (the gallery)
 ├── .nojekyll                   ← tells GitHub Pages to serve files as-is
 ├── README.md
-└── work/                       ← the ten case studies
+└── work/                       ← the eleven case studies
     ├── tajed.html              · Tajed, Taj City (live & built)
     ├── akleh-shawarma.html     · Akleh, advertising campaign
     ├── ava-rumor.html          · Ava "I Heard a Rumor," launch campaign
@@ -23,7 +23,8 @@ portfolio/
     ├── beauty-brand.html       · A Beauty Brand, naming & strategy
     ├── italian-deli.html       · An Italian Deli, naming & strategy
     ├── lebanese-restaurant.html· A Lebanese Restaurant, naming
-    └── alexandria.html         · A Destination in Alexandria, naming
+    ├── alexandria.html         · A Destination in Alexandria, naming
+    └── story-and-salt.html     · Story & Salt, naming & brand strategy
 ```
 
 Each case study keeps its own art direction and has a small "← Omar Elewa" link (bottom-left) back to the home page.
