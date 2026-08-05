@@ -3,322 +3,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Lebanese Restaurant · Naming Presentation</title>
+<title>A Lebanese Restaurant &middot; Omar Elewa</title>
+<meta name="description" content="Naming a Lebanese restaurant: ten candidates in three territories, from the clay oven to the reed flute. Page 10 of THE CAIRO COPY. By Omar Elewa.">
+<meta name="author" content="Omar Elewa">
+<meta name="theme-color" content="#F3EDDC">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23F3EDDC'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-weight='bold' font-size='52' fill='%231E1B15' text-anchor='middle'%3EC%3C/text%3E%3Crect x='20' y='76' width='60' height='4' fill='%23A93226'/%3E%3Crect x='20' y='83' width='60' height='2' fill='%231E1B15'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#1F1813;
-    --bg-2:#271E17;
-    --panel:#2C2218;
-    --text:#F2E7D5;
-    --text-soft:#C3B39B;
-    --text-faint:#897B68;
-    --terra:#CE7142;
-    --terra-deep:#B2562C;
-    --olive:#A6AC64;
-    --olive-deep:#878C4C;
-    --gold:#D3A34B;
-    --line:rgba(242,231,213,0.15);
-    --line-soft:rgba(242,231,213,0.07);
-  }
-  *{box-sizing:border-box;}
-  html{-webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;}
-  body{
-    margin:0; background:var(--bg); color:var(--text);
-    font-family:"Mulish", system-ui, sans-serif;
-    font-size:17px; line-height:1.66; font-weight:400;
-    background-image:
-      radial-gradient(1100px 560px at 86% -10%, rgba(206,113,66,0.16), transparent 60%),
-      radial-gradient(900px 520px at 4% 4%, rgba(166,172,100,0.10), transparent 60%);
-    background-attachment:fixed;
-  }
-  body::before{
-    content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.5;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
-  }
-  .wrap{ position:relative; z-index:1; max-width:840px; margin:0 auto; padding:80px 46px 104px; }
-
-  .eyebrow{
-    font-family:"Mulish", sans-serif; font-size:11.5px; font-weight:700;
-    letter-spacing:.3em; text-transform:uppercase; color:var(--olive);
-    display:inline-flex; align-items:center; gap:12px;
-  }
-  .eyebrow .bar{ width:28px; height:1px; background:var(--olive-deep); display:inline-block; }
-  .ar{ font-family:"Amiri", serif; direction:rtl; }
-
-  /* hero */
-  header{ padding-bottom:18px; }
-  .brandline{
-    font-family:"Mulish", sans-serif; font-weight:600; font-size:11.5px;
-    letter-spacing:.28em; text-transform:uppercase; color:var(--text-soft);
-    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
-    padding-bottom:34px; border-bottom:1px solid var(--line);
-  }
-  .brandline .right{ color:var(--text-faint); }
-  .title{
-    font-family:"DM Serif Display", serif; font-weight:400;
-    font-size:clamp(50px,9.5vw,96px); line-height:.98; letter-spacing:-0.005em;
-    margin:52px 0 14px; color:var(--text);
-  }
-  .title .small{ display:block; font-style:italic; font-size:.46em; color:var(--terra); margin-top:.2em; letter-spacing:0; }
-  .sub{
-    font-family:"Mulish", sans-serif; font-weight:600; font-size:13px;
-    letter-spacing:.22em; text-transform:uppercase; color:var(--text-soft); margin:0 0 30px;
-    display:flex; align-items:center; gap:14px; flex-wrap:wrap;
-  }
-  .sub .ar{ font-family:"Amiri", serif; text-transform:none; letter-spacing:0; font-size:21px; color:var(--text); }
-  .sub .pip{ width:5px; height:5px; border-radius:50%; background:var(--terra); }
-  .thesis{
-    font-family:"DM Serif Display", serif; font-style:italic;
-    font-size:clamp(25px,4.2vw,38px); line-height:1.2; color:var(--text); max-width:21ch; margin:0;
-  }
-  .thesis .hl{ font-style:normal; color:var(--terra); }
-
-  section{ padding:48px 0; border-bottom:1px solid var(--line-soft); }
-  .lead{ font-size:19.5px; line-height:1.6; color:var(--text); max-width:44ch; }
-  .lead em{ font-family:"DM Serif Display",serif; font-style:italic; color:var(--gold); font-size:1.04em; }
-  p{ margin:0 0 1.05em; } p:last-child{ margin-bottom:0; }
-  strong{ color:#FFF6E9; font-weight:700; }
-
-  /* territory */
-  .territory{ padding:54px 0 8px; border-bottom:1px solid var(--line-soft); }
-  .terr-head{ margin-bottom:30px; }
-  .terr-tag{
-    font-family:"Mulish",sans-serif; font-size:11px; font-weight:700; letter-spacing:.26em; text-transform:uppercase;
-    color:var(--olive); display:flex; align-items:center; gap:12px; margin-bottom:14px;
-  }
-  .terr-tag .ix{ font-family:"DM Serif Display",serif; font-style:italic; color:var(--terra); font-size:15px; letter-spacing:0; text-transform:none; }
-  .terr-tag .ln{ flex:1; height:1px; background:var(--line); }
-  .terr-title{ font-family:"DM Serif Display",serif; font-weight:400; font-size:clamp(28px,4.6vw,40px); line-height:1.04; margin:0 0 8px; color:var(--text); }
-  .terr-desc{ font-family:"DM Serif Display",serif; font-style:italic; font-size:18.5px; color:var(--text-soft); max-width:50ch; margin:0; }
-
-  /* name */
-  .name{ display:grid; grid-template-columns:60px 1fr; gap:4px 26px; padding:30px 0; border-top:1px solid var(--line-soft); }
-  .name:first-of-type{ border-top:0; }
-  .name .no{ font-family:"DM Serif Display",serif; font-size:24px; color:var(--terra); padding-top:6px; line-height:1; }
-  .nm-head{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:5px; }
-  .nm-title{ font-family:"DM Serif Display",serif; font-weight:400; font-size:clamp(30px,5vw,44px); line-height:1.02; margin:0; color:var(--text); }
-  .nm-ar{ font-family:"Amiri", serif; direction:rtl; font-size:clamp(24px,4vw,32px); color:var(--olive); line-height:1; }
-  .nm-ess{ font-family:"DM Serif Display",serif; font-style:italic; font-size:18.5px; color:var(--gold); margin:0 0 12px; }
-  .nm-body{ font-size:16.5px; line-height:1.6; color:var(--text-soft); max-width:55ch; margin:0; }
-  .nm-body strong{ color:#FFF6E9; }
-  .nm-hook{
-    display:inline-block; margin-top:14px; font-family:"Mulish",sans-serif; font-size:11.5px; font-weight:700;
-    letter-spacing:.12em; text-transform:uppercase; color:var(--text);
-    border:1px solid var(--line); border-radius:999px; padding:5px 14px; background:var(--bg-2);
-  }
-  .nm-hook b{ color:var(--terra); font-weight:700; }
-
-  /* closing */
-  .closing{ padding:58px 0 6px; }
-  .closing .big{
-    font-family:"DM Serif Display",serif; font-style:italic;
-    font-size:clamp(25px,4.4vw,38px); line-height:1.24; color:var(--text); max-width:24ch;
-  }
-  .closing .big b{ font-style:normal; color:var(--terra); }
-  .next{ margin-top:26px; font-size:16.5px; color:var(--text-soft); max-width:52ch; }
-  .next strong{ color:#FFF6E9; }
-
-  footer{
-    margin-top:46px; padding-top:24px; border-top:1px solid var(--line);
-    display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:12px;
-    font-family:"Mulish",sans-serif; font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--text-faint);
-  }
-  footer .ar{ font-family:"Amiri",serif; letter-spacing:0; font-size:15px; }
-  footer .sig{ color:var(--text-soft); font-weight:700; }
-
-  .reveal{ opacity:0; transform:translateY(15px); animation:rise .72s cubic-bezier(.2,.7,.2,1) forwards; }
-  @keyframes rise{ to{ opacity:1; transform:none; } }
-  .d1{animation-delay:.04s}.d2{animation-delay:.12s}.d3{animation-delay:.2s}.d4{animation-delay:.28s}.d5{animation-delay:.36s}
-  @media (prefers-reduced-motion:reduce){ .reveal{ animation:none; opacity:1; transform:none; } }
-
-  @media (max-width:680px){
-    .wrap{ padding:50px 22px 70px; }
-    .name{ grid-template-columns:1fr; gap:3px; }
-    .name .no{ padding-top:0; }
-    body{ font-size:16px; }
-  }
-  @media print{
-    @page{ margin:13mm; }
-    body{ background:#1A140F; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    body::before{ display:none; }
-    .reveal{ animation:none; opacity:1; transform:none; }
-    .territory,.name,section{ break-inside:avoid; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&family=Courier+Prime:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gazette.css?v=7">
 </head>
 <body>
-<!-- portfolio-nav (added) -->
-<a href="../index.html" class="oe-backhome" aria-label="Back to Omar Elewa, portfolio home">
-  <span class="oe-ar">&larr;</span><span class="oe-tx">Omar Elewa</span>
-</a>
-<style>
-  .oe-backhome{position:fixed;left:18px;bottom:18px;z-index:99999;display:inline-flex;align-items:center;gap:8px;
-    font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
-    color:#fff;text-decoration:none;background:rgba(20,18,14,.62);border:1px solid rgba(255,255,255,.16);
-    padding:9px 15px 9px 13px;border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-    box-shadow:0 8px 24px rgba(0,0,0,.28);transition:background .25s ease,transform .25s ease;}
-  .oe-backhome:hover{background:rgba(20,18,14,.88);transform:translateY(-2px);}
-  .oe-backhome .oe-ar{display:inline-block;transition:transform .25s ease;}
-  .oe-backhome:hover .oe-ar{transform:translateX(-3px);}
-  @media print{.oe-backhome{display:none !important;}}
-  @media (max-width:520px){.oe-backhome{left:12px;bottom:12px;font-size:11px;padding:8px 13px;}}
-</style>
-<!-- /portfolio-nav -->
 
-<div class="wrap">
+<a class="backfront" href="../index.html"><span class="ba">&#9756;</span> The front page</a>
 
-  <header>
-    <div class="brandline reveal d1">
-      <span>Naming Presentation</span>
-      <span class="right">Verbal Identity &amp; Strategy</span>
-    </div>
-    <h1 class="title reveal d2">A Lebanese Restaurant<span class="small">bringing Lebanon to the table</span></h1>
-    <p class="sub reveal d3">Ten Names <span class="pip"></span> Three Territories <span class="pip"></span> <span class="ar">لبنان</span></p>
-    <p class="thesis reveal d3">Don't name the cuisine. <span class="hl">Name the memory of Lebanon.</span></p>
-  </header>
-
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The Brief</div>
-    <p class="lead reveal d3">The task: name a Lebanese restaurant, a place of warmth, generosity and deep flavour. The strategy is single-minded. Don't describe "Lebanese food," evoke a <em>feeling</em> of Lebanon itself: the <em>clay oven</em> and the family pot, the <em>lemon groves</em> and mountain herbs, the <em>poetry</em> and percussion of a long Lebanese night. Ten names, sorted into three territories, each a different way to bring Lebanon to the table.</p>
-  </section>
-
-  <!-- TERRITORY 1 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory I</span><span class="ln"></span></div>
-      <h2 class="terr-title">Home, Hearth &amp; Table</h2>
-      <p class="terr-desc">Names rooted in the Lebanese home: the clay oven, the family pot, the house, and the table everyone gathers around.</p>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">01</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Bayt El Tannour</h3><span class="nm-ar">بيت التنور</span></div>
-        <p class="nm-ess">House of the clay oven.</p>
-        <p class="nm-body">Bayt El Tannour names the beating heart of Lebanese cooking, the <strong>tannour,</strong> where bread blisters and stews cook low and slow. It promises warmth, craft and the feeling of stepping into a Lebanese home rather than a restaurant. Built for a kitchen that treats fire-and-clay tradition as its signature.</p>
-        <span class="nm-hook">The hook · <b>the clay oven</b></span>
-      </div>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">02</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Tanjara</h3><span class="nm-ar">طنجرة</span></div>
-        <p class="nm-ess">The family pot.</p>
-        <p class="nm-body">Tanjara is the humble cooking pot at the centre of every Lebanese kitchen, the vessel behind the slow stews and the bubbling yakhne, the food that simply says <em>home.</em> As a name it's warm, unpretentious and quietly confident. It doesn't dress the cuisine up, it celebrates the everyday pot that makes it. Charming, memorable, refreshingly down-to-earth.</p>
-        <span class="nm-hook">The hook · <b>the everyday pot, elevated</b></span>
-      </div>
-    </div>
-
-    <div class="name reveal d4">
-      <div class="no">03</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Beit Karaz</h3><span class="nm-ar">بيت كرز</span></div>
-        <p class="nm-ess">House of cherries.</p>
-        <p class="nm-body">Beit Karaz pairs the warmth of home, <em>beit</em>, with the sweetness of the cherries grown in Lebanon's high-altitude orchards. It's tender, nostalgic and lovely on the tongue, evoking seasonal fruit, generous hospitality and natural beauty. Ideal for a restaurant that leads with fresh, seasonal produce and a soft, welcoming spirit.</p>
-      </div>
-    </div>
-
-    <div class="name reveal d4">
-      <div class="no">04</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Levantine Table</h3><span class="nm-ar">بلاد الشام</span></div>
-        <p class="nm-ess">The whole region, on one table.</p>
-        <p class="nm-body">Levantine Table widens the view from Lebanon to the whole Levant, the shared mezze culture of a region that eats generously and lingers long. Refined, globally legible and instantly understood by an international audience, it signals authenticity while welcoming everyone to the table. The most outward-looking name in the set, for ambitions beyond a single cuisine.</p>
-        <span class="nm-hook">The hook · <b>pan-Levantine, globally legible</b></span>
-      </div>
-    </div>
+<div class="page">
+  <div class="pgstrip">
+    <a class="pttl" href="../index.html">The Cairo Copy</a>
+    <span>The Work &middot; Naming desk</span>
+    <span>Page 10</span>
   </div>
+  <div class="r-double"></div>
 
-  <!-- TERRITORY 2 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory II</span><span class="ln"></span></div>
-      <h2 class="terr-title">The Land</h2>
-      <p class="terr-desc">Names drawn from Lebanon's terroir: its citrus and orchards, its valleys and snow-capped peaks.</p>
+  <article class="inside">
+    <p class="ikick kick rv">The work <span class="red">&middot;</span> File 09 &middot; Concept</p>
+    <h1 class="headline rv">Restaurant warned against being vaguely Lebanese</h1>
+    <p class="deck rv">Ten names, three doors into Lebanon. Not one of them says &ldquo;Lebanese cuisine.&rdquo;</p>
+    <p class="byline rv">By Omar Elewa &middot; naming desk</p>
+
+    <div class="copy cols-2 rv">
+      <p class="dropcap"><span class="dateline"><span class="place">Cairo</span>.</span> The brief asked for a name for a Lebanese restaurant. Warmth, generosity, deep flavour. The trap sat in the first word. Call a place &ldquo;Lebanese&rdquo; and you have named a menu, not a memory. It files the restaurant under a category and gives the cook nothing to live up to.</p>
+      <p>So one rule came before any names. Don&rsquo;t name the cuisine. Name <span class="ar" lang="ar">لبنان</span>, Lebanon itself. The clay oven and the family pot. The lemon groves and the mountain herbs. The poetry and percussion of a long Lebanese night. Take one specific thing and make it tasteable. Specific is what a customer remembers, and what a competitor cannot copy.</p>
+      <p>Ten names came out of that rule, filed in three territories. Each one brings Lebanon to the table through a different door: the home, the land, the song.</p>
     </div>
 
-    <div class="name reveal d3">
-      <div class="no">05</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Leymoune</h3><span class="nm-ar">ليمون</span></div>
-        <p class="nm-ess">Lemon, the brightness of the table.</p>
-        <p class="nm-body">Leymoune captures the bright, citrus snap that runs through Lebanese cooking, from tabbouleh to the tang of a good marinade. Fresh, simple and sunlit, it reads modern and Mediterranean, perfect for a kitchen that leans light, zesty and contemporary. One vivid word that tastes like the food.</p>
+    <div class="fig rv">
+      <svg viewBox="0 0 640 232" fill="none" stroke="currentColor" stroke-width="1.2">
+        <text class="flabel" x="308" y="20" text-anchor="middle" stroke="none">three doors into</text>
+        <text class="far" x="360" y="24" font-size="17" stroke="none">لبنان</text>
+        <path d="M84 200 v-88 q0 -42 56 -42 q56 0 56 42 v88"/>
+        <path d="M92 200 v-84 q0 -36 48 -36 q48 0 48 36 v84" opacity=".35"/>
+        <path d="M112 186 q0 -34 28 -34 q28 0 28 34 z"/>
+        <path d="M126 186 v-16 h28 v16" opacity=".8"/>
+        <path d="M136 178 q-3 -5 1 -9 q1 5 5 4 q-1 6 -6 5 z" stroke-width="1.1"/>
+        <ellipse cx="140" cy="132" rx="12" ry="4"/>
+        <path d="M118 200 h44" opacity=".5"/>
+        <text class="flabel" x="140" y="222" text-anchor="middle" stroke="none">the home &middot; clay, fire, bread</text>
+        <path d="M264 200 v-88 q0 -42 56 -42 q56 0 56 42 v88"/>
+        <path d="M272 200 v-84 q0 -36 48 -36 q48 0 48 36 v84" opacity=".35"/>
+        <path d="M282 194 L318 130 L354 194 Z"/>
+        <path d="M308 148 l6 -6 8 8" opacity=".8"/>
+        <path d="M296 172 l8 -8 M290 182 l10 -9" opacity=".4"/>
+        <path d="M336 176 l6 -9 h-4 l6 -9 h-4 l5 -8 l5 8 h-4 l6 9 h-4 l6 9 z M346 176 v10" stroke-width="1.1"/>
+        <circle cx="292" cy="150" r="4"/>
+        <path d="M292 146 q3 -5 8 -5 q-1 5 -6 6" opacity=".8"/>
+        <text class="flabel" x="320" y="222" text-anchor="middle" stroke="none">the land &middot; peaks, cedar, citrus</text>
+        <path d="M444 200 v-88 q0 -42 56 -42 q56 0 56 42 v88"/>
+        <path d="M452 200 v-84 q0 -36 48 -36 q48 0 48 36 v84" opacity=".35"/>
+        <path d="M480 186 q-16 -2 -16 -18 q0 -18 20 -20 l22 -3 M506 145 l14 -14"/>
+        <path d="M484 186 q22 2 24 -18 q1 -12 -8 -20" opacity=".8"/>
+        <path d="M472 168 h34 M472 174 h32" opacity=".4"/>
+        <path d="M516 132 q6 -10 0 -18 q12 4 8 14 q-3 7 -8 4 z" opacity=".8"/>
+        <circle cx="528" cy="160" r="2" fill="currentColor" stroke="none"/><path d="M530 160 v-9 q3 .8 4.6 3" opacity=".8"/>
+        <circle cx="540" cy="172" r="1.7" fill="currentColor" stroke="none"/><path d="M541.7 172 v-8 q2.6 .7 4 2.6" opacity=".6"/>
+        <text class="flabel" x="500" y="222" text-anchor="middle" stroke="none">the song &middot; the oud, the night</text>
+      </svg>
+      <p class="figcap"><span><b>Fig. 1</b> &nbsp;Ten names, three ways in. Not one of them says &ldquo;cuisine.&rdquo;</span><span>Naming desk</span></p>
+    </div>
+
+    <div class="dept rv" style="margin-top:38px;">
+      <h2 class="dttl">Home, hearth &amp; table</h2>
+      <span class="dsub">Territory I &middot; four names</span>
+      <span class="dline"></span>
+    </div>
+    <p class="rv" style="font-style:italic; color:var(--ink-soft); font-size:14.5px; margin:-6px 0 14px;">Names rooted in the Lebanese home: the clay oven, the family pot, the house, and the table everyone gathers around.</p>
+
+    <div class="cols-2 rv">
+      <div class="classified">
+        <p class="buildup">In the old houses, the kitchen had a throne. It was made of clay.</p>
+        <span class="cname"><span class="no">01</span>Bayt El Tannour</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">بيت التنور</span>, &ldquo;house of the clay oven.&rdquo; The tannour is the beating heart of Lebanese cooking, where bread blisters and stews go low and slow. It promises the feeling of stepping into a home, not a restaurant. For a kitchen that treats fire and clay as its signature.</p>
+      </div>
+      <div class="classified">
+        <p class="buildup">The most honest word for home in any Lebanese kitchen has a lid on it.</p>
+        <span class="cname"><span class="no">02</span>Tanjara</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">طنجرة</span>, &ldquo;the family pot.&rdquo; The humble pot at the centre of every Lebanese kitchen, behind the slow stews and the bubbling yakhne, the food that simply says home. It doesn&rsquo;t dress the cuisine up. It celebrates the pot that makes it. Warm, unpretentious, quietly confident.</p>
+      </div>
+      <div class="classified">
+        <p class="buildup">High in the orchards, summer arrives in dark red handfuls.</p>
+        <span class="cname"><span class="no">03</span>Beit Karaz</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">بيت كرز</span>, &ldquo;house of cherries.&rdquo; Beit for home, karaz for the cherries of Lebanon&rsquo;s high orchards. Tender, nostalgic and lovely on the tongue: seasonal fruit, generous hospitality, natural beauty. For a restaurant that leads with fresh produce and a soft welcome.</p>
+      </div>
+      <div class="classified">
+        <p class="buildup">Long before anyone drew borders, this coast agreed on one thing: the table is shared.</p>
+        <span class="cname"><span class="no">04</span>Levantine Table</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">بلاد الشام</span>, the Levant. It widens the view from Lebanon to the whole region and its shared mezze culture, generous tables and long evenings. Refined and instantly legible to an international crowd. The most outward-looking name in the set, for ambitions beyond one cuisine.</p>
       </div>
     </div>
 
-    <div class="name reveal d3">
-      <div class="no">06</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Jebal</h3><span class="nm-ar">جبال</span></div>
-        <p class="nm-ess">The mountains of Lebanon.</p>
-        <p class="nm-body">Jebal, "mountains," honours the snow-capped peaks and fertile valleys that define Lebanon and feed its tables. The name carries strength, height and a deep sense of place, ideal for a restaurant that celebrates terroir and sources from the land. Simple, grounded, quietly majestic.</p>
+    <div class="dept rv" style="margin-top:38px;">
+      <h2 class="dttl">The land</h2>
+      <span class="dsub">Territory II &middot; three names</span>
+      <span class="dline"></span>
+    </div>
+    <p class="rv" style="font-style:italic; color:var(--ink-soft); font-size:14.5px; margin:-6px 0 14px;">Names drawn from Lebanon&rsquo;s terroir: its citrus and orchards, its valleys and snow-capped peaks.</p>
+
+    <div class="cols-2 rv">
+      <div class="classified">
+        <p class="buildup">Nearly every plate in this cuisine wakes up the same way: one squeeze of the same fruit.</p>
+        <span class="cname"><span class="no">05</span>Leymoune</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">ليمون</span>, &ldquo;lemon.&rdquo; The bright citrus snap that runs through Lebanese cooking, from tabbouleh to the tang of a good marinade. Fresh, simple, sunlit. It reads modern and Mediterranean, and it tastes like the food. One vivid word.</p>
+      </div>
+      <div class="classified">
+        <p class="buildup">The food comes from the valleys. The pride comes from higher up.</p>
+        <span class="cname"><span class="no">06</span>Jebal</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">جبال</span>, &ldquo;mountains.&rdquo; The snow-capped peaks and fertile valleys that define Lebanon and feed its tables. Strength, height and a deep sense of place. Simple, grounded, quietly majestic, for a kitchen that celebrates terroir and sources from the land.</p>
+      </div>
+      <div class="classified">
+        <p class="buildup">There is a real mountain in Lebanon where the seasoning grows wild beside the path.</p>
+        <span class="cname"><span class="no">07</span>Jabal Rehanne</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">جبل ريحان</span>, the mountain of wild herbs. A real Lebanese mountain, green and scented with the wild basil that grows across its slopes. It roots the restaurant in a specific, forageable place and the village habit of cooking what the land gives. The natural choice for a farm-to-table kitchen.</p>
       </div>
     </div>
 
-    <div class="name reveal d4">
-      <div class="no">07</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Jabal Rehanne</h3><span class="nm-ar">جبل ريحان</span></div>
-        <p class="nm-ess">The mountain of wild herbs.</p>
-        <p class="nm-body">Jabal Rehanne names a real Lebanese mountain, lush, green, scented with the wild basil and herbs that grow across its slopes. It roots the restaurant in a specific, forageable place and the village tradition of cooking with what the land gives. The natural choice for a farm-to-table kitchen built on authenticity and aroma.</p>
-        <span class="nm-hook">The hook · <b>a real mountain, wild herbs</b></span>
+    <div class="dept rv" style="margin-top:38px;">
+      <h2 class="dttl">Poetry &amp; celebration</h2>
+      <span class="dsub">Territory III &middot; three names</span>
+      <span class="dline"></span>
+    </div>
+    <p class="rv" style="font-style:italic; color:var(--ink-soft); font-size:14.5px; margin:-6px 0 14px;">Names that carry Lebanon&rsquo;s lyrical, musical soul: its verse, its reed flute, its rhythm and festivity.</p>
+
+    <div class="cols-2 rv">
+      <div class="classified">
+        <p class="buildup">In the mountain villages, they improvise verse the way other places make small talk.</p>
+        <span class="cname"><span class="no">08</span>Jazal</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">جَزَل</span>, the Arabic for poetic eloquence, the art behind zajal, Lebanon&rsquo;s tradition of improvised folk verse. It wraps the room in storytelling and casts every dish as a line of poetry with deep cultural roots. For food that reads as the country&rsquo;s lyrical soul.</p>
       </div>
-    </div>
-  </div>
-
-  <!-- TERRITORY 3 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory III</span><span class="ln"></span></div>
-      <h2 class="terr-title">Poetry &amp; Celebration</h2>
-      <p class="terr-desc">Names that carry Lebanon's lyrical, musical soul: its verse, its reed flute, its rhythm and festivity.</p>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">08</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Jazal</h3><span class="nm-ar">جَزَل</span></div>
-        <p class="nm-ess">The eloquence of zajal.</p>
-        <p class="nm-body">Jazal is the Arabic word for poetic eloquence, the lyrical art behind <strong>zajal,</strong> Lebanon's beloved tradition of improvised folk verse. The name wraps the restaurant in artistry and storytelling, casting every dish as a line of poetry with deep cultural roots. For a place that wants food to feel like an expression of Lebanon's lyrical soul.</p>
-        <span class="nm-hook">The hook · <b>zajal, Lebanese folk poetry</b></span>
+      <div class="classified">
+        <p class="buildup">One hollowed reed carries most of this country's longing.</p>
+        <span class="cname"><span class="no">09</span>Nay</span>
+        <p><span class="ar" lang="ar" style="font-size:1.18em;">ناي</span>, the reed flute. The breathy, soulful sound that threads through Lebanese and Levantine music. Elegant and atmospheric: a dining room with feeling, candle-soft, melodic, unhurried. For a place selling mood and memory as much as a meal.</p>
+      </div>
+      <div class="classified">
+        <p class="buildup">Every Lebanese night worth remembering ends with somebody's palms keeping time.</p>
+        <span class="cname"><span class="no">10</span>Tambourine</span>
+        <p>The bright percussion of Lebanese celebration, the hand-drum pulse behind every wedding and every long table that turns into dancing. All joy and tempo, for a lively, social, high-energy room. It promises a good night, not just a good meal.</p>
       </div>
     </div>
 
-    <div class="name reveal d3">
-      <div class="no">09</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Nay</h3><span class="nm-ar">ناي</span></div>
-        <p class="nm-ess">The reed flute's song.</p>
-        <p class="nm-body">Nay is the reed flute whose breathy, soulful sound threads through Lebanese and Levantine music, intimate, ancient and deeply moving. As a name it's elegant and atmospheric, promising a dining room with feeling: candle-soft, melodic, unhurried. Perfect for a restaurant that sells mood and memory as much as a meal.</p>
-        <span class="nm-hook">The hook · <b>the reed flute, intimate</b></span>
+    <div class="duo-box">
+      <div class="box box--double rv">
+        <p class="bhead red">The verdict</p>
+        <p>A shortlist is a conversation, not a verdict. The strongest routes here take something specific about Lebanon, a real mountain, a clay oven, a line of old verse, and turn it into a feeling you can taste.</p>
+        <p>Specificity is what makes a name unforgettable and impossible to copy. &ldquo;Lebanese cuisine&rdquo; is a section in a food guide. A tannour is a promise.</p>
+      </div>
+      <div class="filed rv">
+        <span class="filed-tag">Next steps, as filed</span>
+        NEXT. Shortlist three. Check trademark and domain. See how each reads on a sign and a menu, in both Latin and Arabic. Then say every one out loud before deciding.
       </div>
     </div>
 
-    <div class="name reveal d4">
-      <div class="no">10</div>
-      <div>
-        <div class="nm-head"><h3 class="nm-title">Tambourine</h3></div>
-        <p class="nm-ess">Rhythm, joy, the table alive.</p>
-        <p class="nm-body">Tambourine borrows the bright percussion of Lebanese celebration, the hand-drum pulse behind every wedding and every long table that turns into dancing. The name is all joy and tempo, made for a lively, social, high-energy room where food, music and people collide. A confident, festive choice that promises a good night, not just a good meal.</p>
-      </div>
+    <div class="nextbar rv">
+      <a class="contd" href="italian-deli.html"><span class="fist">&#9756;</span> Prev: Page 9</a>
+      <a class="contd" href="alexandria.html">Next: Page 11 <span class="fist">&#9758;</span></a>
     </div>
-  </div>
 
-  <div class="closing reveal d2">
-    <div class="eyebrow" style="margin-bottom:18px;"><span class="bar"></span> Where to From Here</div>
-    <p class="big">A shortlist is a conversation, not a verdict. The strongest routes take something <b>specific</b> about Lebanon, a real mountain, a clay oven, a line of folk verse, and turn it into a feeling you can taste.</p>
-    <p class="next">Because specificity is what makes a name unforgettable and impossible to copy. <strong>Recommended next step:</strong> shortlist three, check trademark and domain, see how each reads on a sign and a menu in both Latin and Arabic, and say every one out loud before deciding.</p>
-  </div>
-
-  <footer>
-    <span>Naming Presentation · A Lebanese Restaurant · <span class="ar">لبنان</span></span>
-    <span class="sig">Verbal Identity · Omar Elewa</span>
-  </footer>
-
+    <p class="thirty">-30-</p>
+  </article>
 </div>
+
+<script src="../assets/gazette.js?v=7"></script>
 </body>
 </html>

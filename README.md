@@ -1,8 +1,10 @@
-# Omar Elewa · Portfolio
+# Omar Elewa · Portfolio — THE CAIRO COPY
 
 Copywriter & Brand Strategist · Cairo. Naming, verbal identity, brand strategy and advertising, in Arabic & English.
 
-This is a static website (plain HTML/CSS/JS, no build step, no dependencies). It is designed to be hosted free on **GitHub Pages**.
+The whole site is designed as one artifact: a vintage Cairo broadsheet called **THE CAIRO COPY** ("Incorporating The Elewa Gazette" · motto: *All the news that's fit to cut*). The homepage is the front page. The work runs as inside pages. Services are classifieds, continued in Section B. Contact is Letters to the Editor.
+
+It is a static website (plain HTML/CSS/JS, no build step, no dependencies), hosted free on **GitHub Pages**.
 
 ---
 
@@ -10,72 +12,88 @@ This is a static website (plain HTML/CSS/JS, no build step, no dependencies). It
 
 ```
 portfolio/
-├── index.html                  ← the portfolio home (the gallery)
-├── .nojekyll                   ← tells GitHub Pages to serve files as-is
+├── index.html                   ← the front page
+├── .nojekyll                    ← tells GitHub Pages to serve files as-is
 ├── README.md
-└── work/                       ← the eleven case studies
-    ├── tajed.html              · Tajed, Taj City (live & built)
-    ├── akleh-shawarma.html     · Akleh, advertising campaign
-    ├── ava-rumor.html          · Ava "I Heard a Rumor," launch campaign
-    ├── zahran.html             · Zahran Cookware, brand strategy
-    ├── motion.html             · Motion, naming rationale
-    ├── sweep.html              · Sweep, naming rationale
-    ├── beauty-brand.html       · A Beauty Brand, naming & strategy
-    ├── italian-deli.html       · An Italian Deli, naming & strategy
-    ├── lebanese-restaurant.html· A Lebanese Restaurant, naming
-    ├── alexandria.html         · A Destination in Alexandria, naming
-    └── story-and-salt.html     · Story & Salt, naming & brand strategy
+├── assets/
+│   ├── gazette.css              ← shared design system (newsprint, rules, boxes, type)
+│   └── gazette.js               ← press entrance, opt-in press-room sound, reveals
+├── services/                    ← Section B · what I do (Pages B1–B7)
+│   ├── naming.html              · B1
+│   ├── brand-strategy.html      · B2
+│   ├── verbal-identity.html     · B3
+│   ├── brand-messaging.html     · B4
+│   ├── campaign-platforms.html  · B5
+│   ├── advertising-concepts.html· B6
+│   └── creative-direction.html  · B7
+└── work/                        ← the work (Pages 2–13)
+    ├── akleh-shawarma.html      · Page 2  · advertising
+    ├── tajed.html               · Page 3  · naming (live: it got built)
+    ├── ava-rumor.html           · Page 4  · advertising
+    ├── zahran.html              · Page 5  · strategy
+    ├── motion.html              · Page 6  · naming
+    ├── sweep.html               · Page 7  · naming
+    ├── beauty-brand.html        · Page 8  · naming & strategy
+    ├── italian-deli.html        · Page 9  · naming
+    ├── lebanese-restaurant.html · Page 10 · naming
+    ├── alexandria.html          · Page 11 · naming
+    ├── story-and-salt.html      · Page 12 · naming & strategy
+    └── twenty-six-names.html    · Page 13 · naming
 ```
 
-Each case study keeps its own art direction and has a small "← Omar Elewa" link (bottom-left) back to the home page.
+Every inside page carries a "☜ The front page" chip (bottom-left), a page strip up top, prev/next page links at the foot, and ends with `-30-`, the old newsroom sign-off.
 
 ---
 
-## How to publish it free on GitHub Pages
+## House style (for future edits)
 
-Your site will be live at: **https://omarelewa.github.io/portfolio/**
+- Short sentences. Often very short. Human, plain words.
+- Deadpan wit. The paper takes itself seriously; the jokes never wink.
+- **No em dashes.** Periods, commas and middots do the work. En dashes only in ranges (Pages 2–13).
+- Arabic is first-class, set in Amiri, always wrapped `<span class="ar" lang="ar">…</span>`.
+- Anonymous clients stay anonymous.
+- **Every name candidate gets a buildup.** One italic `<p class="buildup">` line before the name: set the scene, then let the name land. Never explains the name (the paragraph under it does that).
 
-### Option A: No command line (easiest)
+## Components (in `assets/gazette.css`)
 
-1. Sign in to GitHub. Create a **new repository** named **`portfolio`**. Set it to **Public**.
-   (A project repo can be named anything, and `portfolio` will serve at `username.github.io/portfolio/`.)
-2. On the new repo page, click **"uploading an existing file"**.
-3. Drag in **`index.html`, `README.md`, `.nojekyll`, and the whole `work` folder**
-   (keep `work/` as a folder, don't flatten it). Click **Commit changes**.
-4. Go to **Settings → Pages**. Under "Build and deployment", set Source = **Deploy from a branch**,
-   Branch = **main**, folder = **/ (root)**. Save.
-5. Wait ~1 minute. Your site is live at: **https://omarelewa.github.io/portfolio/**
+`.fig` an engraved figure with a `Fig. N` caption · `.buildup` the line before a name · `.brief` a front-page story card · `.brief-cut` its small engraving · `.vintage-ad` a boxed display ad · `.classified` a service or candidate entry · `.plate` halftone art · `.filed` typed exhibit · `.box` / `.box--double` ruled boxes · `.dept` section bar (rules draw themselves on scroll) · `.printed-letter` a reader's letter.
 
-> Tip: if you don't see `.nojekyll` when dragging files, enable "show hidden files" in your OS,
-> or just skip it, the site still works without it.
+## Behavior notes
 
-### Option B: Command line (git)
+- The "hot off the press" entrance runs once per session (skippable by any input; `sessionStorage: oe-pressed`). Reduced-motion visitors get the finished page instantly.
+- **The red pen.** On the first visit of a session the banner headline arrives overwritten and a red pen strikes out the fat ("generously", "carefully", "unnecessary"), then the line collapses to its final form. Repeat visits show the struck words standing, like a kept proof.
+- **The wire** types rotating bulletins above the masthead. It pauses on hover, prints nothing, and stands still for reduced-motion visitors.
+- The `[ press: off ]` toggle in the slug bar switches on a synthesized press-room rumble (WebAudio, no audio files; `localStorage: oe-press`). It is OFF by default.
+- The dateline always shows today's date via JS, and the edition number climbs with the calendar. From the second visit the weather ear and corrections box rotate (`localStorage: oe-visits`).
+- The crossword solves itself on request; 1 Across arrives already pencilled in. It prints unsolved.
+- Assets are versioned (`gazette.css?v=7`). **Bump the number on every design change** so nobody gets a stale stylesheet.
+- `⌘P` prints a proper A4 broadsheet. Chrome, sound toggle and animations drop out; columns and figures survive.
+
+---
+
+## How to publish free on GitHub Pages
+
+The site lives at: **https://omarelewa.github.io/portfolio/**
+
+Deploys from branch `main` of `github.com/omarelewa/portfolio` (Settings → Pages → Deploy from a branch → `main` / root). Publish loop:
 
 ```bash
-# inside the unzipped "portfolio" folder
-git init
-git add .
-git commit -m "Portfolio site"
-git branch -M main
-git remote add origin https://github.com/omarelewa/portfolio.git
-git push -u origin main
+git add -A
+git commit -m "Update the paper"
+git push
 ```
 
-Then enable Pages under **Settings → Pages** as in step 4 above.
+Pages redeploys in about a minute.
 
 ---
 
-## Editing your contact details
+## Editing contact details
 
-There's a live **Contact** section near the bottom of `index.html` (id `contact`), with a
-matching `Contact` link in the `<nav>`. It holds three channels — email, phone (`tel:`), and
-WhatsApp (`wa.me`) — plus a repeat of the email in the footer. To change any of them, edit the
-`href` and visible text on those links. To add a channel (e.g. LinkedIn or Instagram), copy one
-of the `<a class="ch">…</a>` blocks and swap in the new label, value, and link. No rebuild needed.
+Contact appears twice: the **Letters to the Editor** section in `index.html`, and the **Enquire within** box on every `services/*.html` page. Channels: email (`mailto:`), phone (`tel:`), WhatsApp (`wa.me`). Edit the `href` and the visible text together.
 
 ---
 
 ## Credits
 
-Type: Fraunces · Hanken Grotesk · IBM Plex Mono · Aref Ruqaa (Arabic).
+Type: Old Standard TT · Oswald · UnifrakturMaguntia (nameplate) · Courier Prime (typed exhibits) · Amiri (Arabic).
 Built as a static site, hosted on GitHub Pages.

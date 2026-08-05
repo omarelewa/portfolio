@@ -1,0 +1,646 @@
+/* ============================================================
+   THE CAIRO COPY — shared design system
+   Omar Elewa · portfolio · old Cairo broadsheet
+   Newsprint ivory · press ink · one drop of red
+   Set in Old Standard TT & Oswald · masthead in blackletter
+   Arabic set in Amiri (Bulaq, spiritually)
+   ============================================================ */
+
+:root{
+  --paper:#F3EDDC;
+  --paper-hi:#F8F4E7;
+  --paper-lo:#EAE2CB;
+  --ink:#1E1B15;
+  --ink-soft:#4A4438;
+  --ink-mid:#6E6654;
+  --ink-faint:#A79C82;
+  --rule:#C9BEA0;
+  --rule-soft:#DCD3B9;
+  --red:#A93226;
+
+  --serif:"Old Standard TT",Georgia,"Times New Roman",serif;
+  --gothic:"Oswald","Arial Narrow",sans-serif;
+  --black:"UnifrakturMaguntia","Old English Text MT",serif;
+  --mono:"Courier Prime","Courier New",monospace;
+  --arabic:"Amiri","Times New Roman",serif;
+
+  --page:1200px;
+  --col:640px;
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+
+body{
+  font-family:var(--serif);
+  background:var(--paper);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+  position:relative;
+}
+
+/* newsprint grain */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  opacity:.05; mix-blend-mode:multiply;
+}
+/* the center fold + aged edges */
+body::after{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:
+    linear-gradient(90deg, transparent 49.2%, rgba(30,27,21,.045) 49.9%, rgba(30,27,21,.06) 50%, rgba(30,27,21,.045) 50.1%, transparent 50.8%),
+    radial-gradient(120% 90% at 50% -10%, rgba(167,140,60,.06), transparent 55%),
+    radial-gradient(150% 60% at 50% 115%, rgba(30,27,21,.05), transparent 60%);
+}
+@media (max-width:900px){
+  body::after{
+    background:
+      radial-gradient(120% 90% at 50% -10%, rgba(167,140,60,.06), transparent 55%),
+      radial-gradient(150% 60% at 50% 115%, rgba(30,27,21,.05), transparent 60%);
+  }
+}
+
+::selection{ background:var(--ink); color:var(--paper); }
+a{ color:inherit; text-decoration:none; }
+img{ max-width:100%; display:block; }
+a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-offset:3px; }
+
+.page{ width:100%; max-width:var(--page); margin:0 auto; padding:0 clamp(16px,4vw,48px); position:relative; z-index:1; }
+
+/* ---------- rules (the lines that make a newspaper) ---------- */
+.r{ border:0; border-top:1px solid var(--rule); }
+.r-heavy{ border:0; border-top:3px solid var(--ink); }
+.r-double{ border:0; border-top:1px solid var(--ink); position:relative; height:4px; }
+.r-double::after{ content:""; position:absolute; left:0; right:0; top:3px; border-top:1px solid var(--ink); }
+.r-oxford{ border:0; border-top:3px solid var(--ink); position:relative; height:6px; }
+.r-oxford::after{ content:""; position:absolute; left:0; right:0; top:5px; border-top:1px solid var(--ink); }
+
+/* ---------- typographic vocabulary ---------- */
+.gothic{ font-family:var(--gothic); }
+.kick{
+  font-family:var(--gothic); font-weight:500; font-size:11px;
+  letter-spacing:.28em; text-transform:uppercase; color:var(--ink-mid);
+}
+.kick .red, .red{ color:var(--red); }
+
+.headline{
+  font-family:var(--serif); font-weight:700; text-transform:uppercase;
+  line-height:1.04; letter-spacing:.005em; color:var(--ink);
+}
+.headline a{ transition:color .25s; }
+.headline a:hover{ color:var(--red); }
+
+.deck{
+  font-family:var(--serif); font-style:italic; font-weight:400;
+  color:var(--ink-soft); line-height:1.5;
+}
+
+.byline{
+  font-family:var(--gothic); font-weight:500; font-size:10.5px;
+  letter-spacing:.24em; text-transform:uppercase; color:var(--ink-mid);
+  display:flex; align-items:center; gap:12px;
+}
+.byline::before, .byline::after{ content:""; flex:1; border-top:1px solid var(--rule); }
+
+.dateline{ font-weight:700; letter-spacing:.04em; }
+.dateline .place{ text-transform:uppercase; }
+
+/* body text set the old way: justified, hyphenated */
+.copy{ text-align:justify; hyphens:auto; -webkit-hyphens:auto; }
+.copy p + p{ margin-top:.65em; text-indent:1.4em; }
+
+/* multi-column body with rules */
+.cols-2, .cols-3{
+  column-gap:30px; column-rule:1px solid var(--rule-soft);
+}
+.cols-2{ column-count:2; }
+.cols-3{ column-count:3; }
+@media (max-width:860px){ .cols-3{ column-count:2; } }
+@media (max-width:620px){ .cols-2, .cols-3{ column-count:1; } }
+
+/* drop cap for lead paragraphs */
+.dropcap::first-letter{
+  font-family:var(--serif); font-weight:700; float:left;
+  font-size:3.05em; line-height:.82; padding:.06em .12em 0 0;
+}
+
+/* the printer's fist — the original call-to-action */
+.fist{ font-style:normal; color:var(--red); display:inline-block; transition:transform .25s ease; }
+.contd{
+  font-family:var(--serif); font-style:italic; font-size:13.5px; color:var(--ink-mid);
+  display:inline-flex; align-items:baseline; gap:8px; transition:color .25s;
+}
+.contd:hover{ color:var(--red); }
+.contd:hover .fist{ transform:translateX(4px); }
+
+/* Arabic, set in metal */
+.ar{ font-family:var(--arabic); direction:rtl; unicode-bidi:isolate; font-style:normal; }
+
+/* typed copy, as filed (the manuscript inside the newspaper) */
+.filed{
+  font-family:var(--mono); font-size:14px; line-height:1.75;
+  background:var(--paper-hi); border:1px solid var(--rule);
+  padding:18px 20px; position:relative;
+}
+.filed .filed-tag{
+  position:absolute; top:-9px; left:12px; background:var(--paper-hi);
+  font-family:var(--gothic); font-size:9.5px; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--ink-mid); padding:0 8px;
+}
+
+/* ---------- boxes ---------- */
+.box{
+  border:1px solid var(--ink); padding:14px 16px; background:var(--paper-hi);
+}
+.box--double{ box-shadow:0 0 0 1px var(--paper-hi), 0 0 0 2px var(--ink); border-width:1px; margin:2px; }
+.box .bhead{
+  font-family:var(--gothic); font-weight:600; font-size:11px;
+  letter-spacing:.26em; text-transform:uppercase; text-align:center;
+  border-bottom:1px solid var(--rule); padding-bottom:8px; margin-bottom:10px;
+}
+.box .bhead.red{ color:var(--red); border-bottom-color:var(--rule); }
+
+/* halftone "photograph" block */
+.plate{
+  display:block;
+  border:1px solid var(--ink); background:var(--paper-hi); position:relative;
+  padding:clamp(22px,3vw,34px) clamp(18px,2.5vw,28px);
+  text-align:center;
+}
+.plate::before{
+  content:""; position:absolute; inset:6px; pointer-events:none;
+  background-image:radial-gradient(rgba(30,27,21,.16) .8px, transparent 1px);
+  background-size:5px 5px;
+}
+.plate > *{ position:relative; }
+.plate .caption{
+  margin-top:12px; font-size:12.5px; font-style:italic; color:var(--ink-soft);
+  border-top:1px solid var(--rule); padding-top:9px; text-align:left;
+}
+
+/* the buildup: the whisper before the name lands */
+.buildup{
+  font-family:var(--serif); font-style:italic; font-size:13.5px; line-height:1.5;
+  color:var(--ink-soft); margin:2px 0 7px; max-width:52ch;
+}
+.buildup + .cname{ display:inline-block; }
+
+/* ---------- classifieds ---------- */
+.classified{
+  break-inside:avoid; padding:12px 2px 14px;
+  border-bottom:1px dotted var(--rule);
+  font-size:14px; line-height:1.55;
+}
+.classified .cname{
+  font-family:var(--gothic); font-weight:600; font-size:12px;
+  letter-spacing:.2em; text-transform:uppercase;
+}
+.classified .cname .no{ color:var(--red); margin-right:6px; }
+.classified p{ margin-top:4px; color:var(--ink-soft); }
+
+/* ---------- the department bar ---------- */
+.dept{
+  display:flex; align-items:center; gap:16px; margin:0 0 22px;
+}
+.dept .dline{ flex:1; border-top:3px solid var(--ink); position:relative; }
+.dept .dline::after{ content:""; position:absolute; left:0; right:0; top:2px; border-top:1px solid var(--ink); }
+.dept h2, .dept .dttl{
+  font-family:var(--gothic); font-weight:600; font-size:13px;
+  letter-spacing:.34em; text-transform:uppercase; white-space:nowrap;
+}
+.dept .dsub{ font-family:var(--serif); font-style:italic; font-size:12.5px; color:var(--ink-mid); white-space:nowrap; }
+@media (max-width:640px){ .dept .dsub{ display:none; } }
+
+/* ---------- briefs (story cards) ---------- */
+.brief{
+  break-inside:avoid; -webkit-column-break-inside:avoid;
+  padding:16px 0 18px; border-top:1px solid var(--ink);
+  display:block;
+}
+.brief .bkick{
+  font-family:var(--gothic); font-weight:500; font-size:10px;
+  letter-spacing:.26em; text-transform:uppercase; color:var(--ink-mid);
+  display:flex; justify-content:space-between; gap:10px;
+}
+.brief .bkick .pg{ color:var(--ink-faint); }
+.brief h3{
+  font-family:var(--serif); font-weight:700; text-transform:uppercase;
+  font-size:21px; line-height:1.1; margin:9px 0 7px; transition:color .25s;
+}
+.brief h3 .ar{ text-transform:none; }
+.brief .bsum{ font-size:13.8px; color:var(--ink-soft); line-height:1.55; }
+.brief .bsum .ar{ font-size:15px; }
+.brief .bfoot{ margin-top:10px; }
+.brief:hover h3{ color:var(--red); }
+.brief.hidden{ display:none; }
+
+/* ---------- masthead chrome shared with inside pages ---------- */
+.pgstrip{
+  display:flex; align-items:baseline; justify-content:space-between; gap:14px;
+  font-family:var(--gothic); font-weight:500; font-size:10.5px;
+  letter-spacing:.24em; text-transform:uppercase; color:var(--ink-mid);
+  padding:12px 0 10px;
+}
+.pgstrip .pttl{ color:var(--ink); font-weight:600; }
+.pgstrip a:hover{ color:var(--red); }
+
+/* fixed slug for scrolling */
+.slug{
+  position:fixed; top:0; left:0; right:0; z-index:60;
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  padding:10px clamp(16px,4vw,48px);
+  font-family:var(--gothic); font-weight:500; font-size:10.5px;
+  letter-spacing:.22em; text-transform:uppercase; color:var(--ink-soft);
+  transform:translateY(-110%); transition:transform .35s ease;
+  background:rgba(243,237,220,.94);
+  -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule);
+}
+.slug.scrolled{ transform:translateY(0); }
+.slug .who{ font-weight:600; color:var(--ink); white-space:nowrap; }
+.slug .links{ display:flex; align-items:center; gap:clamp(10px,2.4vw,24px); }
+.slug .links a{ white-space:nowrap; transition:color .25s; }
+.slug .links a:hover{ color:var(--red); }
+@media (max-width:660px){ .slug .links a.hideable{ display:none; } }
+
+/* the press-sound toggle */
+.press-toggle{
+  font-family:var(--gothic); font-weight:500; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
+  background:none; border:1px solid var(--rule); color:var(--ink-mid);
+  padding:4px 9px; cursor:pointer; transition:color .25s, border-color .25s; white-space:nowrap;
+}
+.press-toggle:hover{ color:var(--ink); border-color:var(--ink-mid); }
+.press-toggle[aria-pressed="true"]{ color:var(--red); border-color:var(--red); }
+
+/* ---------- ornaments ---------- */
+.orn{ text-align:center; color:var(--ink-mid); font-size:15px; letter-spacing:1em; text-indent:1em; user-select:none; }
+.endmark{ color:var(--red); font-size:.8em; vertical-align:.08em; }
+
+/* -30- */
+.thirty{
+  text-align:center; font-family:var(--mono); font-size:13px; letter-spacing:.3em; text-indent:.3em;
+  color:var(--ink-mid); padding:30px 0 10px; user-select:none;
+}
+
+/* ---------- hot off the press (entrance) ---------- */
+.js.pressing .press{
+  clip-path:inset(-2% 100% -2% 0);
+  opacity:.001;
+}
+.js.pressing .press.rolled{
+  clip-path:inset(-2% 0% -2% 0); opacity:1;
+  transition:clip-path .7s cubic-bezier(.25,.6,.2,1), opacity .1s linear;
+}
+.js.pressing .press-settle{ opacity:0; transform:translateY(8px); }
+.js.pressing .press-settle.rolled{ opacity:1; transform:none; transition:opacity .6s ease, transform .6s ease; }
+
+/* scroll reveals: pages settling */
+.js .rv{ opacity:0; transform:translateY(10px); transition:opacity .65s ease, transform .65s ease; }
+.js .rv.in{ opacity:1; transform:none; }
+.js .rv.d1{ transition-delay:.08s; } .js .rv.d2{ transition-delay:.16s; } .js .rv.d3{ transition-delay:.24s; }
+
+/* ---------- back to front page (inside pages) ---------- */
+.backfront{
+  position:fixed; left:14px; bottom:14px; z-index:70;
+  font-family:var(--gothic); font-weight:500; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--ink); background:rgba(248,244,231,.94); border:1px solid var(--rule);
+  padding:9px 13px; box-shadow:0 8px 22px -12px rgba(30,27,21,.45);
+  -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+  display:inline-flex; align-items:center; gap:8px;
+  transition:transform .25s ease, color .25s ease, border-color .25s ease;
+}
+.backfront:hover{ transform:translateY(-2px); color:var(--red); border-color:var(--ink-mid); }
+.backfront .ba{ display:inline-block; transition:transform .25s ease; }
+.backfront:hover .ba{ transform:translateX(-3px); }
+@media (max-width:520px){ .backfront{ left:10px; bottom:10px; padding:8px 11px; } }
+
+/* ---------- inside pages (Section B + the work) ---------- */
+.inside{ max-width:880px; margin:0 auto; }
+.inside .ikick{ text-align:center; margin:clamp(26px,4vw,42px) 0 12px; }
+.inside h1.headline{ text-align:center; font-size:clamp(32px,5.8vw,60px); max-width:18ch; margin:0 auto; }
+.inside .deck{ text-align:center; font-size:clamp(15px,1.9vw,18.5px); max-width:46ch; margin:14px auto 0; }
+.inside .byline{ max-width:460px; margin:20px auto clamp(26px,4vw,38px); }
+.inside .copy{ font-size:15.5px; }
+
+.duo-box{
+  display:grid; grid-template-columns:1fr 1fr; gap:22px;
+  margin-top:clamp(26px,4vw,38px); align-items:stretch;
+}
+@media (max-width:720px){ .duo-box{ grid-template-columns:1fr; } }
+.duo-box .box p{ font-size:14px; line-height:1.6; color:var(--ink-soft); }
+.duo-box .box p + p{ margin-top:8px; }
+.duo-box .box .contd{ margin-top:10px; display:inline-flex; }
+
+.cta-links{ display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:10px; }
+
+.nextbar{
+  display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  margin-top:clamp(30px,4.5vw,44px); padding-top:16px; border-top:1px solid var(--rule);
+}
+
+/* ---------- small print ---------- */
+.smallprint{
+  font-size:11.5px; color:var(--ink-mid); line-height:1.9; letter-spacing:.02em;
+}
+.smallprint a{ border-bottom:1px solid var(--rule); transition:color .25s, border-color .25s; }
+.smallprint a:hover{ color:var(--ink); border-color:var(--ink); }
+
+.visually-hidden{
+  position:absolute; width:1px; height:1px; margin:-1px; padding:0;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+}
+
+/* ---------- front-page art (the fold) ---------- */
+.plate--art{ padding:clamp(26px,3.5vw,44px) clamp(20px,3vw,34px) clamp(14px,2vw,20px); }
+.plate--art::before{ background-size:4px 4px; }
+.plate .credit{
+  display:block; margin-top:7px; text-align:right;
+  font-family:var(--gothic); font-weight:400; font-size:9px;
+  letter-spacing:.18em; text-transform:uppercase; color:var(--ink-faint);
+}
+a.plate{ transition:background .3s ease; }
+a.plate:hover{ background:var(--paper); }
+
+/* ---------- the crossword ---------- */
+.xword{ break-inside:avoid; -webkit-column-break-inside:avoid; margin-bottom:6px; }
+.xw-grid{
+  display:grid; grid-template-columns:repeat(5,1fr); gap:2px;
+  background:var(--ink); border:2px solid var(--ink);
+  max-width:230px; margin:8px auto 14px;
+}
+.xw-cell{
+  aspect-ratio:1/1; background:var(--paper-hi); position:relative;
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--mono); font-size:18px;
+}
+.xw-cell.xw-block{ background:var(--ink); }
+.xw-cell i{
+  position:absolute; top:0; left:3px; font-style:normal;
+  font-family:var(--gothic); font-size:8px; color:var(--ink-mid);
+}
+.xw-cell b{ opacity:0; transform:scale(.55); }
+.xw-cell.on b{ opacity:1; transform:none; transition:opacity .16s ease, transform .2s cubic-bezier(.2,.9,.3,1.35); }
+.xw-clues{ list-style:none; font-size:12.5px; font-style:italic; line-height:1.65; color:var(--ink-soft); }
+.xw-clues b{
+  font-family:var(--gothic); font-style:normal; font-weight:600; font-size:9.5px;
+  letter-spacing:.14em; color:var(--red); margin-right:7px;
+}
+.xw-foot{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:13px; flex-wrap:wrap; }
+.xw-stamp{
+  font-family:var(--gothic); font-weight:600; font-size:9px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--red); border:1.5px solid var(--red); padding:4px 8px; transform:rotate(-4deg);
+  opacity:0; transition:opacity .35s ease .25s;
+}
+.xword.solved .xw-stamp{ opacity:1; }
+
+/* ---------- vintage display ads ---------- */
+.vintage-ad{
+  break-inside:avoid; -webkit-column-break-inside:avoid; text-align:center; margin-bottom:6px;
+  border:1px solid var(--ink); box-shadow:inset 0 0 0 3px var(--paper-hi), inset 0 0 0 4px var(--ink);
+  padding:24px 20px 20px; background:var(--paper-hi);
+}
+.vintage-ad .va-tag{
+  display:block; font-family:var(--gothic); font-weight:400; font-size:8.5px;
+  letter-spacing:.34em; text-transform:uppercase; color:var(--ink-faint);
+}
+.vintage-ad .va-head{
+  font-family:var(--serif); font-weight:700; text-transform:uppercase;
+  font-size:clamp(19px,2vw,23px); line-height:1.15; margin:10px 0 6px;
+}
+.vintage-ad .va-sub{ font-style:italic; font-size:13px; color:var(--ink-soft); max-width:30ch; margin:0 auto 10px; }
+
+/* ---------- printed letters ---------- */
+.printed-letter{ border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:14px 4px 12px; margin-bottom:18px; }
+.printed-letter .pl-body{ font-style:italic; font-size:14.5px; color:var(--ink-soft); }
+.printed-letter .pl-sig{
+  display:block; text-align:right; font-family:var(--gothic); font-weight:500; font-size:9.5px;
+  letter-spacing:.24em; text-transform:uppercase; color:var(--ink-mid); margin-top:6px;
+}
+.printed-letter .pl-reply{ margin-top:10px; padding-top:9px; border-top:1px dotted var(--rule); font-size:14.5px; }
+.printed-letter .pl-reply b{
+  font-family:var(--gothic); font-weight:600; font-size:10px; letter-spacing:.2em;
+  text-transform:uppercase; color:var(--red);
+}
+
+/* ---------- engraved cuts (brief illustrations) ---------- */
+.brief-cut{
+  float:right; width:72px; margin:6px 0 8px 12px; color:var(--ink-soft);
+  border:1px solid var(--rule); padding:5px; background:var(--paper-hi);
+}
+.brief-cut svg{ display:block; width:100%; height:auto; }
+
+.print-only{ display:none; }
+
+/* ============================================================
+   THE LIFE PACK — letterpress theatre, the red pen, ambient life
+   ============================================================ */
+
+/* ---------- the red pen (banner performs the edit) ---------- */
+.banner .cut{
+  display:inline-block; white-space:nowrap; position:relative;
+  max-width:9.5em; vertical-align:bottom; overflow:hidden;
+}
+.banner .cut::after{
+  content:""; position:absolute; left:2%; right:4%; top:54%; height:.06em; min-height:3px;
+  background:var(--red); transform:rotate(-1.2deg); opacity:.85;
+}
+/* static + repeat visits: words stand struck, like a kept proof */
+html:not(.pen-arm) .banner .cut{ color:var(--ink-faint); }
+/* first visit: words start clean, the pen works live */
+.js.pen-arm .banner .cut{ color:inherit; }
+.js.pen-arm .banner .cut::after{ transform:rotate(-1.2deg) scaleX(0); transform-origin:left center; }
+.js.pen-arm .banner .cut.struck{ color:var(--ink-faint); transition:color .3s ease .15s; }
+.js.pen-arm .banner .cut.struck::after{
+  transform:rotate(-1.2deg) scaleX(1);
+  transition:transform .38s cubic-bezier(.3,.6,.3,1);
+}
+.js.pen-arm.pen-cut .banner .cut{
+  max-width:0; opacity:0;
+  transition:max-width .5s cubic-bezier(.6,0,.3,1), opacity .35s ease;
+}
+.edited-note{
+  text-align:center; font-family:var(--gothic); font-weight:400; font-size:9.5px;
+  letter-spacing:.26em; text-transform:uppercase; color:var(--ink-faint); margin-top:10px;
+}
+.edited-note .red{ color:var(--red); }
+.js.pen-arm .edited-note{ opacity:0; transform:translateY(3px); }
+.js.pen-arm.pen-done .edited-note{
+  opacity:1; transform:none; transition:opacity .5s ease .1s, transform .5s ease .1s;
+}
+
+/* ---------- letterpress theatre (systematic, auto-instrumented) ---------- */
+/* department rules draw themselves */
+.js .rvd .dline{ transform:scaleX(0); transform-origin:left center; }
+.js .rvd.in .dline{ transform:scaleX(1); transition:transform .75s cubic-bezier(.3,.6,.2,1) .12s; }
+/* inside-page headlines stamp in with a touch of ink squash */
+.js h1.headline.rv{ transform:translateY(8px) scale(.965); }
+.js h1.headline.rv.in{
+  transform:none;
+  transition:opacity .5s ease, transform .6s cubic-bezier(.22,1.35,.32,1);
+}
+/* brief headlines settle a half-beat after their card */
+.js .brief.rv h3{ transform:translateY(5px) scale(.985); transition:transform .5s cubic-bezier(.22,1.3,.32,1) .12s, color .25s; }
+.js .brief.rv.in h3{ transform:none; }
+/* the picked-up-paper hover */
+@media (hover:hover){
+  .brief{ transition:transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s; }
+  .brief:hover{ transform:translateY(-2px); box-shadow:0 14px 26px -20px rgba(30,27,21,.5); }
+  .vintage-ad{ transition:transform .3s ease, box-shadow .3s ease; }
+  .vintage-ad:hover{ transform:rotate(-.4deg) translateY(-1px); box-shadow:0 12px 24px -18px rgba(30,27,21,.45); }
+  .vintage-ad:hover .va-head{ color:var(--red); transition:color .3s; }
+  a.plate{ transition:background .3s ease, transform .35s ease, box-shadow .35s ease; }
+  a.plate:hover{ transform:rotate(.35deg) scale(1.004); box-shadow:0 16px 32px -22px rgba(30,27,21,.5); }
+  .classified, .lrow{ transition:background .25s ease, transform .25s ease; }
+  a.classified:hover{ transform:translateX(3px); }
+}
+
+/* ---------- the wire (front page ticker) ---------- */
+.wire{
+  display:flex; align-items:baseline; gap:12px; overflow:hidden;
+  border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  padding:6px 2px 5px; margin-bottom:clamp(14px,2vw,22px);
+  font-family:var(--gothic); font-weight:500; font-size:10px;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--ink-mid);
+  white-space:nowrap;
+}
+.wire .wlab{ color:var(--red); font-weight:600; flex:none; }
+.wire .wlab::after{ content:" \00B7"; color:var(--rule); }
+.wire .wtext{ overflow:hidden; text-overflow:ellipsis; }
+.wire .wcaret{
+  flex:none; width:7px; height:11px; background:var(--ink-faint);
+  align-self:center; animation:wblink 1.05s steps(1) infinite;
+}
+@keyframes wblink{ 50%{ opacity:0; } }
+
+/* ---------- human traces ---------- */
+.tea-ring{
+  position:absolute; pointer-events:none; z-index:0;
+  width:clamp(90px,12vw,150px); aspect-ratio:1;
+  top:clamp(8px,2vw,26px); right:clamp(10px,4vw,70px);
+  transform:rotate(-8deg);
+}
+.class-sec{ position:relative; }
+.class-sec > .dept, .class-sec > .adwall{ position:relative; z-index:1; }
+.circled{ position:relative; display:inline-block; }
+.circled::after{
+  content:""; position:absolute; inset:-4px -9px -5px -7px; pointer-events:none;
+  border:1.6px solid var(--red); border-radius:50%;
+  transform:rotate(-2.4deg); opacity:.7;
+}
+/* the crossword: someone already pencilled in 1 Across */
+.xword:not(.solving) .xw-cell.pencil b{
+  opacity:.75; color:#6e6250; font-weight:400; font-style:italic;
+  transform:rotate(-5deg) translateY(-1px);
+}
+.xword:not(.solving) .xw-cell.pencil:nth-child(2) b{ transform:rotate(3deg) translateY(1px); }
+.xword:not(.solving) .xw-cell.pencil:nth-child(4) b{ transform:rotate(-2deg); }
+.xword.solving .xw-cell.pencil b{ font-style:normal; }
+
+/* ---------- engraved weather sun ---------- */
+.ear .sun{ float:left; width:26px; height:26px; margin:2px 8px 0 0; color:var(--ink-soft); }
+.ear .sun .rays{ transform-origin:50% 50%; animation:rayspin 80s linear infinite; }
+@keyframes rayspin{ to{ transform:rotate(360deg); } }
+
+/* ---------- figures: engraved editorial art ---------- */
+.fig{
+  border:1px solid var(--ink); background:var(--paper-hi); position:relative;
+  padding:clamp(16px,2.5vw,26px) clamp(16px,2.5vw,26px) clamp(12px,2vw,18px);
+  margin-top:clamp(26px,4vw,38px);
+}
+.fig::before{
+  content:""; position:absolute; inset:5px; pointer-events:none;
+  background-image:radial-gradient(rgba(30,27,21,.13) .7px, transparent 1px);
+  background-size:5px 5px;
+}
+.fig > *{ position:relative; }
+.fig svg{ display:block; width:100%; height:auto; color:var(--ink-soft); }
+.fig .figcap{
+  margin-top:12px; border-top:1px solid var(--rule); padding-top:8px;
+  font-family:var(--gothic); font-weight:500; font-size:9.5px;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--ink-mid);
+  display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+}
+.fig .figcap b{ color:var(--red); font-weight:600; }
+.fig .flabel{
+  font-family:var(--gothic); font-weight:500; font-size:9px; letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.fig .fserif{ font-family:var(--serif); }
+.fig .far{ font-family:var(--arabic); }
+.fig .flabel:not([fill]){ fill:var(--ink-mid); }
+.fig .fserif:not([fill]){ fill:var(--ink); }
+.fig .far:not([fill]){ fill:var(--ink); }
+
+/* ---------- homepage furniture ---------- */
+.frieze{ margin-top:10px; color:var(--ink-soft); }
+.frieze svg{ display:block; width:100%; height:auto; }
+.divider{ display:flex; align-items:center; gap:16px; padding:clamp(8px,1.4vw,16px) 0; }
+.divider::before, .divider::after{ content:""; flex:1; border-top:1px solid var(--rule); }
+.divider svg{ width:22px; height:22px; color:var(--ink-mid); flex:none; }
+.stamp-first{
+  position:absolute; top:clamp(4px,1.4vw,18px); right:clamp(2px,2vw,26px); z-index:2;
+  font-family:var(--gothic); font-weight:600; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase;
+  color:var(--red); border:2px solid var(--red); padding:6px 10px;
+  transform:rotate(7deg); opacity:.72; pointer-events:none;
+}
+@media (max-width:700px){ .stamp-first{ display:none; } }
+.editor-cut{
+  float:left; width:64px; margin:4px 14px 6px 0; color:var(--ink-soft);
+  border:1px solid var(--rule); padding:5px; background:var(--paper-hi);
+}
+.editor-cut svg{ display:block; width:100%; height:auto; }
+
+/* ---------- the page turns (cross-document view transitions) ---------- */
+@view-transition{ navigation:auto; }
+@media (prefers-reduced-motion:no-preference){
+  ::view-transition-old(root){ animation:pageout .22s ease both; }
+  ::view-transition-new(root){ animation:pagein .3s ease both; }
+}
+@keyframes pageout{ to{ opacity:0; transform:translateX(-12px); } }
+@keyframes pagein{ from{ opacity:0; transform:translateX(16px); } }
+
+/* ---------- fallbacks ---------- */
+@media (prefers-reduced-motion:reduce){
+  *{ animation:none !important; transition:none !important; }
+  html{ scroll-behavior:auto; }
+  .js .rv, .rv{ opacity:1 !important; transform:none !important; }
+  .js.pressing .press{ clip-path:none; opacity:1; }
+  .js .press-settle{ opacity:1; transform:none; }
+  .slug{ transition:none; }
+  .js .rvd .dline{ transform:none !important; }
+  .js h1.headline.rv, .js .brief.rv h3{ transform:none !important; }
+  .js .edited-note{ opacity:1 !important; transform:none !important; }
+  .wire .wcaret{ display:none; }
+}
+
+@media print{
+  @page{ size:A4; margin:12mm; }
+  html{ scroll-behavior:auto; }
+  body{ background:#fff; font-size:10.5pt; }
+  body::before, body::after{ display:none; }
+  .slug, .backfront, .press-toggle, .xw-solve, .filter, .emptymsg{ display:none !important; }
+  .js .rv, .rv{ opacity:1 !important; transform:none !important; }
+  .js.pressing .press{ clip-path:none !important; opacity:1 !important; }
+  .js .press-settle, .press-settle{ opacity:1 !important; transform:none !important; }
+  .brief, .classified, .box, .plate, .xword, .vintage-ad, .filed, .printed-letter, .duo-box > *{
+    break-inside:avoid; page-break-inside:avoid;
+  }
+  .brief.hidden{ display:block !important; }
+  .briefwall, .adwall{ columns:2 !important; column-gap:26px; }
+  .print-only{ display:block !important; }
+  /* the crossword prints unsolved, as a crossword should */
+  .xw-cell b{ opacity:0 !important; }
+  .xw-stamp{ display:none !important; }
+  /* except 1 Across, which the reader already pencilled in */
+  .xw-cell.pencil b{ opacity:.75 !important; }
+  .js .rvd .dline{ transform:none !important; }
+  .js h1.headline.rv, .js .brief.rv h3{ transform:none !important; }
+  .js .edited-note{ opacity:1 !important; transform:none !important; }
+  .wire{ display:none !important; }
+  .tea-ring{ display:none !important; }
+}

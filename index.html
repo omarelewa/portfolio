@@ -4,775 +4,586 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Omar Elewa, Copywriter &amp; Brand Strategist</title>
-<meta name="description" content="Omar Elewa, copywriter and brand strategist in Cairo. I name things and write the words brands actually need, in Arabic and English. Some of the work is below.">
+<meta name="description" content="Omar Elewa, copywriter and brand strategist in Cairo. Naming, verbal identity, strategy and advertising, in Arabic and English. Printed as THE CAIRO COPY.">
 <meta name="author" content="Omar Elewa">
-<meta name="theme-color" content="#FAF6EE">
+<meta name="theme-color" content="#F3EDDC">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Omar Elewa, Copywriter & Brand Strategist">
-<meta property="og:description" content="I name things and write the words brands actually need, in Arabic and English. Work from Cairo.">
+<meta property="og:title" content="Omar Elewa, Copywriter &amp; Brand Strategist">
+<meta property="og:description" content="THE CAIRO COPY. All the news that's fit to cut. Naming and words for brands, in Arabic and English.">
 <meta property="og:locale" content="en">
-<script>document.documentElement.classList.add('js');</script>
+<meta property="og:url" content="https://omarelewa.github.io/portfolio/">
+<meta property="og:image" content="https://omarelewa.github.io/portfolio/assets/og-front-page.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The front page of THE CAIRO COPY: Local man paid to remove words.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Omar Elewa, Copywriter &amp; Brand Strategist">
+<meta name="twitter:description" content="THE CAIRO COPY. All the news that's fit to cut.">
+<meta name="twitter:image" content="https://omarelewa.github.io/portfolio/assets/og-front-page.png">
 
-<!-- Favicon: OE monogram -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231A1712'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='52' fill='%23FAF6EE' text-anchor='middle' font-style='italic'%3Eoe%3C/text%3E%3C/svg%3E">
+<script>
+  document.documentElement.classList.add('js');
+  (function(){try{
+    var r = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!r && sessionStorage.getItem('oe-pressed') !== '1') document.documentElement.classList.add('pressing','pen-arm');
+  }catch(e){}})();
+</script>
+
+<!-- Favicon: the nameplate initial -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23F3EDDC'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-weight='bold' font-size='52' fill='%231E1B15' text-anchor='middle'%3EC%3C/text%3E%3Crect x='20' y='76' width='60' height='4' fill='%23A93226'/%3E%3Crect x='20' y='83' width='60' height='2' fill='%231E1B15'/%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&family=Courier+Prime:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<!-- the blackletter loads only its ten glyphs: the nameplate and nothing else -->
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&text=TheCairopy.&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/gazette.css?v=7">
 
 <style>
-  :root{
-    --paper:#FAF6EE;
-    --paper-2:#F2ECDF;
-    --paper-3:#EAE2D1;
-    --card:#FFFDF8;
-    --ink:#1A1712;
-    --ink-soft:#5C5448;
-    --ink-mid:#6E6656;
-    --ink-faint:#B3AB99;
-    --line:#E5DDCC;
-    --line-soft:#EEE7D8;
-    --gold:#D8B45A;
-    --gold-soft:#E2C36C;
-
-    /* featured (Akleh): warm, dark, shawarma-fire */
-    --feat-bg:#1B130C;
-    --amber:#F0A93C;
-    --amber-2:#F7C457;
-    --chili:#D8412B;
-    --cream:#F4ECD7;
-    --cream-soft:#E0D3BB;
-    --feat-muted:#B6A689;
-
-    --serif:"Fraunces", Georgia, "Times New Roman", serif;
-    --sans:"Hanken Grotesk", system-ui, sans-serif;
-    --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
-    --ar:"Aref Ruqaa", "Times New Roman", serif;
-
-    --maxw:1240px;
+  /* ============ MASTHEAD ============ */
+  .mast{ padding-top:clamp(18px,3vw,30px); }
+  .ears{
+    display:flex; justify-content:space-between; align-items:stretch; gap:14px; margin-bottom:10px;
   }
-
-  *{ box-sizing:border-box; margin:0; padding:0; }
-  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
-
-  body{
-    font-family:var(--sans);
-    background:var(--paper);
-    color:var(--ink);
-    font-size:17px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    text-rendering:optimizeLegibility;
-    overflow-x:hidden;
-    position:relative;
+  .ear{
+    border:1px solid var(--rule); padding:8px 12px; max-width:220px;
+    font-family:var(--gothic); font-weight:400; font-size:10px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--ink-mid); line-height:1.7;
   }
+  .ear b{ font-weight:600; color:var(--ink); display:block; letter-spacing:.22em; font-size:9.5px; }
+  .ear .red{ color:var(--red); }
+  @media (max-width:700px){ .ears{ display:none; } }
 
-  body::before{
-    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
-    opacity:.035; mix-blend-mode:multiply;
+  .nameplate{ text-align:center; }
+  .nameplate h1{
+    font-family:var(--black); font-weight:400;
+    font-size:clamp(44px,9.5vw,104px); line-height:1; color:var(--ink);
+    letter-spacing:.01em;
   }
-  body::after{
-    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
-    background:radial-gradient(120% 80% at 50% -10%, rgba(216,180,90,.07), transparent 60%);
+  .nameplate h1 .red{ color:var(--red); }
+  .incorporating{
+    margin-top:8px; font-family:var(--gothic); font-weight:400; font-size:10px;
+    letter-spacing:.3em; text-transform:uppercase; color:var(--ink-mid); text-align:center;
   }
+  .incorporating .ar{ font-size:14px; letter-spacing:0; color:var(--ink-soft); vertical-align:-1px; }
 
-  ::selection{ background:var(--ink); color:var(--paper); }
+  .datebar{
+    margin-top:14px; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink);
+    position:relative; padding:7px 0 6px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:16px;
+    font-family:var(--gothic); font-weight:500; font-size:10.5px;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--ink-soft);
+  }
+  .datebar::before{ content:""; position:absolute; left:0; right:0; top:2px; border-top:1px solid var(--ink); }
+  .datebar::after{ content:""; position:absolute; left:0; right:0; bottom:2px; border-top:1px solid var(--ink); }
+  .datebar .motto{ color:var(--ink); font-weight:600; }
+  @media (max-width:860px){ .datebar .vol{ display:none; } }
+  @media (max-width:560px){ .datebar{ justify-content:center; } .datebar .motto{ display:none; } }
 
-  a{ color:inherit; text-decoration:none; }
-  img{ max-width:100%; display:block; }
+  /* ============ LEAD STORY ============ */
+  .lead{ padding-top:clamp(26px,4vw,44px); padding-bottom:clamp(30px,4vw,48px); position:relative; }
+  .lead .kick{ text-align:center; margin-bottom:14px; }
+  .banner{
+    text-align:center; font-size:clamp(36px,7.2vw,82px);
+    margin:0 auto; max-width:16ch;
+  }
+  .lead .deck{
+    text-align:center; font-size:clamp(15.5px,2vw,19.5px);
+    max-width:52ch; margin:16px auto 0;
+  }
+  .lead .byline{ max-width:520px; margin:22px auto 0; }
 
-  .wrap{ width:100%; max-width:var(--maxw); margin:0 auto; padding:0 clamp(22px,5vw,64px); position:relative; z-index:1; }
+  .leadgrid{
+    display:grid; grid-template-columns:1.35fr 1fr; gap:clamp(24px,3.5vw,40px);
+    margin-top:clamp(24px,3.5vw,36px); align-items:start;
+  }
+  .leadgrid .rail{ border-left:1px solid var(--rule); padding-left:clamp(24px,3.5vw,40px); }
+  @media (max-width:880px){
+    .leadgrid{ grid-template-columns:1fr; }
+    .leadgrid .rail{ border-left:0; padding-left:0; border-top:1px solid var(--rule); padding-top:26px; }
+  }
+  .leadbody{ font-size:15.5px; }
+  .leadbody .contd{ margin-top:14px; }
 
-  .mono{ font-family:var(--mono); font-size:11.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink-mid); }
-  .ar{ font-family:var(--ar); direction:rtl; unicode-bidi:isolate; }
+  .railhead{ font-size:clamp(21px,2.6vw,29px); text-align:center; margin-bottom:14px; }
+  .plate .anthem{ font-size:clamp(46px,5.8vw,74px); font-weight:700; line-height:1.62; display:block; }
+  .plate .gloss{
+    display:block; margin-top:4px; font-family:var(--gothic); font-weight:400;
+    font-size:10.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--ink-mid);
+  }
+  .corrections{ margin-bottom:6px; }
+  .corrections p{ font-size:13.5px; font-style:italic; color:var(--ink-soft); text-align:center; }
 
-  /* ============ NAV ============ */
-  nav{
-    position:fixed; top:0; left:0; right:0; z-index:50;
-    display:flex; align-items:center; justify-content:space-between;
-    padding:18px clamp(22px,5vw,64px);
-    transition:background .4s ease, border-color .4s ease, padding .4s ease;
-    border-bottom:1px solid transparent;
+  /* ============ THE WORK (briefs wall) ============ */
+  .work-sec{ padding-top:clamp(20px,3vw,34px); padding-bottom:clamp(30px,4vw,44px); }
+  .filter{
+    display:flex; align-items:baseline; gap:6px 18px; flex-wrap:wrap; margin:-6px 0 24px;
+    font-family:var(--gothic);
   }
-  nav.scrolled{
-    background:rgba(250,246,238,.82);
-    backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line);
-    padding-top:14px; padding-bottom:14px;
+  .filter .flab{ font-weight:500; font-size:10px; letter-spacing:.26em; text-transform:uppercase; color:var(--ink-mid); margin-right:6px; }
+  .fbtn{
+    font-family:var(--gothic); font-weight:500; font-size:11px; letter-spacing:.2em; text-transform:uppercase;
+    background:none; border:none; color:var(--ink-mid); cursor:pointer;
+    padding:4px 1px; border-bottom:2px solid transparent; transition:color .25s, border-color .25s;
   }
-  nav .wordmark{
-    font-family:var(--serif); font-weight:500; font-size:21px; letter-spacing:-.01em; color:var(--ink);
-    display:flex; align-items:baseline; gap:9px;
-  }
-  nav .wordmark .dot{ width:6px; height:6px; border-radius:50%; background:var(--gold); display:inline-block; transform:translateY(-2px); }
-  nav .navmeta{ display:flex; gap:26px; align-items:center; }
-  nav .navmeta a{ font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-soft); transition:color .25s; position:relative; }
-  nav .navmeta a:hover{ color:var(--ink); }
-  nav .navmeta a::after{ content:""; position:absolute; left:0; right:100%; bottom:-5px; height:1px; background:var(--ink); transition:right .3s ease; }
-  nav .navmeta a:hover::after{ right:0; }
-  @media (max-width:620px){ nav .navmeta a.hideable{ display:none; } }
+  .fbtn:hover{ color:var(--ink); }
+  .fbtn.active{ color:var(--red); border-bottom-color:var(--red); }
 
-  /* ============ HERO ============ */
-  header.hero{
-    min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:center;
-    padding-top:120px; padding-bottom:60px; position:relative;
-  }
-  .hero .eyebrow{ margin-bottom:30px; opacity:0; }
-  .hero h1{
-    font-family:var(--serif); font-weight:340; font-size:clamp(58px,13vw,176px);
-    line-height:.92; letter-spacing:-.025em; color:var(--ink); margin:0;
-    opacity:0;
-  }
-  .hero h1 .last{ font-style:italic; font-weight:340; }
-  .hero .role{ margin-top:24px; opacity:0; }
-  .hero .role .sep{ color:var(--gold); margin:0 8px; }
-  .hero .thesis{
-    font-family:var(--serif); font-weight:330; font-style:italic;
-    font-size:clamp(22px,3.5vw,38px); line-height:1.28; color:var(--ink);
-    max-width:22ch; margin:46px 0 0; opacity:0;
-  }
-  .hero .thesis em{ font-style:normal; color:var(--ink); background:linear-gradient(transparent 66%, rgba(216,180,90,.45) 66%); padding:0 1px; }
-  .hero .role-sub{
-    margin-top:18px; max-width:38ch; font-size:clamp(15.5px,1.8vw,18.5px); line-height:1.5;
-    color:var(--ink-soft); opacity:0;
-  }
-  .hero .role-sub em{ font-family:var(--serif); font-style:italic; color:var(--ink); }
-  .hero .statbar{ margin-top:38px; display:flex; flex-wrap:wrap; gap:9px; opacity:0; }
-  .statbar .stat{
-    font-family:var(--mono); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
-    color:var(--ink-soft); border:1px solid var(--line); background:rgba(255,253,248,.55);
-    padding:7px 13px; border-radius:999px; display:inline-flex; align-items:center; gap:8px;
-    transition:border-color .25s ease, color .25s ease, transform .25s ease;
-  }
-  .statbar .stat:hover{ border-color:var(--ink-mid); color:var(--ink); transform:translateY(-1px); }
-  .statbar .stat .d{ width:4px; height:4px; border-radius:50%; background:var(--gold); flex:none; }
-  @media (max-width:520px){ .statbar .stat{ font-size:9.5px; padding:6px 10px; letter-spacing:.1em; } }
-  .hero .scrollcue{
-    position:absolute; bottom:34px; left:clamp(22px,5vw,64px);
-    font-family:var(--mono); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-mid);
-    display:flex; align-items:center; gap:10px; opacity:0;
-  }
-  .hero .scrollcue .arr{ display:inline-block; animation:bob 2.4s ease-in-out infinite; }
-  @keyframes bob{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(4px); } }
-
-  /* ============ SECTION SCAFFOLD ============ */
-  section{ padding:clamp(70px,10vw,130px) 0; position:relative; }
-  .seclabel{ display:flex; align-items:center; gap:16px; margin-bottom:46px; }
-  .seclabel .ln{ flex:1; height:1px; background:var(--line); }
-  .topline{ border-top:1px solid var(--line); }
-
-  /* ============ APPROACH ============ */
-  .approach .lead{
-    font-family:var(--serif); font-weight:360; font-size:clamp(24px,3.4vw,40px); line-height:1.32;
-    letter-spacing:-.01em; color:var(--ink); max-width:23ch;
-  }
-  .approach .lead .hl{ font-style:italic; color:var(--ink); }
-  .approach .sub{ margin-top:26px; font-size:clamp(16px,1.6vw,18.5px); color:var(--ink-soft); max-width:58ch; }
-  .approach .sub em{ font-family:var(--serif); font-style:italic; }
-
-  /* ============ TRUSTED BY ============ */
-  .trusted{ padding:clamp(26px,4vw,40px) 0; border-top:1px solid var(--line); }
-  .trusted .row{ display:flex; align-items:center; gap:clamp(16px,3.5vw,42px); flex-wrap:wrap; }
-  .trusted .lab{ font-family:var(--mono); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-mid); white-space:nowrap; }
-  .trusted .marks{ display:flex; align-items:center; gap:clamp(14px,2.6vw,32px) clamp(16px,2.6vw,32px); flex-wrap:wrap; }
-  .trusted .mk{ font-family:var(--serif); font-weight:500; font-size:clamp(17px,2vw,22px); letter-spacing:-.01em; color:var(--ink-soft); transition:color .3s ease, transform .3s ease; }
-  .trusted .mk:hover{ color:var(--ink); transform:translateY(-2px); }
-  @media (max-width:520px){ .trusted .mk{ font-size:16px; } }
-
-  /* ============ SERVICES ============ */
-  .services .grid-s{ display:grid; grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); gap:32px 28px; }
-  .services .sv{ border-top:2px solid var(--ink); padding-top:16px; }
-  .services .sv .sn{ font-family:var(--mono); font-size:11px; letter-spacing:.2em; color:var(--gold); font-weight:600; }
-  .services .sv h3{ font-family:var(--serif); font-weight:440; font-size:22px; line-height:1.06; letter-spacing:-.01em; color:var(--ink); margin:9px 0 8px; }
-  .services .sv p{ font-size:14.5px; color:var(--ink-soft); line-height:1.5; max-width:30ch; }
-
-  /* ============ ABOUT ============ */
-  .about .lead{ font-family:var(--serif); font-weight:360; font-size:clamp(23px,3.2vw,36px); line-height:1.32; letter-spacing:-.01em; color:var(--ink); max-width:26ch; }
-  .about .lead em{ font-style:italic; }
-  .about .sub{ margin-top:22px; font-size:clamp(16px,1.6vw,18px); color:var(--ink-soft); max-width:52ch; }
-
-  .triad{ display:grid; grid-template-columns:repeat(3,1fr); gap:34px; margin-top:68px; }
-  .triad .t{ border-top:2px solid var(--ink); padding-top:18px; }
-  .triad .t .n{ font-family:var(--mono); font-size:11px; letter-spacing:.2em; color:var(--gold); font-weight:600; }
-  .triad .t h3{ font-family:var(--serif); font-weight:420; font-size:25px; line-height:1.1; margin:10px 0 10px; letter-spacing:-.01em; }
-  .triad .t p{ font-size:15.5px; color:var(--ink-soft); line-height:1.55; max-width:34ch; }
-  @media (max-width:760px){ .triad{ grid-template-columns:1fr; gap:30px; } }
-
-  /* ============ WORK ============ */
-  .work .head{ display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; margin-bottom:14px; }
-  .work .head h2{ font-family:var(--serif); font-weight:380; font-size:clamp(38px,6vw,72px); letter-spacing:-.025em; line-height:.95; }
-  .work .head .count{ font-family:var(--mono); font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-mid); padding-bottom:10px; }
-
-  /* featured */
-  .featured{
-    display:grid; grid-template-columns:1.05fr 1fr; gap:0; margin:40px 0 18px;
-    background:var(--feat-bg); border-radius:18px; overflow:hidden; position:relative;
-    box-shadow:0 30px 70px -30px rgba(20,12,6,.6);
-    border:1px solid rgba(240,169,60,.16);
-    transition:transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s;
-  }
-  .featured:hover{ transform:translateY(-6px); box-shadow:0 44px 90px -34px rgba(20,12,6,.66); }
-  .featured::before{
-    content:""; position:absolute; inset:0; pointer-events:none;
-    background:radial-gradient(95% 120% at 88% 8%, rgba(240,169,60,.16), transparent 55%);
-  }
-  .featured .fl{ padding:clamp(32px,4vw,56px); position:relative; z-index:1; display:flex; flex-direction:column; }
-  .featured .ftag{ font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--amber); }
-  .featured .fname{
-    font-family:var(--serif); font-weight:380; font-size:clamp(58px,9vw,118px); line-height:.92; letter-spacing:-.02em;
-    color:var(--cream); margin:auto 0 6px; padding-top:44px;
-  }
-  .featured .ftype{ font-family:var(--mono); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--feat-muted); margin-bottom:22px; }
-  .featured .fhook{ font-family:var(--serif); font-style:italic; font-weight:340; font-size:clamp(18px,2vw,23px); line-height:1.42; color:var(--cream-soft); max-width:38ch; }
-  .featured .fhook .ar{ font-style:normal; color:var(--amber-2); }
-  .featured .fcta{ margin-top:30px; font-family:var(--mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--amber-2); display:inline-flex; align-items:center; gap:10px; }
-  .featured .fcta .ar2{ transition:transform .35s ease; display:inline-block; }
-  .featured:hover .fcta .ar2{ transform:translateX(7px); }
-  .featured .fr{
-    position:relative; z-index:1; min-height:300px;
-    background:
-      radial-gradient(80% 90% at 32% 34%, rgba(216,65,43,.20), transparent 60%),
-      linear-gradient(180deg, rgba(27,19,12,0), rgba(27,19,12,.5)),
-      repeating-linear-gradient(135deg, rgba(240,169,60,.06) 0 2px, transparent 2px 22px);
-    display:flex; align-items:center; justify-content:center;
-    border-left:1px solid rgba(240,169,60,.16);
-  }
-  .featured .crest{ text-align:center; padding:24px; }
-  .featured .crest .big{ font-family:var(--ar); font-size:clamp(40px,6.4vw,76px); color:var(--amber); line-height:1.18; max-width:9ch; margin:0 auto; }
-  .featured .crest .rom{ font-family:var(--mono); font-size:11px; letter-spacing:.26em; text-transform:uppercase; color:var(--feat-muted); margin-top:18px; }
-  @media (max-width:820px){
-    .featured{ grid-template-columns:1fr; }
-    .featured .fr{ min-height:180px; border-left:0; border-top:1px solid rgba(240,169,60,.16); order:-1; }
-    .featured .crest .big{ font-size:clamp(34px,9vw,60px); }
-    .featured .fname{ padding-top:18px; }
+  .briefwall{ columns:3 300px; column-gap:36px; column-rule:1px solid var(--rule-soft); }
+  .emptymsg{
+    margin-top:22px; font-family:var(--gothic); font-weight:500; font-size:11px;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--ink-mid);
   }
 
-  /* filter */
-  .filterbar{ display:flex; flex-wrap:wrap; gap:8px; margin:30px 0 26px; align-items:center; }
-  .filterbar .flabel{ font-family:var(--mono); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-mid); margin-right:10px; }
-  .filterbar button{
-    font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase;
-    background:transparent; border:1px solid var(--line); color:var(--ink-soft);
-    padding:8px 15px; border-radius:999px; cursor:pointer; transition:all .25s ease;
-  }
-  .filterbar button:hover{ border-color:var(--ink-mid); color:var(--ink); }
-  .filterbar button.active{ background:var(--ink); border-color:var(--ink); color:var(--paper); }
+  /* ============ CLASSIFIEDS ============ */
+  .class-sec{ padding-top:clamp(20px,3vw,34px); padding-bottom:clamp(20px,3vw,34px); }
+  .adwall{ columns:3 280px; column-gap:36px; column-rule:1px solid var(--rule-soft); }
+  a.classified{ display:block; transition:background .25s ease; }
+  a.classified:hover{ background:var(--paper-hi); }
+  a.classified:hover .cname{ color:var(--red); }
+  .classified .cpage{ font-style:italic; color:var(--ink-mid); }
 
-  /* grid */
-  .grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-  @media (max-width:900px){ .grid{ grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:560px){ .grid{ grid-template-columns:1fr; } }
+  /* ============ EDITOR + LETTERS ============ */
+  .duo{ display:grid; grid-template-columns:.9fr 1.35fr; gap:clamp(26px,4vw,44px); padding:clamp(24px,3.5vw,40px) 0 clamp(28px,4vw,44px); align-items:start; }
+  @media (max-width:820px){ .duo{ grid-template-columns:1fr; } }
 
-  .card{
-    --acc:#1A1712;
-    background:var(--card); border:1px solid var(--line); border-radius:14px;
-    padding:0; position:relative; overflow:hidden;
-    display:flex; flex-direction:column;
-    transition:transform .42s cubic-bezier(.2,.7,.2,1), box-shadow .42s, border-color .42s;
-  }
-  .card::before{
-    content:""; position:absolute; top:0; left:0; right:0; height:3px; z-index:2;
-    background:var(--acc); transform:scaleX(0); transform-origin:left; transition:transform .45s cubic-bezier(.2,.7,.2,1);
-  }
-  .card:hover{ transform:translateY(-6px); box-shadow:0 26px 50px -26px rgba(40,30,15,.28); border-color:color-mix(in srgb, var(--acc) 40%, var(--line)); }
-  .card:hover::before{ transform:scaleX(1); }
-
-  /* typographic thumbnail */
-  .card .cthumb{
-    position:relative; height:132px; display:flex; align-items:center; justify-content:center; overflow:hidden;
-    background:
-      radial-gradient(120% 150% at 84% 10%, color-mix(in srgb, var(--acc) 15%, transparent), transparent 62%),
-      color-mix(in srgb, var(--acc) 7%, var(--card));
-    border-bottom:1px solid color-mix(in srgb, var(--acc) 16%, var(--line));
-  }
-  .card .cthumb::after{
-    content:""; position:absolute; inset:0; pointer-events:none; opacity:.6;
-    background:repeating-linear-gradient(135deg, color-mix(in srgb, var(--acc) 7%, transparent) 0 1px, transparent 1px 17px);
-  }
-  .card .ct-name{
-    font-family:var(--serif); font-weight:400; font-size:clamp(27px,3.2vw,37px); letter-spacing:-.02em; line-height:1.02;
-    color:color-mix(in srgb, var(--acc) 72%, var(--ink)); text-align:center; padding:0 20px; position:relative; z-index:1;
-    transition:transform .42s cubic-bezier(.2,.7,.2,1);
-  }
-  .card .ct-name .ar{ font-family:var(--ar); font-size:.72em; }
-  .card:hover .ct-name{ transform:scale(1.03); }
-  .card .ct-idx{ position:absolute; top:12px; right:14px; z-index:1;
-    font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:color-mix(in srgb, var(--acc) 42%, var(--ink)); }
-
-  .card .cbody{ padding:20px 24px 22px; display:flex; flex-direction:column; flex:1; }
-  .card .cbadges{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:13px; }
-  .card .badge{
-    font-family:var(--mono); font-size:9px; letter-spacing:.11em; text-transform:uppercase; font-weight:600;
-    color:var(--ink-soft); border:1px solid var(--line); background:var(--paper); padding:4px 9px; border-radius:999px;
-  }
-  .card .badge.live{ color:#276845; border-color:#C2E0CD; background:#EEF7F1; }
-  .card h3{ font-family:var(--serif); font-weight:420; font-size:26px; line-height:1.04; letter-spacing:-.015em; color:var(--ink); margin:0; }
-  .card h3 .ar{ font-size:.7em; color:var(--ink-soft); margin-left:.3em; }
-  .card .ceyebrow{ font-family:var(--mono); font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-mid); margin-top:9px; }
-  .card .ceyebrow .ar{ font-size:12.5px; letter-spacing:0; }
-  .card .chook{ font-size:14.5px; line-height:1.52; color:var(--ink-soft); margin-top:12px; max-width:42ch; }
-  .card .chook .ar{ font-size:15.5px; }
-  .card .cgo{
-    margin-top:auto; padding-top:18px; font-family:var(--mono); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase;
-    color:var(--ink-mid); display:inline-flex; align-items:center; gap:9px; transition:color .3s;
-  }
-  .card:hover .cgo{ color:var(--acc); }
-  .card .cgo .a{ display:inline-block; transition:transform .35s ease; }
-  .card:hover .cgo .a{ transform:translateX(6px); }
-  .card.hidden{ display:none; }
-  .card.anim{ animation:cardIn .5s cubic-bezier(.2,.7,.2,1); }
-  @keyframes cardIn{ from{ opacity:0; transform:translateY(12px) scale(.985); } to{ opacity:1; transform:none; } }
-
-  /* focus states */
-  a:focus-visible, button:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; border-radius:6px; }
-  .card:focus-visible, .featured:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
-
-  /* ============ CONTACT ============ */
-  .contact .clead{
-    font-family:var(--serif); font-weight:360; font-size:clamp(24px,3.4vw,40px); line-height:1.32;
-    letter-spacing:-.01em; color:var(--ink); max-width:22ch;
-  }
-  .contact .clead .hl{ font-style:italic; }
-  .contact .channels{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:56px; }
-  .contact .ch{
-    border-top:2px solid var(--ink); padding-top:18px; display:flex; flex-direction:column;
-    transition:border-color .3s ease;
-  }
-  .contact .ch .chlab{
-    font-family:var(--mono); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); font-weight:600;
-  }
-  .contact .ch .chval{
-    font-family:var(--serif); font-weight:420; font-size:clamp(19px,2.1vw,25px); letter-spacing:-.01em;
-    color:var(--ink); margin-top:11px; line-height:1.14; word-break:break-word; transition:color .3s ease;
-  }
-  .contact .ch .charr{
-    margin-top:16px; font-family:var(--mono); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase;
-    color:var(--ink-mid); display:inline-flex; align-items:center; gap:8px; transition:color .3s ease;
-  }
-  .contact .ch .charr .a{ display:inline-block; transition:transform .35s ease; }
-  .contact .ch:hover{ border-color:var(--gold); }
-  .contact .ch:hover .charr{ color:var(--ink); }
-  .contact .ch:hover .charr .a{ transform:translate(4px,-4px); }
-  @media (max-width:760px){ .contact .channels{ grid-template-columns:1fr; gap:0; }
-    .contact .ch{ padding-bottom:24px; }
-    .contact .ch + .ch{ border-top-color:var(--line); }
+  .ednote p{ font-size:15px; font-style:italic; line-height:1.7; color:var(--ink-soft); }
+  .ednote .sig{
+    margin-top:12px; text-align:right; font-family:var(--serif); font-weight:700; font-style:normal;
+    letter-spacing:.06em; color:var(--ink);
   }
 
-  /* ============ FOOTER ============ */
-  footer{
-    border-top:1px solid var(--line); padding:clamp(64px,9vw,110px) 0 56px; position:relative;
+  .letters .lintro{ font-size:15px; font-style:italic; color:var(--ink-soft); margin-bottom:18px; }
+  .lrow{
+    display:grid; grid-template-columns:150px 1fr auto; gap:8px 20px; align-items:baseline;
+    border-top:1px solid var(--rule); padding:13px 2px;
+    transition:background .25s ease;
   }
-  footer .colo .meta a{ color:var(--ink-soft); transition:color .25s; }
-  footer .colo .meta a:hover{ color:var(--ink); }
-  footer .footline{
-    font-family:var(--serif); font-weight:340; font-size:clamp(26px,4vw,46px);
-    line-height:1.18; letter-spacing:-.015em; color:var(--ink); max-width:20ch;
+  .lrow:last-of-type{ border-bottom:1px solid var(--rule); }
+  .lrow:hover{ background:var(--paper-hi); }
+  .lrow .llab{
+    font-family:var(--gothic); font-weight:600; font-size:10.5px;
+    letter-spacing:.24em; text-transform:uppercase; color:var(--red);
   }
-  footer .footline .hl{ font-style:italic; color:var(--ink); background:linear-gradient(transparent 66%, rgba(216,180,90,.4) 66%); padding:0 1px; }
-  footer .signoff{
-    font-family:var(--serif); font-weight:340; font-style:italic; font-size:clamp(16px,1.8vw,20px);
-    line-height:1.4; letter-spacing:-.01em; color:var(--ink-soft); max-width:48ch; margin-top:24px;
-  }
-  footer .colo{
-    margin-top:60px; display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap;
-  }
-  footer .colo .who{ font-family:var(--serif); font-size:20px; font-weight:500; display:flex; align-items:baseline; flex-wrap:wrap; }
-  footer .colo .who .dot{ width:5px; height:5px; border-radius:50%; background:var(--gold); display:inline-block; margin:0 2px 2px 4px; }
-  footer .colo .who .t{ font-family:var(--mono); font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-mid); margin-left:10px; }
-  footer .colo .meta{ font-family:var(--mono); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-soft); text-align:right; line-height:1.9; }
+  .lrow .lval{ font-weight:700; font-size:clamp(14.5px,1.8vw,17px); word-break:break-word; }
+  .lrow .contd{ white-space:nowrap; }
+  @media (max-width:600px){ .lrow{ grid-template-columns:1fr; gap:3px; } }
 
-  /* ============ REVEAL ============ */
-  .js .rv{ opacity:0; transform:translateY(22px); transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
-  .rv.in{ opacity:1; transform:none; }
-  .rv.d1{ transition-delay:.06s; } .rv.d2{ transition-delay:.14s; } .rv.d3{ transition-delay:.22s; }
-  .rv.d4{ transition-delay:.3s; } .rv.d5{ transition-delay:.38s; }
-
-  @keyframes fadeUp{ from{ opacity:0; transform:translateY(26px); } to{ opacity:1; transform:none; } }
-  .load{ animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) forwards; }
-  .l1{ animation-delay:.05s; } .l2{ animation-delay:.18s; } .l3{ animation-delay:.34s; }
-  .l4{ animation-delay:.5s; } .l5{ animation-delay:.66s; } .l6{ animation-delay:.9s; }
-
-  @media (max-width:560px){
-    body{ font-size:16.5px; }
-    header.hero{ padding-top:104px; }
-    .seclabel{ margin-bottom:34px; }
-    .trusted .row{ gap:14px; }
-    .card .cbody{ padding:18px 20px 20px; }
-    .card .cthumb{ height:118px; }
-  }
-
-  @media (prefers-reduced-motion:reduce){
-    *{ animation:none !important; transition:none !important; }
-    .js .rv, .rv{ opacity:1 !important; transform:none !important; }
-    .hero .eyebrow,.hero h1,.hero .role,.hero .role-sub,.hero .thesis,.hero .statbar,.hero .scrollcue{ opacity:1; }
-    html{ scroll-behavior:auto; }
-  }
+  /* ============ FOOT ============ */
+  .foot{ padding-top:18px; padding-bottom:26px; }
+  .foot .smallprint{ text-align:center; max-width:72ch; margin:14px auto 0; }
 </style>
 </head>
 <body>
 
-<nav id="nav">
-  <a href="#top" class="wordmark">Omar Elewa<span class="dot"></span></a>
-  <div class="navmeta">
-    <a href="#approach" class="hideable">Approach</a>
-    <a href="#services" class="hideable">Services</a>
-    <a href="#work">Work</a>
-    <a href="#about" class="hideable">About</a>
-    <a href="#contact">Contact</a>
+<a id="top"></a>
+
+<!-- fixed slug appears once the masthead scrolls away -->
+<nav class="slug" aria-label="Main">
+  <a href="#top" class="who">The Cairo Copy</a>
+  <div class="links">
+    <a href="#work">The Work</a>
+    <a href="#classifieds" class="hideable">Classifieds</a>
+    <a href="#letters">Letters</a>
+    <button class="press-toggle" data-press-toggle type="button" aria-pressed="false" title="Printing-press room tone">[ press: off ]</button>
   </div>
 </nav>
 
-<a id="top"></a>
-
-<!-- ===================== HERO ===================== -->
-<header class="hero">
-  <div class="wrap">
-    <div class="eyebrow mono load l1">Cairo · Arabic &amp; English</div>
-    <h1 class="load l2">Omar <span class="last">Elewa</span></h1>
-    <div class="role mono load l3">Copywriter <span class="sep">&amp;</span> Brand Strategist</div>
-    <p class="role-sub load l3">I help brands work out what they're <em>really about</em> — then say it without the noise.</p>
-    <p class="thesis load l4">Most brands say too much. My job is <em>mostly subtraction</em>. Find the one thing worth saying, then lose the rest.</p>
-    <div class="statbar load l5">
-      <span class="stat"><span class="d"></span>10+ projects</span>
-      <span class="stat">Arabic &amp; English</span>
-      <span class="stat">Naming</span>
-      <span class="stat">Brand strategy</span>
-      <span class="stat">Advertising</span>
-      <span class="stat"><span class="d"></span>Live work in Egypt</span>
-    </div>
+<!-- ===================== MASTHEAD ===================== -->
+<header class="mast page" data-slug-after>
+  <div class="wire" aria-hidden="true">
+    <span class="wlab">From the wire</span>
+    <span class="wtext"></span>
+    <span class="wcaret"></span>
   </div>
-  <div class="scrollcue mono load l6"><span class="arr">↓</span> See the work</div>
+  <div class="ears" aria-hidden="true">
+    <div class="ear press-settle" data-press="900"><svg class="sun" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="20" r="7"/><path d="M20 15 a5 5 0 0 1 4.3 2.5"/><g class="rays"><path d="M20 6 v4 M20 30 v4 M6 20 h4 M30 20 h4 M10.1 10.1 l2.8 2.8 M27.1 27.1 l2.8 2.8 M29.9 10.1 l-2.8 2.8 M12.9 27.1 l-2.8 2.8"/></g></svg><b>The Weather</b><span data-weather>100% chance of<br>subtraction.</span></div>
+    <div class="ear press-settle" data-press="900" style="text-align:right;"><b>The Price</b>PT. 2, or one<br><span class="red">good idea.</span></div>
+  </div>
+
+  <div class="nameplate">
+    <h1 class="press" data-press="0">The Cairo Copy<span class="red">.</span></h1>
+  </div>
+  <p class="incorporating press" data-press="200">Incorporating <span style="letter-spacing:.18em;">The Elewa Gazette</span> &middot; <span class="ar" lang="ar">عمر عليوة</span> &middot; Cairo's copywriting daily</p>
+
+  <div class="datebar press" data-press="330">
+    <span class="vol">Vol. I, <span id="edno">No. 1</span></span>
+    <span class="date">Cairo &middot; <span id="edate">today's edition</span></span>
+    <span class="motto">All the news that's fit to cut<span class="red">.</span></span>
+  </div>
+
+  <!-- the city, engraved: Giza to the tower to the minarets -->
+  <div class="frieze press-settle" data-press="430" aria-hidden="true">
+    <svg viewBox="0 0 800 56" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M22 46 L52 18 L82 46 Z"/>
+      <path d="M40 30 l8 -7 M34 36 l10 -9 M28 41 l12 -11" opacity=".45"/>
+      <path d="M64 46 L86 26 L108 46 Z"/>
+      <path d="M96 46 L110 33 L124 46 Z" opacity=".7"/>
+      <path d="M146 46 v-9 q6 -3 12 0 v9 M152 37 v-7 m0 -2 a1.5 1.5 0 1 1 .01 0" opacity=".8"/>
+      <path d="M186 46 q10 -3 12 -12 l3 -22 l3 22 q2 9 12 12" />
+      <path d="M198 20 h6 M196 28 h10" opacity=".5"/>
+      <path d="M246 46 V14 q4 -6 8 0 V46 M242 20 h16 M246 8 v-4 M254 8 v-4 M246 8 h8" />
+      <path d="M250 4 v-3" opacity=".7"/>
+      <path d="M296 46 V30 h18 V46 M300 34 h3 M308 34 h3 M300 40 h3 M308 40 h3" opacity=".85"/>
+      <path d="M330 46 V22 h14 V46 M334 27 h2 M340 27 h2 M334 33 h2 M340 33 h2 M334 39 h2 M340 39 h2"/>
+      <path d="M358 46 V34 h12 V46 M361 38 h2 M367 38 h2" opacity=".7"/>
+      <path d="M398 46 v-18 q7 -8 14 0 v18 M405 28 v-8 m0 -2 a1.6 1.6 0 1 1 .01 0 M402 12 q3 -2 6 0" />
+      <path d="M436 46 V18 h3 V12 h3 v6 h3 v28 M437 24 h7 M437 32 h7" opacity=".8"/>
+      <path d="M470 46 V26 h16 V46 M474 31 h3 M480 31 h3 M474 38 h3 M480 38 h3"/>
+      <path d="M500 46 V36 h13 V46 M504 40 h2 M509 40 h2" opacity=".65"/>
+      <path d="M540 42 q8 -8 20 -6 l-4 6 z M544 42 v4 M556 40 l6 -8" opacity=".8"/>
+      <path d="M598 46 v-7 q5 -2 10 0 v7 M603 39 v-5 m0 -2 a1.4 1.4 0 1 1 .01 0" opacity=".7"/>
+      <path d="M636 46 L662 22 L688 46 Z"/>
+      <path d="M652 34 l7 -6 M646 40 l9 -8" opacity=".45"/>
+      <path d="M700 46 L718 30 L736 46 Z" opacity=".7"/>
+      <path d="M4 46 h792"/>
+      <path d="M4 51 q10 -2.5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t12 0" opacity=".4"/>
+    </svg>
+  </div>
 </header>
 
-<!-- ===================== TRUSTED BY ===================== -->
-<section class="trusted" aria-label="Worked with">
-  <div class="wrap">
-    <div class="row rv">
-      <span class="lab">Worked with</span>
-      <div class="marks">
-        <span class="mk">Matter Branding</span>
-        <span class="mk">Grasp Studios</span>
-        <span class="mk">Buzz &amp; Co.</span>
-        <span class="mk">Taj City</span>
-        <span class="mk">Akleh</span>
+<!-- ===================== LEAD STORY ===================== -->
+<section class="lead page" aria-label="Lead story">
+  <span class="stamp-first" aria-hidden="true">First edition</span>
+  <p class="kick press" data-press="430">Special edition <span class="red">&middot;</span> the case for saying less</p>
+  <h2 class="banner headline press" data-press="520">Local man <span class="cut">generously&nbsp;</span>paid to <span class="cut">carefully&nbsp;</span>remove <span class="cut">unnecessary&nbsp;</span>words</h2>
+  <p class="edited-note press-settle" data-press="640">Edited for length<span class="red">.</span> Obviously.</p>
+  <p class="deck press-settle" data-press="760">Brands arrive saying six things. They leave saying one. The line that survives was in the brief all along.</p>
+  <p class="byline press-settle" data-press="880">By Omar Elewa &middot; staff copywriter, also the editor</p>
+
+  <div class="leadgrid">
+    <div class="leadbody press-settle" data-press="980">
+      <div class="copy cols-2">
+        <p class="dropcap"><span class="dateline"><span class="place">Cairo</span>.</span> A copywriter here makes his living by deleting. You bring him six messages. He hands back one. The other five were furniture.</p>
+        <p>The method is short. Find what the brand is about. Write it down. He bills it as one job, because it is. &ldquo;A good idea is useless if it reads flat on the page,&rdquo; he said, flatly.</p>
+        <p>The work: naming, verbal identity, strategy, advertising. Arabic and English. Filed for Matter Branding, Grasp Studios, Buzz &amp; Co., Taj City and Akleh. Some of it got built. The evidence starts on Page 2.</p>
       </div>
+      <a class="contd" href="#work">The work, <span class="circled">Pages 2&ndash;13</span> <span class="fist">&#9758;</span></a>
     </div>
+
+    <aside class="rail press-settle" data-press="1100">
+      <h3 class="railhead headline"><a href="work/akleh-shawarma.html">Nation asked one question</a></h3>
+      <a class="plate plate--art" href="work/akleh-shawarma.html" aria-label="Akleh Shawarma campaign. What's your shawarma?">
+        <span class="anthem ar" lang="ar">شاورمتك ايه؟</span>
+        <span class="gloss">&ldquo;what's your shawarma?&rdquo;</span>
+        <span class="caption">The question that reached the national anthem. About the craving, not the meat. <em>Story, Page 2.</em></span>
+        <span class="credit">Photograph: the reader's imagination</span>
+      </a>
+    </aside>
   </div>
 </section>
 
-<!-- ===================== APPROACH ===================== -->
-<section id="approach" class="approach topline">
-  <div class="wrap">
-    <div class="seclabel"><span class="mono" role="heading" aria-level="2">How I work</span><span class="ln"></span></div>
-    <p class="lead rv">I figure out what a brand is actually about, then I write it down. Most people treat those as two jobs. <span class="hl">They're not</span>, or at least they've never felt that way to me. A good idea is useless if it reads flat on the page.</p>
-    <p class="sub rv d1">A couple of these actually got made. The rest are concepts, shown more or less the way I'd pitch them in a room. Every one of them started as a single idea I couldn't stop turning over.</p>
-
-    <div class="triad">
-      <div class="t rv d1">
-        <div class="n">01</div>
-        <h3>Find the idea</h3>
-        <p>Every brand is really about one thing. I keep digging till I hit it. Usually it's simpler than anyone expected, which throws them a bit.</p>
-      </div>
-      <div class="t rv d2">
-        <div class="n">02</div>
-        <h3>Write it down</h3>
-        <p>A name, a line, the whole way a brand talks. I get it to sound like itself and not like everyone else, in Arabic, English, or both at once.</p>
-      </div>
-      <div class="t rv d3">
-        <div class="n">03</div>
-        <h3>Put it to work</h3>
-        <p>Then it has to leave the slide deck. The ideas I like are the ones that hold up out in the world, not just the ones that look tidy in a PDF.</p>
-      </div>
-    </div>
+<!-- ===================== THE WORK ===================== -->
+<section id="work" class="work-sec page" aria-label="The work">
+  <div class="dept">
+    <h2>The Work</h2>
+    <span class="dsub">Pages 2&ndash;13 &middot; live brands, launches &amp; concepts</span>
+    <span class="dline"></span>
   </div>
-</section>
 
-<!-- ===================== SERVICES ===================== -->
-<section id="services" class="services topline">
-  <div class="wrap">
-    <div class="seclabel"><span class="mono" role="heading" aria-level="2">Services</span><span class="ln"></span></div>
-    <div class="grid-s">
-      <div class="sv rv"><div class="sn">01</div><h3>Brand Strategy</h3><p>Figuring out what a brand is actually about, before anyone writes a word.</p></div>
-      <div class="sv rv d1"><div class="sn">02</div><h3>Naming</h3><p>The right name — in Arabic, English, or both at once.</p></div>
-      <div class="sv rv d2"><div class="sn">03</div><h3>Verbal Identity</h3><p>The way a brand talks, so it always sounds like itself.</p></div>
-      <div class="sv rv d3"><div class="sn">04</div><h3>Brand Messaging</h3><p>The handful of lines that end up doing the heavy lifting.</p></div>
-      <div class="sv rv d1"><div class="sn">05</div><h3>Campaign Platforms</h3><p>One idea big and simple enough to build a whole campaign on.</p></div>
-      <div class="sv rv d2"><div class="sn">06</div><h3>Advertising Concepts</h3><p>Ideas made to leave the slide deck and hold up in the world.</p></div>
-      <div class="sv rv d3"><div class="sn">07</div><h3>Creative Direction</h3><p>Keeping it all sounding — and looking — like one thing.</p></div>
-    </div>
+  <div class="filter" role="group" aria-label="Filter the work by desk">
+    <span class="flab">Index</span>
+    <button class="fbtn active" data-filter="all" aria-pressed="true">All desks</button>
+    <button class="fbtn" data-filter="naming" aria-pressed="false">Naming</button>
+    <button class="fbtn" data-filter="strategy" aria-pressed="false">Strategy</button>
+    <button class="fbtn" data-filter="advertising" aria-pressed="false">Advertising</button>
   </div>
-</section>
 
-<!-- ===================== WORK ===================== -->
-<section id="work" class="work topline">
-  <div class="wrap">
-    <div class="head">
-      <h2 class="rv">Selected Work</h2>
-      <span class="count rv d1">A mix of live brands, launches, and concepts — a look at how I think.</span>
-    </div>
+  <div class="briefwall" id="grid">
 
-    <!-- FEATURED: AKLEH -->
-    <a class="featured rv d1" href="work/akleh-shawarma.html" aria-label="Akleh Shawarma, advertising campaign">
-      <div class="fl">
-        <div class="ftag">Featured · Akleh Shawarma</div>
-        <div class="fname">Akleh</div>
-        <div class="ftype">Advertising · concept campaign, platform &amp; film</div>
-        <p class="fhook">Not another ad about the meat — a campaign about the craving, riding one question all the way to the national anthem: <span class="ar" lang="ar">شاورمتك ايه؟</span></p>
-        <span class="fcta">See the campaign <span class="ar2">→</span></span>
-      </div>
-      <div class="fr">
-        <div class="crest">
-          <div class="big ar" lang="ar">شاورمتك ايه؟</div>
-          <div class="rom">"what's your shawarma?"</div>
-        </div>
-      </div>
+    <a class="brief rv" data-cat="advertising" href="work/akleh-shawarma.html">
+      <span class="bkick"><span>Advertising desk</span><span class="pg">Page 2</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M30 6 v48"/><circle cx="30" cy="8" r="2"/><path d="M22 18 h16 l-2 6 h-12 z"/><path d="M20 27 h20 l-2.5 8 h-15 z"/><path d="M23 38 h14 l-2 6 h-10 z"/><path d="M25 21 h9 M24 31 h12 M26 41 h8" opacity=".55"/></svg></span>
+      <h3>Nation asked one question; anthem implicated</h3>
+      <p class="bsum">Akleh Shawarma. Not the meat. The craving. <span class="ar" lang="ar">شاورمتك ايه؟</span> went all the way to the anthem.</p>
+      <span class="bfoot contd">Cont'd on Page 2 <span class="fist">&#9758;</span></span>
     </a>
 
-    <!-- FILTER -->
-    <div class="filterbar rv" role="group" aria-label="Filter work by discipline">
-      <span class="flabel">Filter</span>
-      <button class="active" data-filter="all" aria-pressed="true">All</button>
-      <button data-filter="naming" aria-pressed="false">Naming &amp; Verbal Identity</button>
-      <button data-filter="strategy" aria-pressed="false">Brand Strategy</button>
-      <button data-filter="advertising" aria-pressed="false">Advertising</button>
+    <a class="brief rv" data-cat="naming strategy" href="work/tajed.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 3</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M15 42 V26 L24 34 L30 20 L36 34 L45 26 V42 Z"/><path d="M15 46 h30"/><circle cx="30" cy="15" r="1.6"/><circle cx="13" cy="22" r="1.3"/><circle cx="47" cy="22" r="1.3"/><path d="M21 40 h18" opacity=".55"/></svg></span>
+      <h3>One word found doing two jobs; developer builds it</h3>
+      <p class="bsum">Tajed. <span class="ar" lang="ar">تجد</span> means &ldquo;you find.&rdquo; English hears Taj-ed. Two jobs, one word. It's on the signs today.</p>
+      <span class="bfoot contd">Cont'd on Page 3 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <a class="brief rv" data-cat="advertising" href="work/ava-rumor.html">
+      <span class="bkick"><span>Advertising desk</span><span class="pg">Page 4</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M10 26 h9 l17 -11 v30 l-17 -11 h-9 z"/><path d="M40 20 q7 10 0 20" opacity=".7"/><path d="M45 16 q10 14 0 28" opacity=".45"/><circle cx="50" cy="12" r="1.7"/><path d="M51.7 12 v-6 q2.6 .8 3.6 2.6"/></svg></span>
+      <h3>Singing creature rumoured; doors not yet open</h3>
+      <p class="bsum">A club with no launch budget. So the rumour launched first. The city ran the media plan for free.</p>
+      <span class="bfoot contd">Cont'd on Page 4 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <div class="vintage-ad rv">
+      <span class="va-tag">Advertisement</span>
+      <p class="va-head">Names while<br>you wait</p>
+      <p class="va-sub">Arabic, English, or both at once. Results eventual but guaranteed.</p>
+      <a class="contd" href="services/naming.html">Enquire, Page B1 <span class="fist">&#9758;</span></a>
     </div>
 
-    <!-- GRID -->
-    <div class="grid" id="grid">
+    <a class="brief rv" data-cat="strategy" href="work/zahran.html">
+      <span class="bkick"><span>Strategy desk</span><span class="pg">Page 5</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M16 30 h28 v12 q0 6 -6 6 h-16 q-6 0 -6 -6 z"/><path d="M11 32 h5 M44 32 h5"/><path d="M18 26 q12 -8 24 0"/><circle cx="30" cy="20.5" r="1.6"/><path d="M24 14 q2 -4 0 -8 M32 15 q2 -4 0 -8" opacity=".6"/><path d="M21 42 h18" opacity=".5"/></svg></span>
+      <h3>Cookware maker quits spec war, wins dinner</h3>
+      <p class="bsum">Zahran. <span class="ar" lang="ar">عيش وملح</span>. Belonging beats burn ratings. Dinner is allowed to go wrong.</p>
+      <span class="bfoot contd">Cont'd on Page 5 <span class="fist">&#9758;</span></span>
+    </a>
 
-      <a class="card rv" style="--acc:#A6822E" data-cat="naming strategy" href="work/tajed.html">
-        <div class="cthumb">
-          <span class="ct-idx">02</span>
-          <span class="ct-name">Tajed</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge live">Live</span><span class="badge">Naming</span><span class="badge">Bilingual</span></div>
-          <h3>Tajed <span class="ar" lang="ar">تجد</span></h3>
-          <div class="ceyebrow">Taj City · Cairo</div>
-          <p class="chook">One word doing two jobs — <span class="ar" lang="ar">تجد</span> ("you find") in Arabic, Taj-ed in English. They liked it enough to build it, so it's on the signs today.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
+    <a class="brief rv" data-cat="naming" href="work/motion.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 6</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M14 42 a16 16 0 0 1 32 0"/><path d="M20 42 a10 10 0 0 1 20 0" opacity=".65"/><path d="M26 42 a4 4 0 0 1 8 0" opacity=".4"/><path d="M46.5 37 l-.4 5.4 -4.6 -1.4"/><path d="M10 47 h40"/></svg></span>
+      <h3>Pilates studio declines to sell exercise</h3>
+      <p class="bsum">Motion <span class="ar" lang="ar">موشن</span> sells momentum. A way you live, not a place you visit.</p>
+      <span class="bfoot contd">Cont'd on Page 6 <span class="fist">&#9758;</span></span>
+    </a>
 
-      <a class="card rv d1" style="--acc:#6E3BD6" data-cat="advertising" href="work/ava-rumor.html">
-        <div class="cthumb">
-          <span class="ct-idx">03</span>
-          <span class="ct-name">Ava</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Advertising</span><span class="badge">Concept</span></div>
-          <h3>Ava</h3>
-          <div class="ceyebrow">Ava · 'I Heard a Rumor'</div>
-          <p class="chook">How do you launch a club on no budget? You start a rumour — a made-up singing creature the whole city passes around before the doors even open.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
+    <a class="brief rv" data-cat="naming" href="work/sweep.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 7</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+        <path d="M7 44 Q30 8 53 44" stroke-dasharray="3.5 3.5"/>
+        <circle cx="53" cy="44" r="2.6"/>
+        <circle cx="7" cy="44" r="1.4"/>
+        <path d="M20 26 l-2.5 -4.5 M30 22.5 v-5 M40 26 l2.5 -4.5"/>
+        <path d="M5 52 q6 -3.2 12 0 t12 0 t12 0 t12 0"/>
+      </svg></span>
+      <h3>Swim school named after winning, not water</h3>
+      <p class="bsum">Sweep <span class="ar" lang="ar">سويب</span>. Everyone else named the water. This one named the winning. And the arc your arm makes.</p>
+      <span class="bfoot contd">Cont'd on Page 7 <span class="fist">&#9758;</span></span>
+    </a>
 
-      <a class="card rv d2" style="--acc:#A8631C" data-cat="strategy" href="work/zahran.html">
-        <div class="cthumb">
-          <span class="ct-idx">04</span>
-          <span class="ct-name">Zahran</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Strategy</span><span class="badge">Concept</span></div>
-          <h3>Zahran</h3>
-          <div class="ceyebrow">Zahran Cookware · <span class="ar" lang="ar">عيش وملح</span></div>
-          <p class="chook">Stop fighting the spec-sheet war you can't win and win the one you can — belonging. <span class="ar" lang="ar">عيش وملح</span>, and permission to get dinner wrong.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" style="--acc:#566249" data-cat="naming" href="work/motion.html">
-        <div class="cthumb">
-          <span class="ct-idx">05</span>
-          <span class="ct-name">Motion</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Concept</span></div>
-          <h3>Motion</h3>
-          <div class="ceyebrow">Motion Pilates · <span class="ar" lang="ar">موشن</span></div>
-          <p class="chook">Every studio sells exercise; Motion sells momentum — the difference between a place you visit and a way you live.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv d1" style="--acc:#15909E" data-cat="naming" href="work/sweep.html">
-        <div class="cthumb">
-          <span class="ct-idx">06</span>
-          <span class="ct-name">Sweep</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Concept</span></div>
-          <h3>Sweep</h3>
-          <div class="ceyebrow">Sweep Swimming Academy · <span class="ar" lang="ar">سويب</span></div>
-          <p class="chook">Every swim school names itself after the water; Sweep names itself after winning — and after the exact arc your arm makes through it.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv d2" style="--acc:#A23C50" data-cat="naming strategy" href="work/beauty-brand.html">
-        <div class="cthumb">
-          <span class="ct-idx">07</span>
-          <span class="ct-name">Eight Names</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Strategy</span><span class="badge">Concept</span></div>
-          <h3>Eight Names, Two Worlds</h3>
-          <div class="ceyebrow">A Beauty Brand</div>
-          <p class="chook">Eight names that look like one shortlist are really two brands hiding in a folder — pick which you're building and the name picks itself.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" style="--acc:#B23A2A" data-cat="naming" href="work/italian-deli.html">
-        <div class="cthumb">
-          <span class="ct-idx">08</span>
-          <span class="ct-name">Italian Deli</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Concept</span></div>
-          <h3>An Italian Deli</h3>
-          <p class="chook">Nine names, three personalities, too many bread puns — Born &amp; Bread, Holy Grain — the everyday sandwich with the volume turned up.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv d1" style="--acc:#B2562C" data-cat="naming" href="work/lebanese-restaurant.html">
-        <div class="cthumb">
-          <span class="ct-idx">09</span>
-          <span class="ct-name">Lebanese</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Concept</span></div>
-          <h3>A Lebanese Restaurant <span class="ar" lang="ar">لبنان</span></h3>
-          <p class="chook">Don't name it vaguely "Lebanese" — take one specific thing (a mountain, a clay oven, a line of old verse) and make it something you can taste.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv d2" style="--acc:#21657A" data-cat="naming" href="work/alexandria.html">
-        <div class="cthumb">
-          <span class="ct-idx">10</span>
-          <span class="ct-name">Alexandria</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Concept</span></div>
-          <h3>A Destination in Alexandria <span class="ar" lang="ar">الإسكندرية</span></h3>
-          <p class="chook">Why borrow personality when the city's right there? Eleven names, each wearing a piece of Alexandria — 330 BCE, the lost lighthouse, 31°N.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" style="--acc:#CE5B39" data-cat="naming strategy" href="work/story-and-salt.html">
-        <div class="cthumb">
-          <span class="ct-idx">11</span>
-          <span class="ct-name">Story &amp; Salt</span>
-        </div>
-        <div class="cbody">
-          <div class="cbadges"><span class="badge">Naming</span><span class="badge">Strategy</span><span class="badge">Concept</span></div>
-          <h3>Story &amp; Salt <span class="ar" lang="ar">حكاية وملح</span></h3>
-          <div class="ceyebrow">A Premium Catering Brand · Cairo</div>
-          <p class="chook">A restaurant moving into catering needed a name of its own — forty-five candidates, one winner that tells a story and promises taste in the same breath.</p>
-          <span class="cgo">View <span class="a">→</span></span>
-        </div>
-      </a>
-
-    </div>
-    <p class="mono rv" id="emptymsg" role="status" style="display:none; margin-top:30px; color:var(--ink-soft);">Nothing in that category.</p>
-  </div>
-</section>
-
-<!-- ===================== ABOUT ===================== -->
-<section id="about" class="about topline">
-  <div class="wrap">
-    <div class="seclabel"><span class="mono" role="heading" aria-level="2">About</span><span class="ln"></span></div>
-    <p class="lead rv">I'm Omar — a copywriter who somehow ended up doing as much <em>strategy</em> as writing.</p>
-    <p class="sub rv d1">Turns out they're usually the same job: finding the right idea, then finding the right words. Cairo-based, working in Arabic and English, and happiest when a whole brand can be said in one line.</p>
-  </div>
-</section>
-
-<!-- ===================== CONTACT ===================== -->
-<section id="contact" class="contact topline">
-  <div class="wrap">
-    <div class="seclabel"><span class="mono" role="heading" aria-level="2">Contact</span><span class="ln"></span></div>
-    <p class="clead rv">Need a name? Launching something? Trying to explain a business that's hard to explain? <span class="hl">Let's figure it out.</span></p>
-
-    <div class="channels">
-      <a class="ch rv d1" href="mailto:elewa97@aucegypt.edu">
-        <span class="chlab">Email</span>
-        <span class="chval">elewa97@aucegypt.edu</span>
-        <span class="charr">Drop a line <span class="a">↗</span></span>
-      </a>
-      <a class="ch rv d2" href="tel:+201007964446">
-        <span class="chlab">Phone</span>
-        <span class="chval">+20 100 796 4446</span>
-        <span class="charr">Give me a call <span class="a">↗</span></span>
-      </a>
-      <a class="ch rv d3" href="https://wa.me/201007964446" target="_blank" rel="noopener">
-        <span class="chlab">WhatsApp</span>
-        <span class="chval">Message me</span>
-        <span class="charr">Open WhatsApp <span class="a">↗</span></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="topline">
-  <div class="wrap">
-    <p class="footline rv">Good brands don't sound louder. <span class="hl">They sound more like themselves.</span></p>
-    <p class="signoff rv d1">Most of this job is cutting words until the right ones are left — some days that takes five minutes, some days a week.</p>
-    <div class="colo">
-      <div class="who rv d1">Omar Elewa<span class="dot"></span><span class="t">Copywriter &amp; Brand Strategist</span></div>
-      <div class="meta rv d1">
-        <a href="mailto:elewa97@aucegypt.edu">elewa97@aucegypt.edu</a><br>
-        Cairo, Egypt. Arabic &amp; English<br>
-        © <span id="year">2026</span> Omar Elewa<br>
-        Set in Fraunces, Hanken Grotesk &amp; IBM Plex Mono
+    <div class="xword box rv" id="xword">
+      <p class="bhead">The crossword <span class="red">&middot;</span> four clues</p>
+      <div class="xw-grid" role="img" aria-label="A small crossword. Someone has already pencilled in 1 Across: FEWER. The remaining answers are WORDS, TRIM and LESS.">
+        <span class="xw-cell pencil" data-t="0"><i>1</i><b>F</b></span><span class="xw-cell pencil" data-t="1"><b>E</b></span><span class="xw-cell pencil" data-t="2"><i>2</i><b>W</b></span><span class="xw-cell pencil" data-t="3"><b>E</b></span><span class="xw-cell pencil" data-t="4"><b>R</b></span>
+        <span class="xw-cell xw-block"></span><span class="xw-cell xw-block"></span><span class="xw-cell" data-t="5"><b>O</b></span><span class="xw-cell xw-block"></span><span class="xw-cell xw-block"></span>
+        <span class="xw-cell xw-block"></span><span class="xw-cell" data-t="9"><i>3</i><b>T</b></span><span class="xw-cell" data-t="6"><b>R</b></span><span class="xw-cell" data-t="10"><b>I</b></span><span class="xw-cell" data-t="11"><b>M</b></span>
+        <span class="xw-cell xw-block"></span><span class="xw-cell xw-block"></span><span class="xw-cell" data-t="7"><b>D</b></span><span class="xw-cell xw-block"></span><span class="xw-cell xw-block"></span>
+        <span class="xw-cell" data-t="12"><i>4</i><b>L</b></span><span class="xw-cell" data-t="13"><b>E</b></span><span class="xw-cell" data-t="8"><b>S</b></span><span class="xw-cell" data-t="14"><b>S</b></span><span class="xw-cell xw-block"></span>
+      </div>
+      <ul class="xw-clues">
+        <li><b>1A</b>Better than more. (5)</li>
+        <li><b>2D</b>The product, the problem, and the solution. (5)</li>
+        <li><b>3A</b>Done to sentences, hedges and budgets. (4)</li>
+        <li><b>4A</b>The whole philosophy. (4)</li>
+      </ul>
+      <div class="xw-foot">
+        <button class="xw-solve press-toggle" type="button">[ solve it for me ]</button>
+        <span class="xw-stamp">Record time</span>
       </div>
     </div>
+
+    <a class="brief rv" data-cat="naming strategy" href="work/beauty-brand.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 8</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="29" cy="23" r="11"/><circle cx="29" cy="23" r="7.5" opacity=".5"/><path d="M27.6 34 l-1.2 13 h5.2 l-1.2 -13"/><path d="M44 10 v7 M40.5 13.5 h7"/></svg></span>
+      <h3>Shortlist of eight found to be two brands</h3>
+      <p class="bsum">One folder, eight names. Turns out, two different brands. Pick one. The name picks itself.</p>
+      <span class="bfoot contd">Cont'd on Page 8 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <a class="brief rv" data-cat="naming" href="work/italian-deli.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 9</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M12 38 q0 -12 18 -12 q18 0 18 12 q0 6 -6 6 h-24 q-6 0 -6 -6 z"/><path d="M22 30 l-3 6 M30 28 v7 M38 30 l3 6" opacity=".6"/><path d="M10 49 h40"/></svg></span>
+      <h3>Bread puns reach alarming levels at deli</h3>
+      <p class="bsum">Nine names for one deli. Born &amp; Bread. Holy Grain. Nobody called the authorities.</p>
+      <span class="bfoot contd">Cont'd on Page 9 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <a class="brief rv" data-cat="naming" href="work/lebanese-restaurant.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 10</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8 L38 20 H34 L42 31 H36 L45 43 H15 L24 31 H18 L26 20 H22 Z"/><path d="M28 43 v9 M32 43 v9"/><path d="M14 54 h32"/></svg></span>
+      <h3>Restaurant warned against being vaguely Lebanese</h3>
+      <p class="bsum">Skip &ldquo;Lebanese cuisine.&rdquo; Pick one true thing. A mountain. A clay oven. A line of old verse. Now it has a taste.</p>
+      <span class="bfoot contd">Cont'd on Page 10 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <div class="vintage-ad rv">
+      <span class="va-tag">Advertisement</span>
+      <p class="va-head">Surplus adjectives<br>removed</p>
+      <p class="va-sub">Free estimates. No sentence too long. Discretion assured.</p>
+      <a class="contd" href="services/verbal-identity.html">The desk, Page B3 <span class="fist">&#9758;</span></a>
+    </div>
+
+    <a class="brief rv" data-cat="naming" href="work/alexandria.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 11</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+        <path d="M26 50 L28.2 16 L31.8 16 L34 50 Z"/>
+        <path d="M27.6 22 h4.8 M27.2 28 h5.6 M26.8 34 h6.4 M26.4 40 h7.2 M26 46 h8"/>
+        <rect x="27" y="10" width="6" height="6"/>
+        <path d="M30 7.5 v-3.5 M23 12 l-5.5 -2.5 M37 12 l5.5 -2.5"/>
+        <path d="M18 50 h24"/>
+        <path d="M8 55 q5.5 -3 11 0 t11 0 t11 0 t11 0"/>
+      </svg></span>
+      <h3>Alexandria found already full of names</h3>
+      <p class="bsum">The city has enough personality for everyone. Eleven names borrowed pieces. 330 BCE. A lost lighthouse. 31&deg;N.</p>
+      <span class="bfoot contd">Cont'd on Page 11 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <a class="brief rv" data-cat="naming strategy" href="work/story-and-salt.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 12</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M25 20 h10 l4 28 h-18 z"/><path d="M25 20 q0 -8 5 -8 q5 0 5 8"/><circle cx="28.6" cy="15.5" r=".7"/><circle cx="31.6" cy="14.6" r=".7"/><path d="M27 30 h8 M27.6 36 h8.5 M28.2 42 h9" opacity=".5"/><circle cx="46" cy="50" r=".9"/><circle cx="49" cy="47" r=".8"/><circle cx="44" cy="45.5" r=".7"/></svg></span>
+      <h3>Caterer named in one breath: Story &amp; Salt</h3>
+      <p class="bsum">Forty-five candidates. One winner. <span class="ar" lang="ar">حكاية وملح</span> tells a story and promises taste. Same breath.</p>
+      <span class="bfoot contd">Cont'd on Page 12 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <a class="brief rv" data-cat="naming" href="work/twenty-six-names.html">
+      <span class="bkick"><span>Naming desk</span><span class="pg">Page 13</span></span>
+      <span class="brief-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 50 V32 h8 v18 M20 50 V16 h10 v34 M34 50 V26 h8 v24 M46 50 V38 h6 v12"/><path d="M11 37 h2 M11 42 h2 M24 22 h3 M24 28 h3 M24 34 h3 M37 31 h2 M37 37 h2" opacity=".6"/><path d="M6 50 h48"/></svg></span>
+      <h3>District offered 26 names; verdict withheld</h3>
+      <p class="bsum">Twelve buildings, one name needed. The pitch was twenty-six. Four-line stories, each with a reveal. No verdict. On purpose.</p>
+      <span class="bfoot contd">Cont'd on Page 13 <span class="fist">&#9758;</span></span>
+    </a>
+
+    <div class="corrections box box--double rv">
+      <p class="bhead red">Corrections</p>
+      <p data-corrections>In yesterday's edition we said too much. It won't happen again.</p>
+    </div>
+
   </div>
+  <p class="emptymsg" id="emptymsg" role="status" style="display:none;">Nothing filed under that desk.</p>
+</section>
+
+<div class="divider page" aria-hidden="true">
+  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.1">
+    <circle cx="11" cy="11" r="2"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(45 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(90 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(135 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(180 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(225 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(270 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(315 11 11)"/>
+  </svg>
+</div>
+
+<!-- ===================== CLASSIFIEDS ===================== -->
+<section id="classifieds" class="class-sec page" aria-label="Classifieds. Services.">
+  <svg class="tea-ring" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+    <circle cx="50" cy="50" r="42" stroke="#7a5c33" stroke-width="7" opacity=".09"/>
+    <circle cx="50" cy="50" r="42" stroke="#7a5c33" stroke-width="2" opacity=".12" stroke-dasharray="40 14 60 22 80 30"/>
+    <circle cx="50" cy="50" r="34" stroke="#7a5c33" stroke-width="1.4" opacity=".07" stroke-dasharray="60 30 40 26"/>
+  </svg>
+  <div class="dept">
+    <h2>Classifieds</h2>
+    <span class="dsub">Situations offered &middot; full particulars in Section B</span>
+    <span class="dline"></span>
+  </div>
+
+  <div class="adwall">
+    <a class="classified" href="services/naming.html"><span class="cname"><span class="no">01</span>Naming</span><p>The right name. Arabic, English, or both at once. <span class="cpage">Page B1.</span></p></a>
+    <a class="classified" href="services/brand-strategy.html"><span class="cname"><span class="no">02</span>Brand strategy</span><p>You're about one thing, not six. We find it. <span class="cpage">Page B2.</span></p></a>
+    <a class="classified" href="services/verbal-identity.html"><span class="cname"><span class="no">03</span>Verbal identity</span><p>Sound like yourself on every line. <span class="cpage">Page B3.</span></p></a>
+    <a class="classified" href="services/brand-messaging.html"><span class="cname"><span class="no">04</span>Brand messaging</span><p>Five lines that do all the work. <span class="cpage">Page B4.</span></p></a>
+    <a class="classified" href="services/campaign-platforms.html"><span class="cname"><span class="no">05</span>Campaign platforms</span><p>One idea, big enough for a year. <span class="cpage">Page B5.</span></p></a>
+    <a class="classified" href="services/advertising-concepts.html"><span class="cname"><span class="no">06</span>Advertising concepts</span><p>Ideas that survive outdoors. <span class="cpage">Page B6.</span></p></a>
+    <a class="classified" href="services/creative-direction.html"><span class="cname"><span class="no">07</span>Creative direction</span><p>Many hands. One voice. <span class="cpage">Page B7.</span></p></a>
+    <div class="classified"><span class="cname"><span class="no">&dagger;</span>Lost &amp; found</span><p>LOST: seventeen adjectives, last seen in a first draft. No reward.</p></div>
+  </div>
+</section>
+
+<div class="divider page" aria-hidden="true">
+  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.1">
+    <circle cx="11" cy="11" r="2"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(45 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(90 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(135 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(180 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(225 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(270 11 11)"/>
+    <path d="M11 2.5 q2.2 3.6 0 7 q-2.2 -3.4 0 -7" transform="rotate(315 11 11)"/>
+  </svg>
+</div>
+
+<!-- ===================== EDITOR'S NOTE + LETTERS ===================== -->
+<section id="letters" class="page" aria-label="About and contact">
+  <div class="duo">
+    <div class="ednote">
+      <div class="dept">
+        <h2 class="dttl">Editor's note</h2>
+        <span class="dline"></span>
+      </div>
+      <span class="editor-cut" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+        <circle cx="30" cy="17" r="8"/>
+        <path d="M23 12 q7 -5 14 0" opacity=".6"/>
+        <path d="M24.5 17.5 h4.5 M31 17.5 h4.5 M29 17.5 h2" opacity=".8"/>
+        <path d="M16 44 q1 -12 8 -15 q6 3 12 0 q7 3 8 15"/>
+        <path d="M30 29 v6" opacity=".5"/>
+        <path d="M40 38 l8 -9 l2.6 2.4 -8 9 z M50.6 29 l1.8 -2 1.6 1.5 -1.8 2 z"/>
+        <path d="M14 50 h32 M18 54 h24" opacity=".5"/>
+      </svg></span>
+      <p>This paper employs one person. He writes it. He edits it. Mostly, he cuts it. Cairo, in Arabic and English. Happiest when a whole brand fits in one line.</p>
+      <p class="sig">O.E.</p>
+    </div>
+
+    <div class="letters">
+      <div class="dept">
+        <h2 class="dttl">Letters to the editor</h2>
+        <span class="dline"></span>
+      </div>
+      <div class="printed-letter rv">
+        <p class="pl-body">&ldquo;Sir. Your paper is far too short. I finished the whole thing over one coffee and had to begin my workday early. This is not why I buy a newspaper.&rdquo;</p>
+        <span class="pl-sig">A reader &middot; Zamalek</span>
+        <p class="pl-reply"><b>The editor replies</b> &nbsp;We know. On purpose. May we suggest a second coffee, and Page 2.</p>
+      </div>
+
+      <p class="lintro">Need a name? Launching something? Explaining a business that resists explanation? Write in. Replies run shorter than the letters.</p>
+
+      <a class="lrow" href="mailto:elewa97@aucegypt.edu">
+        <span class="llab">Email</span>
+        <span class="lval">elewa97@aucegypt.edu</span>
+        <span class="contd">Write <span class="fist">&#9758;</span></span>
+      </a>
+      <a class="lrow" href="tel:+201007964446">
+        <span class="llab">Telephone</span>
+        <span class="lval">+20 100 796 4446</span>
+        <span class="contd">Call <span class="fist">&#9758;</span></span>
+      </a>
+      <a class="lrow" href="https://wa.me/201007964446" target="_blank" rel="noopener">
+        <span class="llab">WhatsApp</span>
+        <span class="lval">Messages received at all hours</span>
+        <span class="contd">Open <span class="fist">&#9758;</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOT ===================== -->
+<footer class="foot page">
+  <div class="r-oxford"></div>
+  <p class="smallprint rv">THE CAIRO COPY is published whenever there's something worth saying. That keeps the schedule light. Written, edited and cut by <a href="mailto:elewa97@aucegypt.edu">Omar Elewa</a>, Cairo &middot; &copy; <span id="year">2026</span>. Set in Old Standard TT, Oswald &amp; Courier Prime. The Arabic is set in Amiri. Good brands don't sound louder. <em>They sound more like themselves.</em></p>
+  <p class="print-only smallprint" style="text-align:center;">Printed from THE CAIRO COPY &middot; omarelewa.github.io/portfolio &middot; the crossword is left as an exercise.</p>
+  <p class="thirty rv">-30-</p>
 </footer>
 
+<script src="assets/gazette.js?v=7"></script>
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  var nav = document.getElementById('nav');
-  var onScroll = function(){ nav.classList.toggle('scrolled', window.scrollY > 40); };
-  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
-
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { threshold:0.12, rootMargin:'0px 0px -8% 0px' });
-  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
-
-  var buttons = document.querySelectorAll('.filterbar button');
-  var cards = document.querySelectorAll('#grid .card');
-  var empty = document.getElementById('emptymsg');
-  buttons.forEach(function(btn){
-    btn.addEventListener('click', function(){
-      buttons.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
-      btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
-      var f = btn.getAttribute('data-filter');
-      var shown = 0;
-      cards.forEach(function(card){
-        var cats = (card.getAttribute('data-cat') || '').split(' ');
-        var match = (f === 'all') || cats.indexOf(f) !== -1;
-        card.classList.toggle('hidden', !match);
-        if(match){
-          shown++;
-          card.classList.add('in');
-          card.classList.remove('anim'); void card.offsetWidth; card.classList.add('anim');
-        }
+  /* the index filter */
+  (function(){
+    var buttons = document.querySelectorAll('.filter .fbtn');
+    var cards = document.querySelectorAll('#grid .brief');
+    var empty = document.getElementById('emptymsg');
+    buttons.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        buttons.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+        btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+        var f = btn.getAttribute('data-filter');
+        var shown = 0;
+        cards.forEach(function(card){
+          var cats = (card.getAttribute('data-cat') || '').split(' ');
+          var match = (f === 'all') || cats.indexOf(f) !== -1;
+          card.classList.toggle('hidden', !match);
+          if(match){ shown++; card.classList.add('in'); }
+        });
+        empty.style.display = shown === 0 ? 'block' : 'none';
       });
-      empty.style.display = shown === 0 ? 'block' : 'none';
     });
-  });
+  })();
 </script>
 
 </body>

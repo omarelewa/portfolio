@@ -3,338 +3,220 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Destination in Alexandria · Naming Presentation</title>
+<title>A Destination in Alexandria &middot; Omar Elewa</title>
+<meta name="description" content="Naming a new open-air destination in Alexandria. Eleven candidates in four territories, every one borrowing a piece of the city. Page 11 of THE CAIRO COPY.">
+<meta name="author" content="Omar Elewa">
+<meta name="theme-color" content="#F3EDDC">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23F3EDDC'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-weight='bold' font-size='52' fill='%231E1B15' text-anchor='middle'%3EC%3C/text%3E%3Crect x='20' y='76' width='60' height='4' fill='%23A93226'/%3E%3Crect x='20' y='83' width='60' height='2' fill='%231E1B15'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper:#F1E8D8;
-    --paper-2:#F8F0E1;
-    --card:#FAF4E7;
-    --ink:#15323D;
-    --ink-soft:#52666C;
-    --ink-faint:#9AA39F;
-    --sea:#2E6E82;
-    --sea-deep:#1B4E5E;
-    --gold:#C58F31;
-    --gold-deep:#A0721F;
-    --line:rgba(21,50,61,0.13);
-    --line-soft:rgba(21,50,61,0.07);
-  }
-  *{box-sizing:border-box;}
-  html{-webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;}
-  body{
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:"Jost", system-ui, sans-serif;
-    font-size:17px; line-height:1.65; font-weight:400;
-    background-image:
-      radial-gradient(1100px 540px at 88% -10%, rgba(197,143,49,0.16), transparent 60%),
-      radial-gradient(900px 520px at 6% 2%, rgba(46,110,130,0.12), transparent 60%);
-    background-attachment:fixed;
-  }
-  body::before{
-    content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.55;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
-  }
-  .wrap{ position:relative; z-index:1; max-width:840px; margin:0 auto; padding:80px 46px 104px; }
-
-  .eyebrow{
-    font-family:"Jost", sans-serif; font-size:11.5px; font-weight:600;
-    letter-spacing:.3em; text-transform:uppercase; color:var(--gold-deep);
-    display:inline-flex; align-items:center; gap:12px;
-  }
-  .eyebrow .bar{ width:28px; height:1px; background:var(--gold); display:inline-block; }
-  .ar{ font-family:"Reem Kufi", sans-serif; direction:rtl; }
-
-  /* hero */
-  header{ padding-bottom:18px; }
-  .brandline{
-    font-family:"Jost", sans-serif; font-weight:500; font-size:11.5px;
-    letter-spacing:.28em; text-transform:uppercase; color:var(--ink-soft);
-    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
-    padding-bottom:34px; border-bottom:1px solid var(--line);
-  }
-  .brandline .right{ color:var(--ink-faint); }
-  .title{
-    font-family:"Playfair Display", serif; font-weight:600;
-    font-size:clamp(50px,9.5vw,98px); line-height:.98; letter-spacing:-0.01em;
-    margin:52px 0 14px; color:var(--ink);
-  }
-  .title .small{ display:block; font-size:.52em; font-weight:500; font-style:italic; color:var(--sea-deep); margin-top:.18em; letter-spacing:0; }
-  .sub{
-    font-family:"Jost", sans-serif; font-weight:500; font-size:13px;
-    letter-spacing:.22em; text-transform:uppercase; color:var(--ink-soft); margin:0 0 30px;
-    display:flex; align-items:center; gap:14px; flex-wrap:wrap;
-  }
-  .sub .ar{ font-family:"Reem Kufi", sans-serif; text-transform:none; letter-spacing:0; font-size:17px; color:var(--ink); }
-  .sub .pip{ width:5px; height:5px; border-radius:50%; background:var(--gold); }
-  .thesis{
-    font-family:"Playfair Display", serif; font-style:italic; font-weight:500;
-    font-size:clamp(24px,4vw,36px); line-height:1.22; color:var(--ink); max-width:22ch; margin:0;
-  }
-  .thesis .hl{ color:var(--gold-deep); font-style:normal; }
-
-  /* brief */
-  section{ padding:48px 0; border-bottom:1px solid var(--line-soft); }
-  h2{ font-family:"Playfair Display", serif; font-weight:600; font-size:33px; line-height:1.12; margin:14px 0 16px; }
-  p{ margin:0 0 1.05em; } p:last-child{ margin-bottom:0; }
-  strong{ color:var(--ink); font-weight:600; }
-  .lead{ font-size:19.5px; line-height:1.6; color:var(--ink); max-width:44ch; }
-  .lead em{ font-family:"Playfair Display",serif; font-style:italic; color:var(--sea-deep); font-size:1.06em; }
-
-  /* territory */
-  .territory{ padding:54px 0 8px; border-bottom:1px solid var(--line-soft); }
-  .terr-head{ margin-bottom:30px; }
-  .terr-tag{
-    font-family:"Jost",sans-serif; font-size:11px; font-weight:600; letter-spacing:.26em; text-transform:uppercase;
-    color:var(--gold-deep); display:flex; align-items:center; gap:12px; margin-bottom:14px;
-  }
-  .terr-tag .ix{ font-family:"Playfair Display",serif; font-style:italic; color:var(--sea); font-size:15px; letter-spacing:0; }
-  .terr-tag .ln{ flex:1; height:1px; background:var(--line); }
-  .terr-title{ font-family:"Playfair Display",serif; font-weight:600; font-size:clamp(26px,4.4vw,38px); line-height:1.05; margin:0 0 8px; color:var(--ink); }
-  .terr-desc{ font-family:"Playfair Display",serif; font-style:italic; font-size:18.5px; color:var(--ink-soft); max-width:48ch; margin:0; }
-
-  /* name block */
-  .name{ display:grid; grid-template-columns:62px 1fr; gap:4px 26px; padding:30px 0; border-top:1px solid var(--line-soft); }
-  .name:first-of-type{ border-top:0; }
-  .name .no{ font-family:"Playfair Display",serif; font-weight:500; font-size:22px; color:var(--gold); padding-top:8px; line-height:1; }
-  .nm-title{ font-family:"Playfair Display",serif; font-weight:600; font-size:clamp(30px,5vw,44px); line-height:1.02; margin:0 0 4px; color:var(--ink); }
-  .nm-ess{ font-family:"Playfair Display",serif; font-style:italic; font-size:18.5px; color:var(--sea-deep); margin:0 0 12px; }
-  .nm-body{ font-size:16.5px; line-height:1.6; color:var(--ink-soft); max-width:54ch; margin:0; }
-  .nm-body strong{ color:var(--ink); }
-  .nm-hook{
-    display:inline-block; margin-top:14px; font-family:"Jost",sans-serif; font-size:12px; font-weight:600;
-    letter-spacing:.12em; text-transform:uppercase; color:var(--sea-deep);
-    border:1px solid var(--line); border-radius:999px; padding:5px 14px; background:var(--paper-2);
-  }
-  .nm-hook b{ color:var(--gold-deep); font-weight:600; }
-
-  /* closing */
-  .closing{ padding:58px 0 6px; }
-  .closing .big{
-    font-family:"Playfair Display",serif; font-weight:500; font-style:italic;
-    font-size:clamp(25px,4.4vw,38px); line-height:1.24; color:var(--ink); max-width:24ch;
-  }
-  .closing .big b{ font-style:normal; font-weight:600; color:var(--sea-deep); }
-  .next{ margin-top:26px; font-size:16.5px; color:var(--ink-soft); max-width:50ch; }
-  .next strong{ color:var(--ink); }
-
-  footer{
-    margin-top:46px; padding-top:24px; border-top:1px solid var(--line);
-    display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:12px;
-    font-family:"Jost",sans-serif; font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-faint);
-  }
-  footer .ar{ font-family:"Reem Kufi",sans-serif; letter-spacing:0; }
-  footer .sig{ color:var(--ink-soft); font-weight:600; }
-
-  .reveal{ opacity:0; transform:translateY(15px); animation:rise .72s cubic-bezier(.2,.7,.2,1) forwards; }
-  @keyframes rise{ to{ opacity:1; transform:none; } }
-  .d1{animation-delay:.04s}.d2{animation-delay:.12s}.d3{animation-delay:.2s}.d4{animation-delay:.28s}.d5{animation-delay:.36s}
-  @media (prefers-reduced-motion:reduce){ .reveal{ animation:none; opacity:1; transform:none; } }
-
-  @media (max-width:680px){
-    .wrap{ padding:50px 22px 70px; }
-    .name{ grid-template-columns:1fr; gap:3px; }
-    .name .no{ padding-top:0; }
-    body{ font-size:16px; }
-  }
-  @media print{
-    @page{ margin:13mm; }
-    body{ background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    body::before{ display:none; }
-    .reveal{ animation:none; opacity:1; transform:none; }
-    .territory,.name,section{ break-inside:avoid; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&family=Courier+Prime:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gazette.css?v=7">
 </head>
 <body>
-<!-- portfolio-nav (added) -->
-<a href="../index.html" class="oe-backhome" aria-label="Back to Omar Elewa, portfolio home">
-  <span class="oe-ar">&larr;</span><span class="oe-tx">Omar Elewa</span>
-</a>
-<style>
-  .oe-backhome{position:fixed;left:18px;bottom:18px;z-index:99999;display:inline-flex;align-items:center;gap:8px;
-    font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
-    color:#fff;text-decoration:none;background:rgba(20,18,14,.62);border:1px solid rgba(255,255,255,.16);
-    padding:9px 15px 9px 13px;border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-    box-shadow:0 8px 24px rgba(0,0,0,.28);transition:background .25s ease,transform .25s ease;}
-  .oe-backhome:hover{background:rgba(20,18,14,.88);transform:translateY(-2px);}
-  .oe-backhome .oe-ar{display:inline-block;transition:transform .25s ease;}
-  .oe-backhome:hover .oe-ar{transform:translateX(-3px);}
-  @media print{.oe-backhome{display:none !important;}}
-  @media (max-width:520px){.oe-backhome{left:12px;bottom:12px;font-size:11px;padding:8px 13px;}}
-</style>
-<!-- /portfolio-nav -->
 
-<div class="wrap">
-
-  <header>
-    <div class="brandline reveal d1">
-      <span>Naming Presentation</span>
-      <span class="right">Verbal Identity &amp; Strategy</span>
-    </div>
-    <h1 class="title reveal d2">A Destination<span class="small">in Alexandria</span></h1>
-    <p class="sub reveal d3">Open-Air Retail <span class="pip"></span> <span class="ar">الإسكندرية</span> <span class="pip"></span> Eleven Names · Four Territories</p>
-    <p class="thesis reveal d3">Don't borrow energy from elsewhere. <span class="hl">Take it from the city.</span></p>
-  </header>
-
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The City Is the Brief</div>
-    <p class="lead reveal d3">The task: name a new open-air retail destination in the heart of Alexandria, a place to gather, shop, eat and linger. The strategy is single-minded. Alexandria is the muse. Its <em>founding date,</em> its <em>lighthouse,</em> its <em>sea,</em> its <em>rhythm,</em> its <em>hidden lanes</em>, each one a different way for the destination to wear the city's name. What follows are eleven routes, sorted into four territories.</p>
-  </section>
-
-  <!-- TERRITORY 1 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory I</span><span class="ln"></span></div>
-      <h2 class="terr-title">Heritage &amp; Story</h2>
-      <p class="terr-desc">Names that reach into 2,300 years of Alexandria and carry the city's myth into a modern address.</p>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">01</div>
-      <div>
-        <h3 class="nm-title">Three Thirty</h3>
-        <p class="nm-ess">Alexandria, est. 330 BCE.</p>
-        <p class="nm-body">A number that's secretly a birth year. Founded in 330 BCE, Alexandria carries two and a half thousand years of history, and Three Thirty wears all of it lightly. It turns a date into a destination: contemporary enough for a new retail address, deep enough to mean something <strong>no rival can claim.</strong></p>
-        <span class="nm-hook">The hook · <b>a date becomes a name</b></span>
-      </div>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">02</div>
-      <div>
-        <h3 class="nm-title">Old Town</h3>
-        <p class="nm-ess">Where history keeps shop.</p>
-        <p class="nm-body">Old Town trades on instant warmth. It promises lived-in character and cobbled charm, a place that feels like it's always been here, even on opening day. It's globally understood shorthand for the soulful heart of a city, and it lends a brand-new development a sense of belonging from the very first visit.</p>
-      </div>
-    </div>
-
-    <div class="name reveal d4">
-      <div class="no">03</div>
-      <div>
-        <h3 class="nm-title">BayLight</h3>
-        <p class="nm-ess">A beacon on the bay.</p>
-        <p class="nm-body">BayLight reaches for Alexandria's greatest icon, the ancient Lighthouse, one of the Seven Wonders, which guided ships home for centuries. It casts the destination as a modern beacon: a guiding point of gathering, discovery and coastal life. Luminous and landmark-worthy. <strong>A name that asks to be lit at night.</strong></p>
-        <span class="nm-hook">The hook · <b>the Lighthouse of Alexandria</b></span>
-      </div>
-    </div>
+<div class="page">
+  <div class="pgstrip">
+    <a class="pttl" href="../index.html">The Cairo Copy</a>
+    <span>The Work &middot; Naming desk</span>
+    <span>Page 11</span>
   </div>
+  <div class="r-double"></div>
 
-  <!-- TERRITORY 2 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory II</span><span class="ln"></span></div>
-      <h2 class="terr-title">Sea &amp; Coast</h2>
-      <p class="terr-desc">Names drawn from the Mediterranean itself: the blue, the breeze, and the port that made the city's name.</p>
+  <article class="inside">
+    <p class="ikick kick rv">The work <span class="red">&middot;</span> File 11 <span class="red">&middot;</span> Concept</p>
+    <h1 class="headline rv">Alexandria found already full of names</h1>
+    <p class="deck rv">Eleven names for one seaside address, each wearing a piece of the city.</p>
+    <p class="byline rv">By Omar Elewa &middot; naming desk</p>
+
+    <div class="copy cols-2 rv">
+      <p class="dropcap"><span class="dateline"><span class="place">Alexandria</span>.</span> A new open-air destination was going up in the heart of this city. Shops, food, a place to gather and linger. It needed a name, and the first decision was where not to look. Not abroad. Not at the mood boards. The strategy fit in one line: don't borrow energy from elsewhere. Take it from the city.</p>
+      <p>The city can afford the loan. Founded 330 BCE. Kept one of the Seven Wonders on its harbour until the sea took it back. Sits at 31&deg;N and never stands still. A founding date, a lighthouse, a coastline, a rhythm, a maze of backstreets. Each one is a different way to wear Alexandria's name.</p>
+      <p>So the file came back with eleven routes, sorted into four territories. Heritage. Coast. Motion. The everyday. All eleven follow, with their reasons. The city supplied the material. I mostly held the pen.</p>
     </div>
 
-    <div class="name reveal d3">
-      <div class="no">04</div>
-      <div>
-        <h3 class="nm-title">Blue Sands</h3>
-        <p class="nm-ess">Turquoise water, golden shore.</p>
-        <p class="nm-body">Blue Sands paints the picture before you arrive: the Mediterranean's blue meeting Alexandria's warm sand. Serene, scenic and unmistakably coastal, it frames the destination as a breezy escape in the middle of the city. Soft, premium, and easy to fall for.</p>
+    <div class="plate rv" style="margin-top:clamp(26px,4vw,36px);">
+      <span class="ar" lang="ar" style="display:block; font-weight:700; font-size:clamp(40px,7vw,64px); line-height:1.5;">الإسكندرية</span>
+      <span class="caption" style="display:block;">Alexandria. Est. 330 BCE, latitude 31&deg;N, one lighthouse lost at sea. The muse for all eleven names below.</span>
+    </div>
+
+    <div class="fig rv">
+      <svg viewBox="0 0 640 244" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M24 30 h18 M52 30 h18 M80 30 h18 M108 30 h18 M136 30 h18 M164 30 h18 M192 30 h18 M220 30 h18 M248 30 h18 M276 30 h18 M304 30 h18 M332 30 h18 M360 30 h18 M388 30 h18 M416 30 h18 M444 30 h18 M472 30 h18 M500 30 h18 M528 30 h18 M556 30 h18 M584 30 h18" opacity=".22"/>
+        <path d="M38 52 h18 M66 52 h18 M94 52 h18 M122 52 h18 M150 52 h18 M178 52 h18 M206 52 h18 M234 52 h18 M262 52 h18 M290 52 h18 M418 52 h18 M446 52 h18 M474 52 h18 M502 52 h18 M530 52 h18 M558 52 h18" opacity=".22"/>
+        <path d="M24 74 h18 M52 74 h18 M80 74 h18 M108 74 h18 M136 74 h18 M164 74 h18 M192 74 h18 M220 74 h18 M248 74 h18 M440 74 h18 M468 74 h18 M496 74 h18 M524 74 h18 M552 74 h18 M580 74 h18" opacity=".22"/>
+        <path d="M20 128 q70 -26 140 -22 q64 4 96 -14 q20 -11 34 -30 M350 96 q16 14 46 18 q110 12 224 -2" stroke-width="1.5"/>
+        <path d="M338 96 q6 -18 12 -34"/>
+        <path d="M346 40 L348 24 h6 L356 40 M345 46 h13 M344 52 h15" stroke-width="1.2"/>
+        <path d="M350 30 v-8 M344 26 l-4 -3 M358 26 l4 -3" opacity=".8"/>
+        <circle cx="351" cy="42" r="26" stroke="#A93226" stroke-dasharray="4 4" opacity=".9"/>
+        <path d="M342 82 l8 8 M350 82 l-8 8" stroke="#A93226" stroke-width="1.5"/>
+        <text class="flabel" x="392" y="16" stroke="none" fill="#A93226">the Pharos &middot; one of seven wonders</text>
+        <text class="flabel" x="392" y="30" stroke="none" fill="#A93226">the sea took it back</text>
+        <path d="M30 168 h580" stroke-dasharray="7 6" opacity=".55"/>
+        <text class="flabel" x="30" y="160" stroke="none">31&deg;N</text>
+        <text class="flabel" x="610" y="160" text-anchor="end" stroke="none">31&deg;N</text>
+        <text class="flabel" x="170" y="118" stroke="none" opacity=".85">the corniche</text>
+        <text class="flabel" x="470" y="88" stroke="none" opacity=".85">the eastern harbour</text>
+        <path d="M60 190 h12 v10 h-12 z M78 186 h10 v14 h-10 z M94 192 h12 v8 h-12 z M112 188 h10 v12 h-10 z M130 194 h12 v6 h-12 z" opacity=".6"/>
+        <path d="M160 196 h14 v-8 l8 -5 8 5 v8 h14" opacity=".6"/>
+        <circle cx="562" cy="122" r="17" opacity=".85"/>
+        <path d="M562 107 l4 11 -4 21 -4 -21 z" fill="currentColor" stroke="none" opacity=".8"/>
+        <path d="M547 122 h30 M562 139 v-4" opacity=".5"/>
+        <text class="flabel" x="562" y="99" text-anchor="middle" stroke="none">N</text>
+        <path d="M400 196 h224 v34 h-224 z M404 200 h216 v26 h-216 z"/>
+        <text class="fserif" x="512" y="218" text-anchor="middle" font-size="13.5" font-weight="700" letter-spacing="1.5" stroke="none">ALEXANDRIA &middot; EST. 330 BCE</text>
+        <text class="flabel" x="60" y="230" stroke="none" opacity=".8">the city supplied the material. the pen mostly held on.</text>
+      </svg>
+      <p class="figcap"><span><b>Fig. 1</b> &nbsp;The muse, surveyed. Eleven names live somewhere on this map.</span><span>Naming desk</span></p>
+    </div>
+
+    <!-- TERRITORY I -->
+    <div class="dept" style="margin-top:clamp(30px,4.5vw,44px);">
+      <h2 class="dttl">Territory I &middot; Heritage &amp; story</h2>
+      <span class="dsub">2,300 years, worn lightly</span>
+      <span class="dline"></span>
+    </div>
+
+    <div class="cols-2">
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 01</span>Heritage &amp; story</span>
+        <p class="buildup">Most places state an opening year. This one could name the era it started collecting.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Three Thirty</h3>
+        <p><em>Alexandria, est. 330 BCE.</em></p>
+        <p>A number that is secretly a birth year. The city has been collecting history since 330 BCE, and Three Thirty wears all of it lightly. A date becomes a name. Modern on the sign, ancient underneath, and no rival can claim it.</p>
+      </div>
+
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 02</span>Heritage &amp; story</span>
+        <p class="buildup">Cities keep their soul in the oldest quarter. A new address usually waits a century to earn one.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Old Town</h3>
+        <p><em>Where history keeps shop.</em></p>
+        <p>Instant warmth. It promises lived-in character and cobbled charm, a place that feels like it has always been here, even on opening day. Shorthand the whole world reads: the soulful heart of a city. A brand-new address, belonging from the first visit.</p>
+      </div>
+
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 03</span>Heritage &amp; story</span>
+        <p class="buildup">For centuries, ships found this city by a single light on the water. Good habits deserve continuing.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">BayLight</h3>
+        <p><em>A beacon on the bay.</em></p>
+        <p>Reaches for the city's greatest icon, the ancient Lighthouse, one of the Seven Wonders, which guided ships home for centuries. The destination becomes a modern beacon: gathering, discovery, coastal life. A name that asks to be lit at night.</p>
       </div>
     </div>
 
-    <div class="name reveal d3">
-      <div class="no">05</div>
-      <div>
-        <h3 class="nm-title">Port31</h3>
-        <p class="nm-ess">Mediterranean gateway · 31°N.</p>
-        <p class="nm-body">Port31 fuses two truths into one confident mark: Alexandria as a great Mediterranean port, and its place on the map at 31° north. <strong>"Port"</strong> signals trade, arrival and openness to the world; <strong>"31"</strong> makes it precise, modern and ownable. A name where commerce and coordinates meet.</p>
-        <span class="nm-hook">The hook · <b>latitude 31°N</b></span>
+    <!-- TERRITORY II -->
+    <div class="dept" style="margin-top:clamp(26px,4vw,36px);">
+      <h2 class="dttl">Territory II &middot; Sea &amp; coast</h2>
+      <span class="dsub">the blue, the breeze, the port</span>
+      <span class="dline"></span>
+    </div>
+
+    <div class="cols-2">
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 04</span>Sea &amp; coast</span>
+        <p class="buildup">Two colours have met on this shore for two thousand years without a single argument.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Blue Sands</h3>
+        <p><em>Turquoise water, golden shore.</em></p>
+        <p>Paints the picture before you arrive: the Mediterranean's blue meeting Alexandria's warm sand. Serene, scenic, unmistakably coastal. A breezy escape in the middle of the city. Soft, premium, easy to fall for.</p>
+      </div>
+
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 05</span>Sea &amp; coast</span>
+        <p class="buildup">Every harbour has coordinates. Few have a r&eacute;sum&eacute; to go with them.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Port31</h3>
+        <p><em>Mediterranean gateway &middot; 31&deg;N.</em></p>
+        <p>Two truths fused into one confident mark. Port says trade, arrival, openness to the world. 31 is the city's latitude, 31 degrees north, which makes it precise, modern and ownable. Commerce and coordinates, meeting.</p>
+      </div>
+
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 06</span>Sea &amp; coast</span>
+        <p class="buildup">On the map of Egypt, every road to the sea agrees on one direction.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">UpNorth</h3>
+        <p><em>The north coast, elevated.</em></p>
+        <p>Alexandria sits at the top of the map, and UpNorth turns geography into attitude. Going up north as a small escape, sea breeze paired with modern polish. Confident, directional, effortlessly lifestyle.</p>
       </div>
     </div>
 
-    <div class="name reveal d4">
-      <div class="no">06</div>
-      <div>
-        <h3 class="nm-title">UpNorth</h3>
-        <p class="nm-ess">The north coast, elevated.</p>
-        <p class="nm-body">Alexandria sits at the top of the map, and UpNorth turns geography into attitude. It carries a cool, aspirational lift, "going up north" as a little escape, pairing the Mediterranean breeze with modern polish. Confident, directional, effortlessly lifestyle.</p>
+    <!-- TERRITORY III -->
+    <div class="dept" style="margin-top:clamp(26px,4vw,36px);">
+      <h2 class="dttl">Territory III &middot; Rhythm &amp; motion</h2>
+      <span class="dsub">the pulse of the street</span>
+      <span class="dline"></span>
+    </div>
+
+    <div class="cols-2">
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 07</span>Rhythm &amp; motion</span>
+        <p class="buildup">The Corniche has never once held still. Neither has anything built along it.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">AlexMotion</h3>
+        <p><em>The city, in motion.</em></p>
+        <p>Alexandria never stands still. The surge of the markets, the flow along the Corniche, the breeze off the sea. AlexMotion bottles that restlessness: a place that moves with the city, and keeps it moving.</p>
       </div>
-    </div>
-  </div>
 
-  <!-- TERRITORY 3 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory III</span><span class="ln"></span></div>
-      <h2 class="terr-title">Rhythm &amp; Motion</h2>
-      <p class="terr-desc">Names that move: built on the pulse and constant energy of the street.</p>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">07</div>
-      <div>
-        <h3 class="nm-title">AlexMotion</h3>
-        <p class="nm-ess">The city, in motion.</p>
-        <p class="nm-body">Alexandria never stands still: the surge of the markets, the flow along the Corniche, the breeze off the sea. AlexMotion bottles that restless energy and gives the destination a sense of perpetual life, a place that moves with the city, and keeps it moving.</p>
-      </div>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">08</div>
-      <div>
-        <h3 class="nm-title">Ten Beats</h3>
-        <p class="nm-ess">The rhythm of the city.</p>
-        <p class="nm-body">Ten Beats hears the centre as music, a row of businesses playing in time, the pulse of a place that's always alive. <strong>"Ten"</strong> gives it a crisp, countable identity, <strong>"beats"</strong> keeps it young and energetic. A name with a tempo.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- TERRITORY 4 -->
-  <div class="territory">
-    <div class="terr-head reveal d2">
-      <div class="terr-tag"><span class="ix">Territory IV</span><span class="ln"></span></div>
-      <h2 class="terr-title">Everyday &amp; Human</h2>
-      <p class="terr-desc">Names that feel like people and habits: the place you return to without thinking.</p>
-    </div>
-
-    <div class="name reveal d3">
-      <div class="no">09</div>
-      <div>
-        <h3 class="nm-title">Goto</h3>
-        <p class="nm-ess">Your go-to. For everything.</p>
-        <p class="nm-body">The sharpest piece of plain-language branding in the set. Goto is the place you name without thinking: the errand, the coffee, the meet-up, the "let's just go to…". It builds habit into the brand and quietly dreams of becoming a verb. Effortless to say, impossible to forget.</p>
-        <span class="nm-hook">The hook · <b>a name that becomes a verb</b></span>
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 08</span>Rhythm &amp; motion</span>
+        <p class="buildup">Listen to a street long enough and it stops being noise. It starts keeping time.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Ten Beats</h3>
+        <p><em>The rhythm of the city.</em></p>
+        <p>Hears the centre as music. A row of businesses playing in time, the pulse of a place that is always alive. Ten keeps it crisp and countable. Beats keeps it young. A name with a tempo.</p>
       </div>
     </div>
 
-    <div class="name reveal d3">
-      <div class="no">10</div>
-      <div>
-        <h3 class="nm-title">Alleyway</h3>
-        <p class="nm-ess">Wander in.</p>
-        <p class="nm-body">Alleyway reframes a shopping centre as a network of intimate lanes to explore rather than a corridor to march down. Narrow, characterful, full of small surprises. It borrows the charm of Alexandria's hidden backstreets and turns "getting a little lost" into the whole appeal.</p>
+    <!-- TERRITORY IV -->
+    <div class="dept" style="margin-top:clamp(26px,4vw,36px);">
+      <h2 class="dttl">Territory IV &middot; Everyday &amp; human</h2>
+      <span class="dsub">the habit you return to</span>
+      <span class="dline"></span>
+    </div>
+
+    <div class="cols-2">
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 09</span>Everyday &amp; human</span>
+        <p class="buildup">Every neighbourhood has the place people name without thinking. It rarely gets to be the actual name.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Goto</h3>
+        <p><em>Your go-to. For everything.</em></p>
+        <p>The sharpest piece of plain language in the set. Goto is the place you name without thinking: the errand, the coffee, the meet-up, the &ldquo;let's just go to.&rdquo; It builds habit into the brand and quietly dreams of becoming a verb. Effortless to say. Hard to forget.</p>
+      </div>
+
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 10</span>Everyday &amp; human</span>
+        <p class="buildup">The best of this city was never on the boulevard. It was two turns off it.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Alleyway</h3>
+        <p><em>Wander in.</em></p>
+        <p>Reframes a shopping centre as a network of small lanes to explore, not a corridor to march down. Narrow, characterful, full of small surprises. It borrows the charm of Alexandria's hidden backstreets and makes getting a little lost the whole appeal.</p>
+      </div>
+
+      <div class="classified rv">
+        <span class="cname"><span class="no">No 11</span>Everyday &amp; human</span>
+        <p class="buildup">Split a monument down the middle and, if you're lucky, you find two friends inside.</p>
+        <h3 class="headline" style="font-size:21px; margin:9px 0 4px;">Alex &amp; Ria</h3>
+        <p><em>Alexandria, on first-name terms.</em></p>
+        <p>The wittiest name in the room. Split &ldquo;Alexandria&rdquo; and you get two characters, Alex and Ria, and suddenly a place feels like people. Warm, playful, instantly memorable, with a quiet nod to the partnership behind the project. A human spin on a monumental name.</p>
       </div>
     </div>
 
-    <div class="name reveal d4">
-      <div class="no">11</div>
-      <div>
-        <h3 class="nm-title">Alex &amp; Ria</h3>
-        <p class="nm-ess">Alexandria, on first-name terms.</p>
-        <p class="nm-body">The wittiest name in the room. Split "Alexandria" and you get two characters, <strong>Alex</strong> and <strong>Ria</strong>, and suddenly a place feels like people. Warm, playful and instantly memorable, it frames the destination as a friendly meeting of personalities, with a quiet nod to the partnership behind it. A human spin on a monumental name.</p>
-        <span class="nm-hook">The hook · <b>Alexandria → Alex &amp; Ria</b></span>
-      </div>
+    <div class="filed rv" style="margin-top:clamp(26px,4vw,36px);">
+      <span class="filed-tag">Next step, as filed</span>
+      SHORTLIST THREE. Check trademark and domain on each. Print them on a sign, a tote bag and a storefront. Live with them a week. Then decide.
     </div>
-  </div>
 
-  <div class="closing reveal d2">
-    <div class="eyebrow" style="margin-bottom:18px;"><span class="bar"></span> Where to From Here</div>
-    <p class="big">A shortlist is a conversation, not a verdict. The strongest routes turn a <b>fact</b> about Alexandria into a <b>feeling</b>: a founding date, a latitude, a lighthouse, a split of the city's own name.</p>
-    <p class="next">Because a story no competitor can copy is the most defensible asset a name can own. <strong>Recommended next step:</strong> shortlist three, pressure-test each for trademark and domain availability, and live with them on a sign, a tote bag and a storefront before deciding.</p>
-  </div>
+    <div class="box box--double rv" style="margin-top:22px;">
+      <p class="bhead red">The verdict</p>
+      <p>A shortlist is a conversation, not a verdict. The strongest routes turn a fact about Alexandria into a feeling: a founding date, a latitude, a lighthouse, the city's own name split into two friends. A story no competitor can copy is the most defensible thing a name can own. This city has been writing those stories since 330 BCE. The file simply borrowed eleven.</p>
+    </div>
 
-  <footer>
-    <span>Naming Presentation · Alexandria · <span class="ar">الإسكندرية</span></span>
-    <span class="sig">Verbal Identity · Omar Elewa</span>
-  </footer>
+    <div class="nextbar rv">
+      <a class="contd" href="lebanese-restaurant.html"><span class="fist">&#9756;</span> Prev: Page 10</a>
+      <a class="contd" href="story-and-salt.html">Next: Page 12 <span class="fist">&#9758;</span></a>
+    </div>
 
+    <p class="thirty">-30-</p>
+  </article>
 </div>
+
+<a class="backfront" href="../index.html"><span class="ba">&#9756;</span> The front page</a>
+
+<script src="../assets/gazette.js?v=7"></script>
 </body>
 </html>

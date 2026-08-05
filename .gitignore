@@ -1,0 +1,6 @@
+# client decks stay out of the public repo
+*.pdf
+
+# local tooling
+.claude/
+.DS_Store

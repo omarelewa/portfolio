@@ -3,337 +3,122 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ava · I Heard a Rumor · Launch Campaign</title>
+<title>Ava &middot; I Heard a Rumor &middot; Omar Elewa</title>
+<meta name="description" content="Launch campaign concept by Omar Elewa for Ava. A singing creature out of Arab legend, spread as a rumour before the doors opened. Page 4 of THE CAIRO COPY.">
+<meta name="author" content="Omar Elewa">
+<meta name="theme-color" content="#F3EDDC">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23F3EDDC'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-weight='bold' font-size='52' fill='%231E1B15' text-anchor='middle'%3EC%3C/text%3E%3Crect x='20' y='76' width='60' height='4' fill='%23A93226'/%3E%3Crect x='20' y='83' width='60' height='2' fill='%231E1B15'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&family=Schibsted+Grotesk:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#0A0810;
-    --bg-2:#100C1A;
-    --panel:#15101F;
-    --panel-2:#1A1429;
-    --text:#ECE7F5;
-    --text-soft:#A89FBF;
-    --text-faint:#6C6280;
-    --violet:#9D6BFF;
-    --violet-deep:#6E3BD6;
-    --magenta:#FF5FA2;
-    --cyan:#3FE0E0;
-    --line:rgba(236,231,245,0.14);
-    --line-soft:rgba(236,231,245,0.07);
-    --irid:linear-gradient(90deg,#9D6BFF 0%,#FF5FA2 50%,#3FE0E0 100%);
-  }
-  *{box-sizing:border-box;}
-  html{-webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;}
-  body{
-    margin:0; background:var(--bg); color:var(--text);
-    font-family:"Schibsted Grotesk", system-ui, sans-serif;
-    font-size:17px; line-height:1.62; font-weight:400;
-    background-image:
-      radial-gradient(1100px 600px at 82% -8%, rgba(157,107,255,0.20), transparent 60%),
-      radial-gradient(900px 540px at 6% 6%, rgba(255,95,162,0.12), transparent 60%),
-      radial-gradient(700px 520px at 50% 108%, rgba(63,224,224,0.10), transparent 60%);
-    background-attachment:fixed;
-  }
-  body::before{
-    content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.55;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
-  }
-  .wrap{ position:relative; z-index:1; max-width:860px; margin:0 auto; padding:78px 46px 104px; }
-
-  .eyebrow{
-    font-family:"Schibsted Grotesk", sans-serif; font-size:11.5px; font-weight:700;
-    letter-spacing:.28em; text-transform:uppercase; color:var(--violet);
-    display:inline-flex; align-items:center; gap:12px;
-  }
-  .eyebrow .bar{ width:28px; height:2px; background:var(--irid); display:inline-block; border-radius:2px; }
-  .ar{ font-family:"Amiri", serif; direction:rtl; }
-
-  /* hero */
-  header{ padding-bottom:18px; }
-  .brandline{
-    font-family:"Schibsted Grotesk", sans-serif; font-weight:600; font-size:11.5px;
-    letter-spacing:.26em; text-transform:uppercase; color:var(--text-soft);
-    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
-    padding-bottom:36px; border-bottom:1px solid var(--line);
-  }
-  .brandline .right{ color:var(--text-faint); }
-  .for{ font-family:"Schibsted Grotesk",sans-serif; font-size:11.5px; font-weight:700; letter-spacing:.26em; text-transform:uppercase; color:var(--violet); margin:44px 0 16px; }
-  .hed{
-    font-family:"Archivo", sans-serif; font-weight:900;
-    font-size:clamp(54px,11vw,116px); line-height:.92; letter-spacing:-0.02em;
-    margin:0; color:var(--text); text-transform:uppercase;
-  }
-  .reveal-line{
-    font-family:"Archivo",sans-serif; font-weight:800; font-size:clamp(20px,3.4vw,30px);
-    letter-spacing:-0.01em; text-transform:uppercase; margin:14px 0 24px;
-    background:var(--irid); -webkit-background-clip:text; background-clip:text; color:transparent;
-    display:inline-block;
-  }
-  .reveal-line .arrow{ color:var(--violet); -webkit-text-fill-color:var(--violet); margin-right:10px; }
-  .thesis{
-    font-family:"Spectral", serif; font-style:italic; font-size:clamp(23px,3.8vw,33px);
-    line-height:1.3; color:var(--text); max-width:26ch; margin:0;
-  }
-  .thesis .hl{ font-style:normal; color:var(--magenta); }
-
-  section{ padding:48px 0; border-bottom:1px solid var(--line-soft); }
-  h2{ font-family:"Archivo", sans-serif; font-weight:800; font-size:28px; line-height:1.1; margin:12px 0 16px; letter-spacing:-0.01em; }
-  p{ margin:0 0 1em; } p:last-child{ margin-bottom:0; }
-  strong{ color:#FFFFFF; font-weight:700; }
-  em{ font-style:italic; }
-
-  .lead{ font-family:"Spectral",serif; font-size:21px; line-height:1.5; color:var(--text); max-width:44ch; }
-  .lead em{ color:var(--magenta); }
-
-  /* the idea statement */
-  .statement{
-    font-family:"Spectral",serif; font-size:clamp(22px,3.6vw,30px); line-height:1.34;
-    color:var(--text); max-width:30ch; padding-left:26px; position:relative;
-  }
-  .statement::before{ content:""; position:absolute; left:0; top:7px; bottom:7px; width:3px; background:var(--irid); border-radius:3px; }
-  .statement b{ color:var(--violet); font-weight:600; font-style:normal; }
-
-  /* strategy rows */
-  .srow{ display:grid; grid-template-columns:150px 1fr; gap:26px; padding:22px 0; border-top:1px solid var(--line-soft); }
-  .srow:first-of-type{ border-top:0; }
-  .srow .lab{ font-family:"Schibsted Grotesk",sans-serif; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--violet); padding-top:3px; }
-  .srow p{ font-size:16.5px; color:var(--text-soft); margin:0; max-width:52ch; }
-  .srow p strong{ color:#fff; }
-  .srow p em{ color:var(--magenta); font-style:italic; }
-  .srow p .ar{ font-family:"Amiri",serif; color:var(--cyan); }
-
-  /* big idea */
-  .bigidea{
-    background:linear-gradient(160deg,var(--panel) 0%,var(--bg-2) 100%);
-    border:1px solid var(--line); border-left:3px solid var(--violet);
-    border-radius:14px; padding:34px 36px; margin-top:8px;
-  }
-  .bigidea .k{ font-family:"Schibsted Grotesk",sans-serif; font-size:11px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--violet); margin-bottom:12px; }
-  .bigidea .l{ font-family:"Archivo",sans-serif; font-weight:900; font-size:clamp(28px,5vw,44px); line-height:1.0; text-transform:uppercase; margin:0 0 16px;
-    background:var(--irid); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  .bigidea p{ font-size:18px; line-height:1.55; color:var(--text); margin:0; max-width:52ch; }
-  .bigidea p strong{ color:#fff; }
-
-  /* phases */
-  .phase{ border:1px solid var(--line); border-radius:14px; padding:30px 32px; margin-bottom:18px; background:var(--panel); position:relative; overflow:hidden; }
-  .phase::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--irid); }
-  .phase .ph-top{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:6px; }
-  .phase .no{ font-family:"Archivo",sans-serif; font-weight:900; font-size:30px; line-height:1;
-    background:var(--irid); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  .phase h3{ font-family:"Archivo",sans-serif; font-weight:800; font-size:25px; letter-spacing:-0.01em; text-transform:uppercase; margin:0; color:var(--text); }
-  .phase .when{ font-family:"Schibsted Grotesk",sans-serif; font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--text-faint); margin-left:auto; }
-  .phase .obj{ font-family:"Spectral",serif; font-style:italic; font-size:18px; color:var(--magenta); margin:0 0 16px; }
-  .phase .blk{ margin-bottom:14px; }
-  .phase .blk .bl{ font-family:"Schibsted Grotesk",sans-serif; font-size:10.5px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--violet); margin-bottom:5px; }
-  .phase .blk p{ font-size:16px; line-height:1.55; color:var(--text-soft); margin:0; }
-  .phase .blk p strong{ color:#fff; }
-  .kpi{ margin-top:6px; padding-top:14px; border-top:1px solid var(--line-soft); font-size:14.5px; color:var(--text-faint); }
-  .kpi b{ font-family:"Schibsted Grotesk",sans-serif; font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:10.5px; color:var(--cyan); }
-
-  /* teaser bank */
-  .bank{ margin-top:8px; }
-  .rumor{ padding:16px 0 16px 22px; border-top:1px solid var(--line-soft); position:relative; }
-  .rumor:first-child{ border-top:0; }
-  .rumor::before{ content:""; position:absolute; left:0; top:22px; width:9px; height:2px; background:var(--irid); }
-  .rumor .line{ font-family:"Spectral",serif; font-style:italic; font-size:clamp(19px,3vw,23px); color:var(--text); line-height:1.4; }
-  .rumor .tagn{ font-family:"Schibsted Grotesk",sans-serif; font-size:10px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--text-faint); margin-top:4px; display:inline-block; }
-  .rumor .tagn.hero{ color:var(--magenta); }
-
-  /* generic two-col label rows for creative/channels */
-  .deflist{ margin:0; }
-  .deflist .di{ display:grid; grid-template-columns:160px 1fr; gap:24px; padding:16px 0; border-top:1px solid var(--line-soft); }
-  .deflist .di:first-child{ border-top:0; }
-  .deflist .dl2{ font-family:"Schibsted Grotesk",sans-serif; font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--violet); padding-top:2px; }
-  .deflist .dd2{ font-size:16px; color:var(--text-soft); }
-  .deflist .dd2 strong{ color:#fff; }
-
-  /* why it works */
-  .why{ margin:6px 0 0; padding:0; list-style:none; }
-  .why li{ position:relative; padding-left:24px; margin-bottom:14px; font-size:17px; color:var(--text-soft); max-width:58ch; }
-  .why li::before{ content:""; position:absolute; left:0; top:.55em; width:10px; height:10px; border-radius:50%; background:var(--irid); }
-  .why li strong{ color:#fff; }
-
-  /* risk */
-  .risk{ background:var(--panel-2); border:1px solid var(--line); border-left:3px solid var(--magenta); border-radius:12px; padding:26px 30px; margin-top:8px; }
-  .risk .k{ font-family:"Schibsted Grotesk",sans-serif; font-size:11px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--magenta); margin-bottom:10px; }
-  .risk p{ font-size:16px; line-height:1.55; color:var(--text-soft); margin:0; }
-  .risk p strong{ color:#fff; }
-
-  footer{
-    margin-top:46px; padding-top:24px; border-top:1px solid var(--line);
-    display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:12px;
-    font-family:"Schibsted Grotesk",sans-serif; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--text-faint);
-  }
-  footer .sig{ color:var(--text-soft); font-weight:700; }
-
-  .reveal{ opacity:0; transform:translateY(15px); animation:rise .72s cubic-bezier(.2,.7,.2,1) forwards; }
-  @keyframes rise{ to{ opacity:1; transform:none; } }
-  .d1{animation-delay:.04s}.d2{animation-delay:.12s}.d3{animation-delay:.2s}.d4{animation-delay:.28s}.d5{animation-delay:.36s}
-  @media (prefers-reduced-motion:reduce){ .reveal{ animation:none; opacity:1; transform:none; } }
-
-  @media (max-width:680px){
-    .wrap{ padding:50px 22px 70px; }
-    .srow,.deflist .di{ grid-template-columns:1fr; gap:5px; }
-    .srow{ padding:16px 0; }
-    .phase .when{ margin-left:0; }
-    body{ font-size:16px; }
-  }
-  @media print{
-    @page{ margin:13mm; }
-    body{ background:#080610; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    body::before{ display:none; }
-    .reveal{ animation:none; opacity:1; transform:none; }
-    .phase,.bigidea,.risk,section{ break-inside:avoid; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&family=Courier+Prime:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gazette.css?v=7">
 </head>
 <body>
-<!-- portfolio-nav (added) -->
-<a href="../index.html" class="oe-backhome" aria-label="Back to Omar Elewa, portfolio home">
-  <span class="oe-ar">&larr;</span><span class="oe-tx">Omar Elewa</span>
-</a>
-<style>
-  .oe-backhome{position:fixed;left:18px;bottom:18px;z-index:99999;display:inline-flex;align-items:center;gap:8px;
-    font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
-    color:#fff;text-decoration:none;background:rgba(20,18,14,.62);border:1px solid rgba(255,255,255,.16);
-    padding:9px 15px 9px 13px;border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-    box-shadow:0 8px 24px rgba(0,0,0,.28);transition:background .25s ease,transform .25s ease;}
-  .oe-backhome:hover{background:rgba(20,18,14,.88);transform:translateY(-2px);}
-  .oe-backhome .oe-ar{display:inline-block;transition:transform .25s ease;}
-  .oe-backhome:hover .oe-ar{transform:translateX(-3px);}
-  @media print{.oe-backhome{display:none !important;}}
-  @media (max-width:520px){.oe-backhome{left:12px;bottom:12px;font-size:11px;padding:8px 13px;}}
-</style>
-<!-- /portfolio-nav -->
 
-<div class="wrap">
+<div class="page">
+  <div class="pgstrip">
+    <a class="pttl" href="../index.html">The Cairo Copy</a>
+    <span>The Work &middot; Advertising desk</span>
+    <span>Page 4</span>
+  </div>
+  <div class="r-double"></div>
 
-  <header>
-    <div class="brandline reveal d1">
-      <span>Launch Campaign · The Final Idea</span>
-      <span class="right">Strategy &amp; Creative</span>
-    </div>
-    <div class="for reveal d2">For Ava · a nightclub in Cairo</div>
-    <h1 class="hed reveal d2">I Heard<br>a Rumor</h1>
-    <div class="reveal-line reveal d3"><span class="arrow">→</span> The night is alive</div>
-    <p class="thesis reveal d3">Don't announce a nightclub. <span class="hl">Start a rumor</span>, and let the whole city open it for you.</p>
-  </header>
+  <article class="inside">
+    <p class="ikick kick rv">The work <span class="red">&middot;</span> File 04 &middot; Concept</p>
+    <h1 class="headline rv">Singing creature rumoured; doors not yet open</h1>
+    <p class="deck rv">Don't announce a nightclub. Start a rumour, and let the whole city open it for you.</p>
+    <p class="byline rv">By Omar Elewa &middot; advertising desk</p>
 
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The Idea, in One Breath</div>
-    <p class="statement reveal d3">We make Cairo believe a mythical creature has slipped out of Arab legend and onto its streets. The city starts whispering. And when the rumor finally breaks, it turns out to be <b>Ava.</b> The launch isn't an ad. It's a magic act, performed across a whole city.</p>
-  </section>
-
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The Strategy</div>
-    <div style="margin-top:20px;">
-      <div class="srow reveal d3"><div class="lab">The Brand</div><p>Ava is a <strong>Magician.</strong> Its archetype is enchantment and transformation. "Dreams do come true," the night made alive. Every move the brand makes should feel like a reveal.</p></div>
-      <div class="srow reveal d3"><div class="lab">The Audience</div><p>Cairo's nightlife generation. Twenties and thirties, social, permanently online, ruled by FOMO. They go where the buzz is, share what they see, and dread missing the night everyone's talking about.</p></div>
-      <div class="srow reveal d3"><div class="lab">The Insight</div><p>In Egypt, a rumor outruns the truth. Nothing here travels faster than <em>"I heard that…"</em> So instead of buying attention, we'll <strong>start a rumor</strong> and let the city market Ava to itself.</p></div>
-      <div class="srow reveal d4"><div class="lab">The Creative Leap</div><p>A magic act begins in mystery and ends in a reveal. So the launch <em>itself</em> becomes the act. First the trick, a creature loose in Cairo. Then the reveal: it was Ava all along.</p></div>
-      <div class="srow reveal d4"><div class="lab">The Device</div><p>Our creature is the <strong>Shadhavar</strong> <span class="ar">الشادهوار</span>, a beast from classical Arab literature. Gazelle-like, with a single hollow, branching horn that <em>sings</em> when the wind moves through it. Mysterious. Beautiful. Musical. Faintly dangerous. A nightclub with hooves. And it belongs to our own culture, so no rival can ever own it.</p></div>
-      <div class="srow reveal d5"><div class="lab">Positioning</div><p><strong>Ava. The night is alive.</strong> A night so good you leave and start your own rumor about it.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The Big Idea</div>
-    <div class="bigidea reveal d3">
-      <div class="k">The campaign in three words</div>
-      <div class="l">I Heard a Rumor</div>
-      <p>Launch Ava as an <strong>urban legend, not an advertisement.</strong> Seed a city-wide rumor of a mythical singing creature, let it spread on its own, then reveal it as Ava. After that, keep the rumor alive as Ava's permanent Friday-night ritual. One idea that powers the tease, the launch, and every week after.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The Campaign · Three Acts</div>
-
-    <div class="phase reveal d3" style="margin-top:22px;">
-      <div class="ph-top"><span class="no">01</span><h3>The Rumor</h3><span class="when">Mystery · about 3 to 4 weeks pre-launch</span></div>
-      <p class="obj">Objective: pure intrigue. No brand, no logo, just a legend spreading.</p>
-      <div class="blk"><div class="bl">Seeded sightings</div><p>Influencers and "ordinary" people post cryptic encounters. <em>"I heard a rumor it was running on the Ring Road." "A gazelle-like thing was playing with my dog."</em> Plus blurry shadow clips, hoofprints photographed across the city, and faint melodies recorded at night.</p></div>
-      <div class="blk"><div class="bl">Guerrilla in the streets</div><p>Hoof-print trails and stencils appear across nightlife districts. A haunting horn-melody drifts from hidden speakers. Silhouette-only flyposters carry a single QR to a dark teaser page. Little breadcrumbs that, only later, lead toward Ava.</p></div>
-      <div class="blk"><div class="bl">The sound</div><p>Release snippets of an original <strong>Shadhavar melody</strong>, the horn's song, built to become Ava's sonic signature <em>and</em> a shareable sound people lip-sync and reuse.</p></div>
-      <div class="kpi"><b>Measure</b> &nbsp;reach · shares &amp; saves · follower growth · "what is this?" volume · earned/press pickups · count of UGC sightings.</div>
+    <div class="copy cols-2 rv">
+      <p class="dropcap"><span class="dateline"><span class="place">Cairo</span>.</span> Ava is a club that did not exist yet, which is a hard thing to advertise and a perfect thing to whisper about. The brand's character was already on file: a magician. Enchantment and transformation. &ldquo;Dreams do come true,&rdquo; the night made alive. Every move the brand makes should feel like a reveal, and an announcement is not a reveal. They asked for a launch. I brought them a rumour.</p>
+      <p>The audience is Cairo's nightlife generation. Twenties and thirties, social, permanently online, ruled by FOMO. They go where the buzz is, share what they see, and dread missing the night everyone's talking about. And they live in a country where a rumour outruns the truth. Nothing in Egypt travels faster than &ldquo;I heard that&hellip;&rdquo; So instead of buying attention, the plan starts a rumour and lets the city market Ava to itself.</p>
+      <p>A magic act begins in mystery and ends in a reveal, so the launch itself becomes the act. First the trick: make Cairo believe a mythical creature has slipped out of Arab legend and onto its streets, and let the whispering start. Then the reveal, when the rumour finally breaks: it was Ava all along. The launch isn't an ad. It's a magic act, performed across a whole city. It needed a creature. The literature had one waiting.</p>
     </div>
 
-    <div class="phase reveal d3">
-      <div class="ph-top"><span class="no">02</span><h3>The Reveal</h3><span class="when">Excitement · launch week</span></div>
-      <p class="obj">Objective: turn the mystery into Ava, and open the doors.</p>
-      <div class="blk"><div class="bl">The turn</div><p>The line flips from question to answer: <strong>"The night is alive."</strong> The rumor breaks. The creature was the spirit of a new club, Ava, and every "sighting" was the city <em>hearing Ava</em> before it opened.</p></div>
-      <div class="blk"><div class="bl">The reveal film</div><p>Stitch the sightings together → the Shadhavar walks into Ava → the room ignites → <em>"Ava. The night is alive. Opening [date]."</em> Framed openly as the reveal of a trick: <strong>"You heard the rumor. Here's the truth."</strong></p></div>
-      <div class="blk"><div class="bl">Opening night</div><p>An immersive event. The Shadhavar as a living installation (a horned performer, aerialist, projection-mapped beast), illusionists, the signature melody as the very first track, an "enter the rumor" threshold. Seat the influencers who spread it, the press, and the people whose clips went viral, and <strong>pay off the seeding.</strong></p></div>
-      <div class="kpi"><b>Measure</b> &nbsp;opening attendance · bookings · reveal-film views · earned-media value · sentiment.</div>
+    <div class="plate rv" style="margin-top:26px;">
+      <span class="ar" lang="ar" style="display:block; font-weight:700; font-size:clamp(40px,7vw,64px); line-height:1.6;">الشادهوار</span>
+      <span style="display:block; margin-top:4px; font-family:var(--gothic); font-weight:500; font-size:10.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--ink-mid);">The Shadhavar</span>
+      <p class="caption">The device. A beast from classical Arab literature. Gazelle-like, with a single hollow, branching horn that sings when the wind moves through it. Mysterious. Beautiful. Musical. Faintly dangerous. A nightclub with hooves. And it belongs to our own culture, so no rival can ever own it.</p>
     </div>
 
-    <div class="phase reveal d4">
-      <div class="ph-top"><span class="no">03</span><h3>Rumor Nights</h3><span class="when">Always-on · retention engine</span></div>
-      <p class="obj">Objective: turn a launch into a weekly ritual that feeds itself.</p>
-      <div class="blk"><div class="bl">The ritual</div><p><strong>"I Heard a Rumor" becomes Ava's Friday.</strong> Each week, a new rumor teases what's coming: a secret guest, a theme, a surprise. It keeps the Magician's promise that every night holds a reveal.</p></div>
-      <div class="blk"><div class="bl">The weekly loop</div><p><strong>Sunday:</strong> drop a cryptic rumor (engagement). <strong>Tuesday:</strong> reveal it and open bookings. <strong>Friday:</strong> the night itself. Then Friday's UGC becomes the seed of next Sunday's rumor. A circle that feeds itself.</p></div>
-      <div class="blk"><div class="bl">The audience re-seeds it</div><p>Guests leave and <em>become</em> the rumor. "I heard a rumor about last Friday at Ava…" So the city keeps restarting the campaign for us, more or less forever.</p></div>
-      <div class="kpi"><b>Content pillars</b> &nbsp;the Rumor (tease) · the Reveal (what's on) · the Proof (aftermovies &amp; UGC) · the Legend (Shadhavar lore).</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> The Creative System</div>
-    <div class="deflist reveal d3" style="margin-top:18px;">
-      <div class="di"><div class="dl2">Campaign line</div><div class="dd2"><strong>I Heard a Rumor.</strong></div></div>
-      <div class="di"><div class="dl2">Brand / reveal line</div><div class="dd2"><strong>The night is alive.</strong></div></div>
-      <div class="di"><div class="dl2">Voice</div><div class="dd2">Expansive, moving, confident. Whispered and mysterious in the tease, electric in the reveal.</div></div>
-      <div class="di"><div class="dl2">Identity</div><div class="dd2">The Shadhavar silhouette as the teaser mark; a midnight, electric-iridescent world of smoke, light and cards; the singing-horn melody as Ava's <strong>sonic logo.</strong></div></div>
+    <div class="filed rv" style="margin-top:26px;">
+      <span class="filed-tag">As filed &middot; the lines</span>
+      THE CAMPAIGN &middot; I Heard a Rumor.<br>
+      THE REVEAL LINE &middot; The night is alive.<br>
+      THE TURN &middot; &ldquo;You heard the rumor. Here's the truth.&rdquo;<br>
+      THE CLOSE &middot; &ldquo;Ava. The night is alive. Opening [date].&rdquo;<br>
+      THE POSITION &middot; A night so good you leave and start your own rumor about it.
     </div>
 
-    <h2 class="reveal d4" style="margin-top:34px;">The teaser bank</h2>
-    <div class="bank reveal d4">
-      <div class="rumor"><div class="line">"Mute the noise. Listen to its tunes. Perceiving the Shadhavar is your choice."</div><span class="tagn hero">Hero line · music &amp; mystery</span></div>
-      <div class="rumor"><div class="line">"Have you seen the night breathe? It inhales long hours, and exhales moments with superpowers."</div><span class="tagn">Poetic / atmospheric</span></div>
-      <div class="rumor"><div class="line">"The night is young. Again."</div><span class="tagn">Short &amp; reusable · a recurring stamp</span></div>
-      <div class="rumor"><div class="line">"Santa is for the nice. Shadhavar is for the rest."</div><span class="tagn">Seasonal wildcard · built to be shared</span></div>
-      <div class="rumor"><div class="line">"The cure for insomnia is to spend the night embracing it."</div><span class="tagn">Provocation</span></div>
-      <div class="rumor"><div class="line">"Every night feels like late December, '63."</div><span class="tagn">A wink to a certain song about a night</span></div>
+    <div class="copy cols-2 rv" style="margin-top:26px;">
+      <p>The big idea runs in three acts, then never stops. Launch Ava as an urban legend, not an advertisement. Seed a city-wide rumour of a mythical singing creature, let it spread on its own, reveal it as Ava, then keep the rumour alive as the club's permanent Friday ritual. One idea powers the tease, the launch, and every week after.</p>
+      <p>ACT ONE, THE RUMOUR. Three to four weeks before the doors, pure intrigue. No brand, no logo, just a legend spreading. Influencers and &ldquo;ordinary&rdquo; people post cryptic encounters. &ldquo;I heard a rumor it was running on the Ring Road.&rdquo; &ldquo;A gazelle-like thing was playing with my dog.&rdquo; Blurry shadow clips. Hoofprints photographed across the city. Faint melodies recorded at night. In the streets, hoof-print trails and stencils appear across the nightlife districts, a haunting horn melody drifts from hidden speakers, and silhouette-only flyposters carry a single QR code to a dark teaser page. Little breadcrumbs that, only later, lead toward Ava. Snippets of an original Shadhavar melody, the horn's song, go out early, built to become Ava's sonic signature and a shareable sound people lip-sync and reuse. The desk measures reach, shares and saves, follower growth, the volume of &ldquo;what is this?&rdquo;, press pickups, and the count of sightings it never staged.</p>
+      <p>ACT TWO, THE REVEAL. Launch week, and the line flips from question to answer. The night is alive. The creature was the spirit of a new club, and every sighting was the city hearing Ava before it opened. A reveal film stitches the sightings together; the Shadhavar walks into Ava; the room ignites. It is framed openly as the reveal of a trick. You heard the rumor. Here's the truth. Opening night is an immersive event. The Shadhavar as a living installation, a horned performer, an aerialist, a projection-mapped beast, illusionists working the floor, the signature melody as the very first track, a threshold that lets you enter the rumour. The influencers who spread it, the press, and the people whose clips went viral get the seats, and the seeding gets paid off in public. Measured in opening attendance, bookings, reveal-film views, earned media and sentiment.</p>
+      <p>ACT THREE, RUMOR NIGHTS. The launch becomes a weekly ritual that feeds itself. &ldquo;I Heard a Rumor&rdquo; becomes Ava's Friday. Each week a new rumour teases what's coming, a secret guest, a theme, a surprise, keeping the magician's promise that every night holds a reveal. The loop is strict. Sunday, a cryptic rumour drops. Tuesday, it's revealed and bookings open. Friday, the night itself, whose footage becomes the seed of next Sunday's rumour. Guests leave and become the rumour. &ldquo;I heard a rumor about last Friday at Ava&hellip;&rdquo; The city keeps restarting the campaign, more or less forever. Four content pillars keep it fed: the Rumor to tease, the Reveal for what's on, the Proof in aftermovies and guest footage, the Legend for Shadhavar lore.</p>
+      <p>The system around it stays simple. The voice is expansive, moving, confident: whispered and mysterious in the tease, electric in the reveal. The identity is the Shadhavar silhouette as the teaser mark, a midnight, electric-iridescent world of smoke, light and cards, and the singing horn as Ava's sonic logo. Instagram and TikTok lead, and the page is the campaign's home. Creators are tiered, micro and nano for credible &ldquo;I actually saw it&rdquo; authenticity, macro for reach, all posting as themselves, never as an ad. The legend gets fed to nightlife and culture press while Facebook groups and forums argue about whether the creature is real. On the street, the hoofprints, hidden speakers, flyposters and one projection stunt leave location breadcrumbs that lead to Ava. And a teaser microsite called &ldquo;the rumor&rdquo; transforms, on reveal day, into Ava's site, taking bookings.</p>
     </div>
-  </section>
 
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> Channels &amp; Mechanics</div>
-    <div class="deflist reveal d3" style="margin-top:18px;">
-      <div class="di"><div class="dl2">Social-first</div><div class="dd2">Instagram and TikTok lead. Reels and TikToks of sightings, the melody, and aftermovies. The page is the campaign's home.</div></div>
-      <div class="di"><div class="dl2">Creator seeding</div><div class="dd2">Tiered. <strong>Micro and nano</strong> for credible "I actually saw it" authenticity, <strong>macro</strong> for reach. They post as themselves, never as an ad.</div></div>
-      <div class="di"><div class="dl2">PR &amp; earned</div><div class="dd2">Feed the legend to nightlife and culture press; let Facebook groups and forums argue about whether the creature is real.</div></div>
-      <div class="di"><div class="dl2">Guerrilla / OOH</div><div class="dd2">Hoofprints, hidden horn-melody speakers, silhouette flyposters + QR, a projection stunt, and location breadcrumbs that lead to Ava.</div></div>
-      <div class="di"><div class="dl2">Audio</div><div class="dd2">The Shadhavar melody as a reusable social sound and Ava's permanent sonic logo.</div></div>
-      <div class="di"><div class="dl2">Owned</div><div class="dd2">A teaser microsite ("the rumor") that transforms, on reveal day, into Ava's site with bookings.</div></div>
+    <div class="fig rv">
+      <svg viewBox="0 0 640 250" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="320" cy="132" r="96" stroke-dasharray="4 5" opacity=".5"/>
+        <path d="M410 100 l8 -2 -4 8" opacity=".7"/>
+        <path d="M232 168 l-8 2 4 -8" opacity=".7"/>
+        <path d="M320 236 l-8 -3 7 -5" opacity=".7"/>
+        <path d="M288 148 q14 -16 42 -12 q16 3 20 13 q3 9 -5 13 q-20 9 -40 4 q-17 -5 -17 -18 z"/>
+        <path d="M296 146 q10 -6 22 -6 M294 154 q12 -7 26 -6" opacity=".4"/>
+        <path d="M294 176 v16 l-2 3 M310 180 v14 l-2 3 M330 180 v14 l2 3 M344 174 v16 l2 3"/>
+        <path d="M340 138 q12 -5 16 -18 q2 -7 7 -9"/>
+        <path d="M363 108 q9 -3 11 4 q1 5 -6 6 q-7 1 -9 -5"/>
+        <path d="M361 104 l-4 -6" opacity=".8"/>
+        <circle cx="369" cy="111" r=".9" fill="currentColor" stroke="none"/>
+        <path d="M368 100 v-28 M368 86 q-9 -7 -11 -16 M368 78 q9 -7 11 -17" stroke-width="1.4"/>
+        <circle cx="390" cy="56" r="2.6" fill="currentColor" stroke="none"/><path d="M392.6 56 v-12 q4 1 6 4"/>
+        <circle cx="404" cy="44" r="2.2" fill="currentColor" stroke="none"/><path d="M406.2 44 v-10 q3.4 .8 5 3.2" opacity=".7"/>
+        <text class="flabel" x="320" y="20" text-anchor="middle" stroke="none"><tspan fill="#A93226">1 &middot;</tspan> the rumor &middot; Sunday, a whisper drops</text>
+        <text class="flabel" x="452" y="196" stroke="none"><tspan fill="#A93226">2 &middot;</tspan> the reveal &middot; Tuesday,</text>
+        <text class="flabel" x="452" y="210" stroke="none">bookings open</text>
+        <text class="flabel" x="188" y="196" text-anchor="end" stroke="none"><tspan fill="#A93226">3 &middot;</tspan> the night &middot; Friday,</text>
+        <text class="flabel" x="188" y="210" text-anchor="end" stroke="none">it comes true</text>
+        <text class="flabel" x="320" y="248" text-anchor="middle" stroke="none" opacity=".85">the guests leave as next Sunday's rumour. the loop never closes.</text>
+      </svg>
+      <p class="figcap"><span><b>Fig. 1</b> &nbsp;The engine. A creature out of Arab legend, and a week that restarts itself.</span><span>Advertising desk</span></p>
     </div>
-  </section>
 
-  <section>
-    <div class="eyebrow reveal d2"><span class="bar"></span> Why It Works</div>
-    <ul class="why reveal d3" style="margin-top:18px;">
-      <li>It turns Egypt's fastest medium, <strong>the rumor</strong>, into the media plan. The city does the advertising.</li>
-      <li><strong>The mechanic is the brand.</strong> Mystery → reveal → enchantment is a Magician's act, and that's exactly who Ava is.</li>
-      <li>It's <strong>culturally ownable.</strong> The Shadhavar is real Arab myth and literally musical. Perfect for a club, impossible for a competitor to copy.</li>
-      <li>It's <strong>earned-first.</strong> Cheap, credible and viral long before a single pound of paid media.</li>
-      <li>It <strong>never ends.</strong> Rumor Nights makes guests re-seed the rumor every single week.</li>
-    </ul>
-  </section>
-
-  <section style="border-bottom:0;">
-    <div class="eyebrow reveal d2"><span class="bar"></span> Handle With Care</div>
-    <div class="risk reveal d3">
-      <div class="k">The one risk worth managing</div>
-      <p>A rumor campaign works precisely because it feels real, so keep the legend clearly <strong>fantastical and playful.</strong> A mythical singing creature is delightful. A believable dangerous-animal scare that could cause real panic or pull in the authorities is not, and that's the line you never cross. Set a <strong>tight reveal window</strong> so the mystery never curdles into fatigue. Make opening night <strong>over-deliver</strong> so the trick feels earned. Brief every creator to hold the enchanted tone. And make the reveal visibly thank the city: <em>you made the rumor real.</em></p>
+    <div class="filed rv" style="margin-top:26px;">
+      <span class="filed-tag">The teaser bank &middot; as filed</span>
+      &ldquo;Mute the noise. Listen to its tunes. Perceiving the Shadhavar is your choice.&rdquo; &middot; hero line, music and mystery<br>
+      &ldquo;Have you seen the night breathe? It inhales long hours, and exhales moments with superpowers.&rdquo; &middot; poetic, atmospheric<br>
+      &ldquo;The night is young. Again.&rdquo; &middot; short and reusable, a recurring stamp<br>
+      &ldquo;Santa is for the nice. Shadhavar is for the rest.&rdquo; &middot; seasonal wildcard, built to be shared<br>
+      &ldquo;The cure for insomnia is to spend the night embracing it.&rdquo; &middot; provocation<br>
+      &ldquo;Every night feels like late December, '63.&rdquo; &middot; a wink to a certain song about a night
     </div>
-  </section>
 
-  <footer>
-    <span>Launch Campaign · Ava · I Heard a Rumor</span>
-    <span class="sig">Strategy &amp; Creative · Omar Elewa</span>
-  </footer>
+    <div class="duo-box">
+      <div class="box rv">
+        <p class="bhead">Handle with care</p>
+        <p>A rumour campaign works precisely because it feels real, so the legend stays clearly fantastical and playful. A mythical singing creature is delightful. A believable dangerous-animal scare, the kind that causes real panic or pulls in the authorities, is the line you never cross.</p>
+        <p>The reveal window stays tight, so the mystery never curdles into fatigue. Opening night over-delivers, so the trick feels earned. Every creator is briefed to hold the enchanted tone. And the reveal visibly thanks the city: you made the rumor real.</p>
+      </div>
+      <div class="box box--double rv">
+        <p class="bhead red">The verdict</p>
+        <p>It turns Egypt's fastest medium, the rumour, into the media plan; the city does the advertising. The mechanic is the brand: mystery, then reveal, then enchantment is a magician's act, and that's exactly who Ava is. It's culturally ownable, real Arab myth and literally musical, impossible for a competitor to copy. It's earned-first, cheap, credible and viral long before a single pound of paid media. And it never ends. Rumor Nights makes the guests re-seed it, every single week.</p>
+        <p>Filed as the final idea. The doors, at press time, not yet open.</p>
+      </div>
+    </div>
 
+    <div class="nextbar rv">
+      <a class="contd" href="tajed.html"><span class="fist">&#9756;</span> Prev: Page 3</a>
+      <a class="contd" href="zahran.html">Next: Page 5 <span class="fist">&#9758;</span></a>
+    </div>
+
+    <p class="thirty">-30-</p>
+  </article>
 </div>
+
+<a class="backfront" href="../index.html"><span class="ba">&#9756;</span> The front page</a>
+
+<script src="../assets/gazette.js?v=7"></script>
 </body>
 </html>
