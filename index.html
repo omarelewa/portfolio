@@ -40,7 +40,7 @@
 <!-- the blackletter loads only its ten glyphs: the nameplate and nothing else -->
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&text=TheCairopy.&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/gazette.css?v=7">
+<link rel="stylesheet" href="assets/gazette.css?v=8">
 
 <style>
   /* ============ MASTHEAD ============ */
@@ -180,6 +180,7 @@
 <body>
 
 <a id="top"></a>
+<a class="skiplink" href="#main">Skip to the front page</a>
 
 <!-- fixed slug appears once the masthead scrolls away -->
 <nav class="slug" aria-label="Main">
@@ -193,6 +194,8 @@
 </nav>
 
 <!-- ===================== MASTHEAD ===================== -->
+<main id="main">
+
 <header class="mast page" data-slug-after>
   <div class="wire" aria-hidden="true">
     <span class="wlab">From the wire</span>
@@ -249,7 +252,7 @@
 <section class="lead page" aria-label="Lead story">
   <span class="stamp-first" aria-hidden="true">First edition</span>
   <p class="kick press" data-press="430">Special edition <span class="red">&middot;</span> the case for saying less</p>
-  <h2 class="banner headline press" data-press="520">Local man <span class="cut">generously&nbsp;</span>paid to <span class="cut">carefully&nbsp;</span>remove <span class="cut">unnecessary&nbsp;</span>words</h2>
+  <h2 class="banner headline press" data-press="520">Local man <span class="cut" aria-hidden="true">generously&nbsp;</span>paid to <span class="cut" aria-hidden="true">carefully&nbsp;</span>remove <span class="cut" aria-hidden="true">unnecessary&nbsp;</span>words</h2>
   <p class="edited-note press-settle" data-press="640">Edited for length<span class="red">.</span> Obviously.</p>
   <p class="deck press-settle" data-press="760">Brands arrive saying six things. They leave saying one. The line that survives was in the brief all along.</p>
   <p class="byline press-settle" data-press="880">By Omar Elewa &middot; staff copywriter, also the editor</p>
@@ -554,6 +557,8 @@
 </section>
 
 <!-- ===================== FOOT ===================== -->
+</main>
+
 <footer class="foot page">
   <div class="r-oxford"></div>
   <p class="smallprint rv">THE CAIRO COPY is published whenever there's something worth saying. That keeps the schedule light. Written, edited and cut by <a href="mailto:elewa97@aucegypt.edu">Omar Elewa</a>, Cairo &middot; &copy; <span id="year">2026</span>. Set in Old Standard TT, Oswald &amp; Courier Prime. The Arabic is set in Amiri. Good brands don't sound louder. <em>They sound more like themselves.</em></p>
@@ -561,7 +566,7 @@
   <p class="thirty rv">-30-</p>
 </footer>
 
-<script src="assets/gazette.js?v=7"></script>
+<script src="assets/gazette.js?v=8"></script>
 <script>
   /* the index filter */
   (function(){
