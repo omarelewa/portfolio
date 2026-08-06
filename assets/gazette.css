@@ -13,7 +13,12 @@
   --ink:#1E1B15;
   --ink-soft:#4A4438;
   --ink-mid:#6E6654;
-  --ink-faint:#A79C82;
+  /* 4.52:1 on newsprint. The quietest tier that still clears WCAG AA,
+     because "Page 7" and "Advertisement" are information, not decoration. */
+  --ink-faint:#736B59;
+  /* the struck-out words only ever appear at 36px+, where the bar is 3:1.
+     Kept lighter than --ink-faint on purpose: they must read as deleted. */
+  --ink-struck:#8F8368;
   --rule:#C9BEA0;
   --rule-soft:#DCD3B9;
   --red:#A93226;
@@ -466,11 +471,11 @@ a.plate:hover{ background:var(--paper); }
   background:var(--red); transform:rotate(-1.2deg); opacity:.85;
 }
 /* static + repeat visits: words stand struck, like a kept proof */
-html:not(.pen-arm) .banner .cut{ color:var(--ink-faint); }
+html:not(.pen-arm) .banner .cut{ color:var(--ink-struck); }
 /* first visit: words start clean, the pen works live */
 .js.pen-arm .banner .cut{ color:inherit; }
 .js.pen-arm .banner .cut::after{ transform:rotate(-1.2deg) scaleX(0); transform-origin:left center; }
-.js.pen-arm .banner .cut.struck{ color:var(--ink-faint); transition:color .3s ease .15s; }
+.js.pen-arm .banner .cut.struck{ color:var(--ink-struck); transition:color .3s ease .15s; }
 .js.pen-arm .banner .cut.struck::after{
   transform:rotate(-1.2deg) scaleX(1);
   transition:transform .38s cubic-bezier(.3,.6,.3,1);
