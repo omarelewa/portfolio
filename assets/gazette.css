@@ -34,7 +34,11 @@
 }
 
 *{ box-sizing:border-box; margin:0; padding:0; }
-html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+html{
+  scroll-behavior:smooth; -webkit-text-size-adjust:100%;
+  /* anchor jumps must clear the fixed slug, or you land on a clipped heading */
+  scroll-padding-top:64px;
+}
 
 body{
   font-family:var(--serif);
@@ -201,6 +205,12 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
   border-bottom:1px dotted var(--rule);
   font-size:14px; line-height:1.55;
 }
+/* the paper teaches "fist = go here" on every brief; the commercial
+   destinations get the same affordance instead of a bare hover tint */
+.classified .cgo{ display:inline-flex; margin-top:6px; }
+/* a notice, not an advertisement: no numeral, no link, set in italic */
+.classified--note{ font-style:italic; color:var(--ink-mid); }
+.classified--note .cname{ color:var(--ink-mid); }
 .classified .cname{
   font-family:var(--gothic); font-weight:600; font-size:12px;
   letter-spacing:.2em; text-transform:uppercase;
@@ -243,6 +253,8 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
 .brief .bfoot{ margin-top:10px; }
 .brief:hover h3{ color:var(--red); }
 .brief.hidden{ display:none; }
+/* furniture is filed under no desk, so it leaves when a desk is chosen */
+.vintage-ad.hidden, .xword.hidden, .corrections.hidden{ display:none; }
 
 /* ---------- masthead chrome shared with inside pages ---------- */
 .pgstrip{
@@ -271,7 +283,15 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
 .slug .links{ display:flex; align-items:center; gap:clamp(10px,2.4vw,24px); }
 .slug .links a{ white-space:nowrap; transition:color .25s; }
 .slug .links a:hover{ color:var(--red); }
-@media (max-width:660px){ .slug .links a.hideable{ display:none; } }
+/* On a phone the services must stay reachable. The press toggle is a novelty
+   and moves to the colophon; navigation outranks it. */
+@media (max-width:660px){
+  .slug .press-toggle{ display:none; }
+  .slug{ padding-left:12px; padding-right:12px; }
+  .slug .links{ gap:13px; }
+  .slug .who, .slug .links a{ font-size:9.5px; letter-spacing:.12em; }
+}
+@media (max-width:360px){ .slug .who{ display:none; } }
 
 /* the press-sound toggle */
 .press-toggle{
@@ -456,6 +476,15 @@ a.plate:hover{ background:var(--paper); }
 .brief-cut svg{ display:block; width:100%; height:auto; }
 
 .print-only{ display:none; }
+
+/* the strapline under the nameplate: what this paper is, and whose it is */
+.standfirst{
+  text-align:center; font-family:var(--serif); font-style:italic;
+  font-size:clamp(14px,1.7vw,16.5px); color:var(--ink-soft);
+  padding:10px 0 2px; letter-spacing:.005em;
+}
+.standfirst b{ font-style:normal; font-weight:700; color:var(--ink); letter-spacing:.01em; }
+.standfirst .sep{ color:var(--red); margin:0 .45em; }
 
 /* ============================================================
    THE LIFE PACK — letterpress theatre, the red pen, ambient life
