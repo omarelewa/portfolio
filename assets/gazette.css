@@ -499,8 +499,23 @@ a.plate:hover{ background:var(--paper); }
   content:""; position:absolute; left:2%; right:4%; top:54%; height:.06em; min-height:3px;
   background:var(--red); transform:rotate(-1.2deg); opacity:.85;
 }
-/* static + repeat visits: words stand struck, like a kept proof */
-html:not(.pen-arm) .banner .cut{ color:var(--ink-struck); }
+/* Static, reduced-motion and repeat visits: the proof is kept, but at proof
+   scale. Left at headline size the cut words took 43% of the hero and pushed
+   the banner from four lines to seven; the argument is that cut words go, so
+   they shrink to marginal editor's marks and the finished line owns the line. */
+html:not(.pen-arm) .banner .cut{
+  /* --ink-struck is calibrated for 36px+ (3:1). At mark scale this is small
+     text again, so it takes the 4.5:1 token; the size does the de-emphasis. */
+  color:var(--ink-faint);
+  font-size:.32em;
+  vertical-align:.78em;
+  max-width:none;
+  letter-spacing:.01em;
+  margin:0 .18em 0 .1em;
+}
+html:not(.pen-arm) .banner .cut::after{
+  top:50%; height:1.5px; min-height:0; left:1%; right:8%;
+}
 /* first visit: words start clean, the pen works live */
 .js.pen-arm .banner .cut{ color:inherit; }
 .js.pen-arm .banner .cut::after{ transform:rotate(-1.2deg) scaleX(0); transform-origin:left center; }
