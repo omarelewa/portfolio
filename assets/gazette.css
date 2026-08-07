@@ -208,6 +208,10 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
 /* the paper teaches "fist = go here" on every brief; the commercial
    destinations get the same affordance instead of a bare hover tint */
 .classified .cgo{ display:inline-flex; margin-top:6px; }
+/* the candidate name inside a classified entry. One rule, because this was
+   45 hand-copied inline styles across three pages before it was a class. */
+.classified h3.cand{ font-size:21px; margin:9px 0 4px; }
+
 /* a notice, not an advertisement: no numeral, no link, set in italic */
 .classified--note{ font-style:italic; color:var(--ink-mid); }
 .classified--note .cname{ color:var(--ink-mid); }

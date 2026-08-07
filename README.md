@@ -66,7 +66,7 @@ Every inside page carries a "☜ The front page" chip (bottom-left), a page stri
 - The `[ press: off ]` toggle in the slug bar switches on a synthesized press-room rumble (WebAudio, no audio files; `localStorage: oe-press`). It is OFF by default.
 - The dateline always shows today's date via JS, and the edition number climbs with the calendar. From the second visit the weather ear and corrections box rotate (`localStorage: oe-visits`).
 - The crossword solves itself on request; 1 Across arrives already pencilled in. It prints unsolved.
-- Assets are versioned (`gazette.css?v=11`). **Bump the number on every design change** so nobody gets a stale stylesheet.
+- Assets are versioned (`gazette.css?v=12`). **Bump the number on every design change** so nobody gets a stale stylesheet.
 - **The struck words in the banner are `aria-hidden`.** Screen readers hear the edited headline ("Local man paid to remove words"); the crossed-out version is a visual joke only. Keep it that way if the headline ever changes.
 - Hit areas meet WCAG 2.2's 24px minimum via padding plus matching negative margin, so targets grow without moving the printed layout. Every page has a `main` landmark, and the front page has a skip link.
 - `⌘P` prints a proper A4 broadsheet. Chrome, sound toggle and animations drop out; columns and figures survive.
