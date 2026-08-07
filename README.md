@@ -26,7 +26,7 @@ portfolio/
 │   ├── campaign-platforms.html  · B5
 │   ├── advertising-concepts.html· B6
 │   └── creative-direction.html  · B7
-└── work/                        ← the work (Pages 2–13)
+└── work/                        ← the work (Pages 2–14)
     ├── akleh-shawarma.html      · Page 2  · advertising
     ├── tajed.html               · Page 3  · naming (live: it got built)
     ├── ava-rumor.html           · Page 4  · advertising
@@ -49,7 +49,7 @@ Every inside page carries a "☜ The front page" chip (bottom-left), a page stri
 
 - Short sentences. Often very short. Human, plain words.
 - Deadpan wit. The paper takes itself seriously; the jokes never wink.
-- **No em dashes.** Periods, commas and middots do the work. En dashes only in ranges (Pages 2–13).
+- **No em dashes.** Periods, commas and middots do the work. En dashes only in ranges (Pages 2–14).
 - Arabic is first-class, set in Amiri, always wrapped `<span class="ar" lang="ar">…</span>`.
 - Anonymous clients stay anonymous.
 - **Every name candidate gets a buildup.** One italic `<p class="buildup">` line before the name: set the scene, then let the name land. Never explains the name (the paragraph under it does that).
