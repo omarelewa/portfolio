@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "assets/gazette.css"
+        ],
+        "createdAt": "2026-08-07T11:37:00.619Z",
+        "reason": "The red pen's headline edit must reflow so the remaining words close the gap; no transform-only technique moves neighbouring text into vacated space. 3 elements, 0.5s, once per session."
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "assets/gazette.css"
+        ],
+        "createdAt": "2026-08-07T11:37:00.693Z",
+        "reason": "Radial-gradient halftone dot screen on the photo plate: period-correct newsprint reproduction, not a hairline linear-gradient blueprint grid."
+      }
+    ]
+  }
+}
