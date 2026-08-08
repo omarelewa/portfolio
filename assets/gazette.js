@@ -274,7 +274,15 @@
         });
         setTimeout(function(){
           xw.classList.add('solved');
-          xbtn.textContent = '[ solved. next puzzle: your brand ]';
+          /* the payoff writes a call to action, so it has to be clickable.
+             A disabled button that says "next puzzle: your brand" is a joke
+             that refuses to be taken up on. */
+          var a = doc.createElement('a');
+          a.className = 'xw-solve';
+          a.href = '#letters';
+          a.textContent = '[ solved. next puzzle: your brand ]';
+          if(xbtn.replaceWith) xbtn.replaceWith(a);
+          else { xbtn.parentNode.insertBefore(a, xbtn); xbtn.parentNode.removeChild(xbtn); }
         }, xcells.length * step + 220);
       });
     }
