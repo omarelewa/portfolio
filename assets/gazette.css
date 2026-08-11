@@ -23,6 +23,17 @@
   --rule-soft:#DCD3B9;
   --red:#A93226;
 
+  /* surfaces the press prints on top of, kept as tokens so the late edition
+     can re-ink them without hunting hardcoded rgba through the stylesheet */
+  --veil:rgba(243,237,220,.94);      /* the slug, over moving copy */
+  --veil-hi:rgba(248,244,231,.94);   /* the back-to-front chip */
+  --shadow:rgba(30,27,21,.5);
+  --shadow-mid:rgba(30,27,21,.45);
+  --halftone:rgba(30,27,21,.16);     /* the dot screen on a photo plate */
+  --halftone-soft:rgba(30,27,21,.13);/* the finer screen on a figure */
+  --pencil:#6E6250;                  /* whoever filled in 1 Across */
+  --tea:#7A5C33;
+
   --serif:"Old Standard TT",Georgia,"Times New Roman",serif;
   --gothic:"Oswald","Arial Narrow",sans-serif;
   --black:"UnifrakturMaguntia","Old English Text MT",serif;
@@ -38,6 +49,11 @@ html{
   scroll-behavior:smooth; -webkit-text-size-adjust:100%;
   /* anchor jumps must clear the fixed slug, or you land on a clipped heading */
   scroll-padding-top:64px;
+  /* the scrollbar is the one edge of the paper the browser draws. It gets the
+     rule colour, so it reads as the trim, not as somebody else's chrome. */
+  color-scheme:light dark;
+  scrollbar-width:thin;
+  scrollbar-color:var(--rule) transparent;
 }
 
 body{
@@ -183,7 +199,7 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
 }
 .plate::before{
   content:""; position:absolute; inset:6px; pointer-events:none;
-  background-image:radial-gradient(rgba(30,27,21,.16) .8px, transparent 1px);
+  background-image:radial-gradient(var(--halftone) .8px, transparent 1px);
   background-size:5px 5px;
 }
 .plate > *{ position:relative; }
@@ -221,6 +237,105 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
 }
 .classified .cname .no{ color:var(--red); margin-right:6px; }
 .classified p{ margin-top:4px; color:var(--ink-soft); }
+
+/* ---------- the index (inside today) ----------
+   The one piece of furniture a real front page never ships without, and the
+   only thing here doing plain navigational work: 22 pages, no search. It
+   prints on the front page and again at the foot of every inside page, so
+   any page is one click from any other. Dot leaders, because that is how an
+   index is set, and because they make the page number the thing you aim at. */
+.ixbox{ break-inside:avoid; -webkit-column-break-inside:avoid; }
+.ix-cols{ columns:2 200px; column-gap:clamp(20px,3vw,34px); }
+.ix-sec{ break-inside:avoid; -webkit-column-break-inside:avoid; padding-bottom:10px; }
+.ix-sec h4{
+  /* 10.5px is this paper's small-type floor, set deliberately in the
+     small-type pass. The index is not the place to reopen it. */
+  font-family:var(--gothic); font-weight:600; font-size:10.5px;
+  letter-spacing:.24em; text-transform:uppercase; color:var(--red);
+  border-bottom:1px solid var(--rule); padding-bottom:5px; margin-bottom:3px;
+}
+.ix-row{
+  display:flex; align-items:baseline; gap:7px;
+  padding:4px 0; font-size:13px; line-height:1.45; color:var(--ink-soft);
+  transition:color .2s;
+}
+.ix-row .ix-t{ flex:0 1 auto; min-width:0; }
+/* the leader: an actual ruled line, riding the baseline it belongs to */
+.ix-row .ix-d{
+  flex:1 1 12px; min-width:10px; align-self:flex-end;
+  border-bottom:1px dotted var(--rule); transform:translateY(-4px);
+}
+.ix-row .ix-p{
+  flex:none; font-family:var(--gothic); font-weight:500; font-size:10.5px;
+  letter-spacing:.14em; color:var(--ink-faint); font-variant-numeric:tabular-nums;
+  transition:color .2s;
+}
+a.ix-row:hover{ color:var(--ink); }
+a.ix-row:hover .ix-t{ color:var(--red); }
+a.ix-row:hover .ix-p{ color:var(--red); }
+/* the page you are already on. It is listed, because an index that skips a
+   page is wrong, but it is not a link and should not look like one. */
+.ix-row[aria-current="page"]{ color:var(--ink); }
+.ix-row[aria-current="page"] .ix-p{ color:var(--red); }
+/* the live one earns a mark, the way a paper flags a running story */
+.ix-row .ix-live{ color:var(--red); font-style:italic; font-size:11.5px; margin-left:5px; }
+
+/* On the front page the wall already lists every story, so the index there
+   indexes the desks instead, and each page number is its own target. It does
+   the job the hidden pagination legend used to: it teaches that a page number
+   is a case study, and it works at 375px where the legend did not. */
+.ixbox--front{ margin:0 0 clamp(18px,2.6vw,28px); }
+.ix-desks{ columns:2 320px; column-gap:clamp(24px,4vw,48px); }
+.ix-row--desk{
+  display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:10px;
+  break-inside:avoid; -webkit-column-break-inside:avoid;
+  padding:5px 0; border-bottom:1px dotted var(--rule-soft);
+}
+.ix-row--desk:last-child{ border-bottom:0; }
+.ix-row--desk .ix-t{
+  font-family:var(--gothic); font-weight:500; font-size:11px;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--ink-soft);
+}
+.ix-row--desk .ix-d{ border-bottom:1px dotted var(--rule); transform:none; align-self:center; }
+.ix-pages{ display:flex; flex-wrap:wrap; gap:1px; justify-content:flex-end; }
+.ix-pages a{
+  font-family:var(--gothic); font-weight:500; font-size:11.5px; letter-spacing:.06em;
+  color:var(--ink-mid); font-variant-numeric:tabular-nums;
+  min-width:24px; min-height:24px; padding:0 4px;
+  display:inline-flex; align-items:center; justify-content:center;
+  transition:color .2s ease, background .2s ease;
+}
+.ix-pages a:hover{ color:var(--red); background:var(--paper); }
+@media (max-width:620px){
+  .ix-row--desk{ grid-template-columns:1fr; gap:1px; padding:8px 0; }
+  .ix-row--desk .ix-d{ display:none; }
+  .ix-pages{ justify-content:flex-start; margin-left:-4px; }
+}
+
+/* at the foot of an inside page it is a plain ruled block, not a boxed ad */
+.foot-index{
+  margin-top:clamp(30px,4.5vw,44px); padding-top:14px;
+  border-top:3px solid var(--ink); position:relative;
+}
+.foot-index::before{ content:""; position:absolute; left:0; right:0; top:2px; border-top:1px solid var(--ink); }
+.foot-index .ixhead{
+  font-family:var(--gothic); font-weight:600; font-size:11px;
+  letter-spacing:.26em; text-transform:uppercase; color:var(--ink);
+  margin-bottom:12px;
+}
+.foot-index .ixhead .ixsub{
+  font-family:var(--serif); font-style:italic; font-weight:400; text-transform:none;
+  letter-spacing:.01em; font-size:12.5px; color:var(--ink-mid); margin-left:10px;
+}
+.foot-index .ix-cols{ columns:3 190px; }
+/* The work section is thirteen rows and cannot break, so a balanced multicol
+   parks it in column one and leaves column three empty. An index is a flowing
+   list, not three fixed panels: let sections break, keep rows whole, and keep
+   a heading welded to the rows under it. */
+.foot-index .ix-sec{ break-inside:auto; -webkit-column-break-inside:auto; padding-bottom:6px; }
+.foot-index .ix-sec h4{ break-after:avoid; -webkit-column-break-after:avoid; }
+.foot-index .ix-row{ break-inside:avoid; -webkit-column-break-inside:avoid; }
+@media (max-width:560px){ .foot-index .ixhead .ixsub{ display:block; margin:3px 0 0; } }
 
 /* ---------- the department bar ---------- */
 .dept{
@@ -278,7 +393,7 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
   font-family:var(--gothic); font-weight:500; font-size:10.5px;
   letter-spacing:.22em; text-transform:uppercase; color:var(--ink-soft);
   transform:translateY(-110%); transition:transform .35s ease;
-  background:rgba(243,237,220,.94);
+  background:var(--veil);
   -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
   border-bottom:1px solid var(--rule);
 }
@@ -337,8 +452,8 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--red); outline-off
 .backfront{
   position:fixed; left:14px; bottom:14px; z-index:70;
   font-family:var(--gothic); font-weight:500; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
-  color:var(--ink); background:rgba(248,244,231,.94); border:1px solid var(--rule);
-  padding:9px 13px; box-shadow:0 8px 22px -12px rgba(30,27,21,.45);
+  color:var(--ink); background:var(--veil-hi); border:1px solid var(--rule);
+  padding:9px 13px; box-shadow:0 8px 22px -12px var(--shadow-mid);
   -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
   display:inline-flex; align-items:center; gap:8px;
   transition:transform .25s ease, color .25s ease, border-color .25s ease;
@@ -558,12 +673,12 @@ html:not(.pen-arm) .banner .cut::after{
 /* the picked-up-paper hover */
 @media (hover:hover){
   .brief{ transition:transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s; }
-  .brief:hover{ transform:translateY(-2px); box-shadow:0 14px 26px -20px rgba(30,27,21,.5); }
+  .brief:hover{ transform:translateY(-2px); box-shadow:0 14px 26px -20px var(--shadow); }
   .vintage-ad{ transition:transform .3s ease, box-shadow .3s ease; }
-  .vintage-ad:hover{ transform:rotate(-.4deg) translateY(-1px); box-shadow:0 12px 24px -18px rgba(30,27,21,.45); }
+  .vintage-ad:hover{ transform:rotate(-.4deg) translateY(-1px); box-shadow:0 12px 24px -18px var(--shadow-mid); }
   .vintage-ad:hover .va-head{ color:var(--red); transition:color .3s; }
   a.plate{ transition:background .3s ease, transform .35s ease, box-shadow .35s ease; }
-  a.plate:hover{ transform:rotate(.35deg) scale(1.004); box-shadow:0 16px 32px -22px rgba(30,27,21,.5); }
+  a.plate:hover{ transform:rotate(.35deg) scale(1.004); box-shadow:0 16px 32px -22px var(--shadow); }
   .classified, .lrow{ transition:background .25s ease, transform .25s ease; }
   a.classified:hover{ transform:translateX(3px); }
 }
@@ -595,6 +710,8 @@ html:not(.pen-arm) .banner .cut::after{
   top:clamp(8px,2vw,26px); right:clamp(10px,4vw,70px);
   transform:rotate(-8deg);
 }
+/* CSS beats the presentation attribute, so the stain re-inks with the stock */
+.tea-ring circle{ stroke:var(--tea); }
 .class-sec{ position:relative; }
 .class-sec > .dept, .class-sec > .adwall{ position:relative; z-index:1; }
 .circled{ position:relative; display:inline-block; }
@@ -605,7 +722,7 @@ html:not(.pen-arm) .banner .cut::after{
 }
 /* the crossword: someone already pencilled in 1 Across */
 .xword:not(.solving) .xw-cell.pencil b{
-  opacity:.75; color:#6e6250; font-weight:400; font-style:italic;
+  opacity:.75; color:var(--pencil); font-weight:400; font-style:italic;
   transform:rotate(-5deg) translateY(-1px);
 }
 .xword:not(.solving) .xw-cell.pencil:nth-child(2) b{ transform:rotate(3deg) translateY(1px); }
@@ -625,7 +742,7 @@ html:not(.pen-arm) .banner .cut::after{
 }
 .fig::before{
   content:""; position:absolute; inset:5px; pointer-events:none;
-  background-image:radial-gradient(rgba(30,27,21,.13) .7px, transparent 1px);
+  background-image:radial-gradient(var(--halftone-soft) .7px, transparent 1px);
   background-size:5px 5px;
 }
 .fig > *{ position:relative; }
@@ -646,6 +763,12 @@ html:not(.pen-arm) .banner .cut::after{
 .fig .flabel:not([fill]){ fill:var(--ink-mid); }
 .fig .fserif:not([fill]){ fill:var(--ink); }
 .fig .far:not([fill]){ fill:var(--ink); }
+/* The engravings were drawn with the press red written straight into the
+   markup, 35 times across twelve pages. On night stock that literal #A93226
+   drops to 1.9:1 and disappears. CSS outranks a presentation attribute, so
+   one rule re-inks every figure, including any drawn after this. */
+svg [fill="#A93226"]{ fill:var(--red); }
+svg [stroke="#A93226"]{ stroke:var(--red); }
 
 /* ---------- homepage furniture ---------- */
 .frieze{ margin-top:10px; color:var(--ink-soft); }
@@ -674,6 +797,77 @@ html:not(.pen-arm) .banner .cut::after{
 }
 @keyframes pageout{ to{ opacity:0; transform:translateX(-12px); } }
 @keyframes pagein{ from{ opacity:0; transform:translateX(16px); } }
+
+/* ============================================================
+   THE LATE EDITION — the evening final, printed on darker stock
+   Not an inversion. The same press, run at night: the stock goes
+   dark, the ink turns to light, and the red pen is mixed hotter
+   so it still reads as red and not as rust.
+   No toggle. The reader's system already said which one they want.
+   ============================================================ */
+/* the edition marker: exactly one of these prints, and the base rule has to
+   be declared before the night block or it wins on source order and blanks
+   the stamp in both editions */
+.ed-pm{ display:none; }
+
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#16130C;
+    --paper-hi:#1F1B12;   /* a box takes less ink than the page around it */
+    --paper-lo:#100E08;
+    --ink:#EDE6D2;        /* 14.9:1 */
+    --ink-soft:#C7BEA6;   /* 10.0:1 */
+    --ink-mid:#A79E86;    /*  7.0:1 */
+    /* still the quietest tier that clears AA, same promise as the morning
+       edition: "Page 7" and "Advertisement" are information, not decoration */
+    --ink-faint:#8B826C;  /*  4.9:1 */
+    /* struck words only appear at 36px+, where the bar is 3:1 */
+    --ink-struck:#6F6754; /*  3.3:1 */
+    --rule:#544C3C;
+    --rule-soft:#332E24;
+    /* vermilion, not the morning's oxblood. #A93226 on this stock is 1.9:1
+       and reads as a stain; this is 5.0:1 and reads as a pen. */
+    --red:#DE5B41;
+
+    --veil:rgba(22,19,12,.94);
+    --veil-hi:rgba(31,27,18,.94);
+    /* night shadows fall darker than the page, never lighter */
+    --shadow:rgba(0,0,0,.62);
+    --shadow-mid:rgba(0,0,0,.55);
+    /* the dot screen is now the light passing through, not the ink stopping it */
+    --halftone:rgba(237,230,210,.14);
+    --halftone-soft:rgba(237,230,210,.11);
+    --pencil:#9A8F76;
+    --tea:#C99A5E;
+  }
+
+  /* newsprint fibre reads as light speckle once the stock goes dark, so the
+     grain screens on instead of multiplying down into nothing */
+  body::before{ mix-blend-mode:screen; opacity:.035; }
+
+  /* the centre fold and the aged edges, re-lit: the fold catches the lamp
+     rather than casting a shadow, and the gutter darkens at the foot */
+  body::after{
+    background:
+      linear-gradient(90deg, transparent 49.2%, rgba(237,230,210,.05) 49.9%, rgba(237,230,210,.07) 50%, rgba(237,230,210,.05) 50.1%, transparent 50.8%),
+      radial-gradient(120% 90% at 50% -10%, rgba(201,154,94,.07), transparent 55%),
+      radial-gradient(150% 60% at 50% 115%, rgba(0,0,0,.35), transparent 60%);
+  }
+  @media (max-width:900px){
+    body::after{
+      background:
+        radial-gradient(120% 90% at 50% -10%, rgba(201,154,94,.07), transparent 55%),
+        radial-gradient(150% 60% at 50% 115%, rgba(0,0,0,.35), transparent 60%);
+    }
+  }
+
+  /* the blackletter nameplate is the one place the night press over-inks */
+  .nameplate h1{ text-shadow:0 0 22px rgba(237,230,210,.09); }
+
+  /* the paper says which run it is */
+  .ed-am{ display:none; }
+  .ed-pm{ display:inline; }
+}
 
 /* ---------- fallbacks ---------- */
 @media (prefers-reduced-motion:reduce){
