@@ -5,83 +5,71 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/work/akleh-shawarma.html</loc>
-    <priority>0.8</priority>
+    <loc>https://omarelewa.github.io/portfolio/work.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://omarelewa.github.io/portfolio/approach.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://omarelewa.github.io/portfolio/about.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://omarelewa.github.io/portfolio/contact.html</loc>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://omarelewa.github.io/portfolio/work/tajed.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/ava-rumor.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/zahran.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/motion.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/sweep.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/beauty-brand.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/italian-deli.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/lebanese-restaurant.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omarelewa.github.io/portfolio/work/alexandria.html</loc>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://omarelewa.github.io/portfolio/work/story-and-salt.html</loc>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/work/twenty-six-names.html</loc>
-    <priority>0.8</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/motion.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://omarelewa.github.io/portfolio/work/sweep.html</loc>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://omarelewa.github.io/portfolio/work/wellness-compound.html</loc>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/naming.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/twenty-six-names.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/brand-strategy.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/alexandria.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/verbal-identity.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/zahran.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/brand-messaging.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/beauty-brand.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/campaign-platforms.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/lebanese-restaurant.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/advertising-concepts.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/italian-deli.html</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://omarelewa.github.io/portfolio/services/creative-direction.html</loc>
-    <priority>0.7</priority>
+    <loc>https://omarelewa.github.io/portfolio/work/ava-rumor.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://omarelewa.github.io/portfolio/work/akleh-shawarma.html</loc>
+    <priority>0.6</priority>
   </url>
 </urlset>

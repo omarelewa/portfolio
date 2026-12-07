@@ -1,140 +1,62 @@
-# Omar Elewa · Portfolio — THE CAIRO COPY
+# Omar Elewa · Portfolio
 
-Copywriter & Brand Strategist · Cairo. Naming, verbal identity, brand strategy and advertising, in Arabic & English.
+Naming, brand strategy and verbal identity, in Arabic and English.
 
-The whole site is designed as one artifact: a vintage Cairo broadsheet called **THE CAIRO COPY** ("Incorporating The Elewa Gazette" · motto: *All the news that's fit to cut*). The homepage is the front page. The work runs as inside pages. Services are classifieds, continued in Section B. Contact is Letters to the Editor.
+A static website (plain HTML/CSS/JS, no build step, no dependencies), hosted free on **GitHub Pages** at https://omarelewa.github.io/portfolio/
 
-It is a static website (plain HTML/CSS/JS, no build step, no dependencies), hosted free on **GitHub Pages**.
-
----
+The design is an exhibition catalogue: each name is hung large like a work on a gallery wall, with a small wall label beside it. Warm white, near-black ink, one Egyptian blue.
 
 ## Structure
 
 ```
-portfolio/
-├── index.html                   ← the front page
-├── 404.html                     ← the page that got away
-├── sitemap.xml · robots.txt     ← for the search engines
-├── .nojekyll                    ← tells GitHub Pages to serve files as-is
-├── README.md
-├── assets/
-│   ├── gazette.css              ← shared design system (newsprint, rules, boxes, type)
-│   ├── gazette.js               ← press entrance, opt-in press-room sound, reveals
-│   ├── og-front-page.png        ← the front page's share card
-│   └── cards/                   ← one share card per inside page (1200×630 jpg)
-├── services/                    ← Section B · what I do (Pages B1–B7)
-│   │                              each page: an engraved figure, the method
-│   │                              in three moves, what lands on your desk,
-│   │                              and its own rate card
-│   ├── naming.html              · B1
-│   ├── brand-strategy.html      · B2
-│   ├── verbal-identity.html     · B3
-│   ├── brand-messaging.html     · B4
-│   ├── campaign-platforms.html  · B5
-│   ├── advertising-concepts.html· B6
-│   └── creative-direction.html  · B7
-└── work/                        ← the work (Pages 2–14)
-    ├── akleh-shawarma.html      · Page 2  · advertising
-    ├── tajed.html               · Page 3  · naming (live: it got built)
-    ├── ava-rumor.html           · Page 4  · advertising
-    ├── zahran.html              · Page 5  · strategy
-    ├── motion.html              · Page 6  · naming
-    ├── sweep.html               · Page 7  · naming
-    ├── beauty-brand.html        · Page 8  · naming & strategy
-    ├── italian-deli.html        · Page 9  · naming
-    ├── lebanese-restaurant.html · Page 10 · naming
-    ├── alexandria.html          · Page 11 · naming
-    ├── story-and-salt.html      · Page 12 · naming & strategy
-    ├── twenty-six-names.html    · Page 13 · naming
-    └── wellness-compound.html   · Page 14 · naming & strategy
+index.html        home: the promise, Tajed exhibited, four selected works
+work.html         the four flagship cases + the list of nine more
+approach.html     how a name gets made + the three services
+about.html
+contact.html      the brief form (opens a pre-filled WhatsApp message)
+404.html
+work/             one page per case (13)
+services/         old URLs, each forwards to approach.html
+assets/site.css   the whole design system
+assets/site.js    top bar, the exhibit animation, the brief form
+assets/cards/     share images (1200×630), one per page
 ```
 
-Every inside page carries a "☜ The front page" chip (bottom-left), a page strip up top, prev/next page links at the foot, the full **Index**, and ends with `-30-`, the old newsroom sign-off.
+## House style
 
-**The page number is the spine.** A case study's `Page N` (the strip, the brief on the front page, the index, the share card) and its `File NN` kick must agree. They had drifted apart on three pages before the index made them load-bearing.
+- Short sentences. Plain, human words. Dry wit, never a wink.
+- **No em dashes.** Periods, commas and middots do the work.
+- Arabic is first-class: always `<span class="ar" lang="ar" dir="rtl">…</span>`.
+- Anonymous clients stay anonymous. A project's status (Concept / Live) is never upgraded.
+- Every name candidate gets a buildup: one italic line before the name lands.
+- No prices anywhere on the site.
 
----
+## Components (in `assets/site.css`)
 
-## House style (for future edits)
+`.exhibit` the animated two-readings piece (Tajed) · `.plate .hung` a name hung large · `.tomb` a wall label · `.work` a flagship row · `.checklist` the list of more work · `.cs-head` + `.cs-meta` case header · `.prose` heading left, text right · `.sec-head` heading + intro above a grid · `.cands` / `.cand` name candidates (`.cand--pick` for the recommended one) · `.reasons` numbered arguments · `.docket` a boxed note · `.system` the brand table · `.voice` + `.dodont` voice rules · `.lines` taglines in two languages · `.next` next case · `.closer` the closing call to action.
 
-- Short sentences. Often very short. Human, plain words.
-- Deadpan wit. The paper takes itself seriously; the jokes never wink.
-- **No em dashes.** Periods, commas and middots do the work. En dashes only in ranges (Pages 2–14).
-- Arabic is first-class, set in Amiri, always wrapped `<span class="ar" lang="ar">…</span>`.
-- Anonymous clients stay anonymous.
-- **Every name candidate gets a buildup.** One italic `<p class="buildup">` line before the name: set the scene, then let the name land. Never explains the name (the paragraph under it does that).
+## Adding a case
 
-## Components (in `assets/gazette.css`)
-
-`.fig` an engraved figure with a `Fig. N` caption · `.buildup` the line before a name · `.brief` a front-page story card · `.brief-cut` its small engraving · `.vintage-ad` a boxed display ad · `.classified` a service or candidate entry · `.plate` halftone art · `.filed` typed exhibit · `.box` / `.box--double` ruled boxes · `.dept` section bar (rules draw themselves on scroll) · `.printed-letter` a reader's letter.
-
-**The index.** `.ixbox--front` is the boxed **Inside today** on the front page: it indexes the *desks*, and every page number is its own link. `.foot-index` is the full index printed at the foot of all 20 inside pages, so any page is one click from any other. Rows are `.ix-row` with a real dot leader (`.ix-d`), page numbers set in tabular figures.
-
-## The Late Edition
-
-`@media (prefers-color-scheme: dark)` prints the evening final: dark stock, ink turned to light, the red pen mixed hotter so it still reads as red. **It is a token swap, not an inversion** — every colour in the block is a re-ink of `:root`, and everything else follows. There is **no toggle**; the reader's system already said which one they want.
-
-- Every tier keeps its contrast promise at night: `--ink` 14.9:1, `--ink-faint` 4.9:1 (still the quietest tier that clears AA), `--ink-struck` 3.3:1 (only ever used at 36px+).
-- `--red` becomes `#DE5B41`. The morning oxblood is 1.9:1 on night stock and reads as a stain.
-- The engravings were drawn with `#A93226` written into the markup 35 times. Two CSS rules (`svg [fill="#A93226"]`) re-ink all of them, including any drawn later. **Keep using the literal red in new figures** and it will follow.
-- The grain switches from `multiply` to `screen`, and the centre fold catches the lamp instead of casting a shadow.
-- `.ed-am` / `.ed-pm` swap the edition marker: the stamp reads **First edition** by day, **Late edition** by night. The base `.ed-pm{display:none}` **must stay declared above the dark block** or it wins on source order and blanks both.
+Copy `work/story-and-salt.html`, change the head (title, description, canonical, og tags) and the content, and point the previous case's `.next` link at it. Add it to `work.html` and `sitemap.xml`. Bump `?v=` on `site.css` / `site.js` in every page when the design changes.
 
 ## Share cards
 
-Every page carries its own `og:image`: a clipping of that page, set in the same furniture as the front card (ears, nameplate, ruled bar, headline, deck, address). They live in `assets/cards/`, named after the page.
-
-They are generated, not drawn by hand. The card template auto-fits the headline between 78px and 28px, **after `document.fonts.ready`** — measured against the fallback face it picks a size that overflows the moment Old Standard TT arrives. If you add a page, regenerate its card rather than hand-editing one.
-
-## Adding a page
-
-The site still has **no build step**: every file in the repo is served exactly as it sits. But two things now repeat across all 22 pages (the Index, and the share metadata), so there are two optional maintenance scripts. Nothing serves them; they just rewrite files.
+`tools/card.html` is the template. It takes the text from the address: `n` (name), `a` (Arabic, optional), `l` (left label), `r` (right label). Open it in Chrome at 1200×630 and screenshot, or:
 
 ```bash
-node tools/furniture.mjs   # the Index + og/twitter/canonical, into every page
-node tools/cards.mjs       # re-prints assets/cards/*.jpg (needs Chrome)
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --window-size=1200,630 --virtual-time-budget=5000 --screenshot=card.png "file://$PWD/tools/card.html?n=Tajed&l=Taj%20City&r=Live"
 ```
 
-To add Page 15: write `work/your-page.html` the usual way, add one line to the `WORK` list in `tools/furniture.mjs`, add its desk to `DESK` in `tools/cards.mjs`, then run both. `furniture.mjs` rewrites only the blocks between its own `<!-- press furniture -->` and `<!-- foot index -->` markers, so hand edits anywhere else survive. Then bump `?v=` and add the page to `sitemap.xml`.
-
-## Behavior notes
-
-- The "hot off the press" entrance runs once per session (skippable by any input; `sessionStorage: oe-pressed`). Reduced-motion visitors get the finished page instantly.
-- **The red pen.** On the first visit of a session the banner headline arrives overwritten and a red pen strikes out the fat ("generously", "carefully", "unnecessary"), then the line collapses to its final form. Repeat visits show the struck words standing, like a kept proof.
-- **The wire** types rotating bulletins above the masthead. It pauses on hover, prints nothing, and stands still for reduced-motion visitors.
-- The `[ press: off ]` toggle in the slug bar switches on a synthesized press-room rumble (WebAudio, no audio files; `localStorage: oe-press`). It is OFF by default.
-- The dateline always shows today's date via JS, and the edition number climbs with the calendar. From the second visit the weather ear and corrections box rotate (`localStorage: oe-visits`).
-- The crossword solves itself on request; 1 Across arrives already pencilled in. It prints unsolved.
-- Assets are versioned (`gazette.css?v=14`). **Bump the number on every design change** so nobody gets a stale stylesheet. It appears in all 22 files, so change it with a single find-and-replace.
-- **The struck words in the banner are `aria-hidden`.** Screen readers hear the edited headline ("Local man paid to remove words"); the crossed-out version is a visual joke only. Keep it that way if the headline ever changes.
-- Hit areas meet WCAG 2.2's 24px minimum via padding plus matching negative margin, so targets grow without moving the printed layout. Every page has a `main` landmark, and the front page has a skip link.
-- `⌘P` prints a proper A4 broadsheet. Chrome, sound toggle and animations drop out; columns and figures survive.
-
----
-
-## How to publish free on GitHub Pages
-
-The site lives at: **https://omarelewa.github.io/portfolio/**
-
-Deploys from branch `main` of `github.com/omarelewa/portfolio` (Settings → Pages → Deploy from a branch → `main` / root). Publish loop:
-
-```bash
-git add -A
-git commit -m "Update the paper"
-git push
-```
-
-Pages redeploys in about a minute.
-
----
+Save it as `assets/cards/<page>.jpg` and point that page's `og:image` at it.
 
 ## Editing contact details
 
-Contact appears twice: the **Letters to the Editor** section in `index.html`, and the **Enquire within** box on every `services/*.html` page. Channels: email (`mailto:`), phone (`tel:`), WhatsApp (`wa.me`). Edit the `href` and the visible text together.
+The WhatsApp number lives in `assets/site.js` (`NUMBER`) and in the `wa.me` links. Email and phone are in `contact.html`.
 
----
+## Publishing
+
+Deploys from branch `main` (Settings → Pages → Deploy from a branch → `main` / root). Push to `main` and Pages redeploys in about a minute.
 
 ## Credits
 
-Type: Old Standard TT · Oswald · UnifrakturMaguntia (nameplate) · Courier Prime (typed exhibits) · Amiri (Arabic).
-Built as a static site, hosted on GitHub Pages.
+Type: Libre Caslon Display · Source Serif 4 · Schibsted Grotesk · Amiri (Arabic).

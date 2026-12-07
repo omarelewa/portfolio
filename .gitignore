@@ -4,3 +4,10 @@
 # local tooling
 .claude/
 .DS_Store
+
+# Working notes: never served
+BRIEF.md
+PRODUCT.md
+NEW-COPY.md
+DESIGN.md
+review/

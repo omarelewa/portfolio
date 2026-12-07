@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Schibsted+Grotesk:wght@400;500&family=Amiri:wght@400&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:630px;background:#F3F0E8;color:#191714;overflow:hidden}
+.c{position:absolute;inset:0;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between}
+.top{display:flex;justify-content:space-between;font:400 24px "Schibsted Grotesk",sans-serif;color:#47433C}
+.top b{font:400 34px "Libre Caslon Display",serif;color:#191714}
+.n{font:400 150px/0.98 "Libre Caslon Display",serif;letter-spacing:-.02em;max-width:1050px}
+.n.s{font-size:104px}.n.xs{font-size:82px}
+.ar{font:400 96px/1.2 "Amiri",serif;color:#47433C;direction:rtl;text-align:left;margin-top:8px}
+.bot{display:flex;justify-content:space-between;align-items:flex-end;font:400 25px/1.4 "Schibsted Grotesk",sans-serif;color:#47433C;border-top:2px solid #1D3A9E;padding-top:22px}
+.bot span:last-child{color:#1D3A9E;font-weight:500}
+</style></head><body><div class="c">
+<div class="top"><b>Omar Elewa</b><span>Naming · Strategy · Verbal identity</span></div>
+<div><div class="n" id="n"></div><div class="ar" id="a"></div></div>
+<div class="bot"><span id="l"></span><span id="r"></span></div>
+</div><script>
+const q=new URLSearchParams(location.search);const n=q.get('n')||'';
+const el=document.getElementById('n');el.textContent=n;if(n.length>34)el.classList.add('xs');else if(n.length>15)el.classList.add('s');
+document.getElementById('a').textContent=q.get('a')||'';document.getElementById('l').textContent=q.get('l')||'';document.getElementById('r').textContent=q.get('r')||'';
+</script></body></html>
